@@ -1,0 +1,54 @@
+name: Import des visuels du catalogue
+
+# Importe de manière idempotente les visuels du catalogue Sega DB dans le bucket
+# public `sega-visuels` (WebP 300w + 680w) après chaque déploiement de schéma sur main,
+# ou lors d'une mise à jour des sources de visuels.
+on:
+  workflow_run:
+    workflows: ["Déploiement du schéma"]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - "scripts/data/visuels-catalogue.json"
+      - "scripts/importer-visuels.mjs"
+      - ".github/workflows/import-visuels.yml"
+  workflow_dispatch:
+    inputs:
+      forcer:
+        description: "Remplacer aussi les visuels déjà présents"
+        type: boolean
+        default: false
+
+concurrency:
+  group: sega-visuels-import
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  import-visuels:
+    name: Publier les visuels manquants dans sega-visuels
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Importer les visuels manquants dans sega-visuels
+        run: |
+          ARGS="--ecrire"
+          if [ "${{ inputs.forcer }}" = "true" ]; then
+            ARGS="--ecrire --forcer"
+          fi
+          node scripts/importer-visuels.mjs $ARGS

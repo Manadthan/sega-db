@@ -1,0 +1,402 @@
+{
+  "star-jacker-sg1000": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Boxarts/Star%20Jacker%20(Japan).png",
+    "source": "libretro"
+  },
+  "monaco-gp-sg1000": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Boxarts/Monaco%20GP%20(Japan).png",
+    "source": "libretro"
+  },
+  "flicky-sg1000": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Boxarts/Flicky%20(Japan).png",
+    "source": "libretro"
+  },
+  "girls-garden-sg1000": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Boxarts/Girl's%20Garden%20(Japan).png",
+    "source": "libretro"
+  },
+  "champion-boxing-sg1000": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Boxarts/Champion%20Boxing%20(Japan).png",
+    "source": "libretro"
+  },
+  "alex-kidd-in-miracle-world-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Alex%20Kidd%20in%20Miracle%20World%20(USA%2C%20Europe).png",
+    "source": "libretro"
+  },
+  "space-harrier-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Space%20Harrier%20(Japan%2C%20USA)%20(En).png",
+    "source": "libretro"
+  },
+  "phantasy-star-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Phantasy%20Star%20(Japan).png",
+    "source": "libretro"
+  },
+  "wonder-boy-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Wonder%20Boy%20(USA%2C%20Europe%2C%20Brazil)%20(En)%20(Rev%201).png",
+    "source": "libretro"
+  },
+  "outrun-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/OutRun%20(World).png",
+    "source": "libretro"
+  },
+  "after-burner-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/After%20Burner%20(World).png",
+    "source": "libretro"
+  },
+  "shinobi-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Shinobi%20(Japan%2C%20Brazil)%20(En).png",
+    "source": "libretro"
+  },
+  "wonder-boy-iii-the-dragons-trap-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Wonder%20Boy%20III%20-%20The%20Dragon's%20Trap%20(USA%2C%20Europe).png",
+    "source": "libretro"
+  },
+  "psycho-fox-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Psycho%20Fox%20(USA%2C%20Europe%2C%20Brazil)%20(En).png",
+    "source": "libretro"
+  },
+  "sonic-the-hedgehog-ms": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Sonic%20The%20Hedgehog%20(USA%2C%20Europe%2C%20Brazil)%20(En).png",
+    "source": "libretro"
+  },
+  "phantasy-star-ii-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Phantasy%20Star%20II%20-%20Kaerazaru%20Toki%20no%20Owari%20ni%20(Japan).png",
+    "source": "libretro"
+  },
+  "the-revenge-of-shinobi-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Super%20Shinobi%2C%20The%20(Japan).png",
+    "source": "libretro"
+  },
+  "golden-axe-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Golden%20Axe%20(Japan).png",
+    "source": "libretro"
+  },
+  "phantasy-star-iii-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Toki%20no%20Keishousha%20-%20Phantasy%20Star%20III%20(Japan).png",
+    "source": "libretro"
+  },
+  "sonic-the-hedgehog-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%20The%20Hedgehog%20(USA).png",
+    "source": "libretro"
+  },
+  "streets-of-rage-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Streets%20of%20Rage%20(World).png",
+    "source": "libretro"
+  },
+  "golden-axe-ii-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Golden%20Axe%20II%20(World).png",
+    "source": "libretro"
+  },
+  "shining-in-the-darkness-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Shining%20in%20the%20Darkness%20(Japan).png",
+    "source": "libretro"
+  },
+  "sonic-the-hedgehog-2-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%20The%20Hedgehog%202%20(USA).png",
+    "source": "libretro"
+  },
+  "streets-of-rage-2-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Streets%20of%20Rage%202%20(USA).png",
+    "source": "libretro"
+  },
+  "shining-force-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Shining%20Force%20(USA).png",
+    "source": "libretro"
+  },
+  "ecco-the-dolphin-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Ecco%20the%20Dolphin%20(USA).png",
+    "source": "libretro"
+  },
+  "shinobi-iii-return-of-the-ninja-master-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Super%20Shinobi%20II%2C%20The%20(Japan%2C%20Korea).png",
+    "source": "libretro"
+  },
+  "phantasy-star-iv-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Phantasy%20Star%20-%20Sennenki%20no%20Owari%20ni%20(Japan).png",
+    "source": "libretro"
+  },
+  "shining-force-ii-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Shining%20Force%20II%20(USA).png",
+    "source": "libretro"
+  },
+  "gunstar-heroes-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Gunstar%20Heroes%20(Japan).png",
+    "source": "libretro"
+  },
+  "sonic-the-hedgehog-3-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%20The%20Hedgehog%203%20(USA).png",
+    "source": "libretro"
+  },
+  "sonic-and-knuckles-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%20_%20Knuckles%20(World).png",
+    "source": "libretro"
+  },
+  "streets-of-rage-3-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Bare%20Knuckle%20III%20(Japan).png",
+    "source": "libretro"
+  },
+  "comix-zone-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Comix%20Zone%20(USA).png",
+    "source": "libretro"
+  },
+  "vectorman-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Vectorman%20(USA%2C%20Europe).png",
+    "source": "libretro"
+  },
+  "ristar-md": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Ristar%20-%20The%20Shooting%20Star%20(Japan).png",
+    "source": "libretro"
+  },
+  "columns-gg": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Boxarts/Columns%20(Japan)%20(En).png",
+    "source": "libretro"
+  },
+  "sonic-the-hedgehog-gg": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Boxarts/Sonic%20The%20Hedgehog%20(Japan%2C%20USA).png",
+    "source": "libretro"
+  },
+  "gg-shinobi-gg": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Boxarts/GG%20Shinobi%2C%20The%20(Japan)%20(En).png",
+    "source": "libretro"
+  },
+  "shining-force-the-sword-of-hajya-gg": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Boxarts/Shining%20Force%20Gaiden%20II%20-%20Jashin%20no%20Kakusei%20(Japan).png",
+    "source": "libretro"
+  },
+  "defenders-of-oasis-gg": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Boxarts/Shadam%20Crusader%20-%20Harukanaru%20Oukoku%20(Japan).png",
+    "source": "libretro"
+  },
+  "sonic-triple-trouble-gg": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Boxarts/Sonic%20The%20Hedgehog%20-%20Triple%20Trouble%20(USA%2C%20Europe%2C%20Brazil).png",
+    "source": "libretro"
+  },
+  "sonic-cd-mcd": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega-CD_-_Sega_CD/master/Named_Boxarts/Sonic%20The%20Hedgehog%20CD%20(Japan).png",
+    "source": "libretro"
+  },
+  "shining-force-cd-mcd": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega-CD_-_Sega_CD/master/Named_Boxarts/Shining%20Force%20CD%20(Japan).png",
+    "source": "libretro"
+  },
+  "virtua-racing-deluxe-32x": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Racing%20Deluxe%20(USA).png",
+    "source": "libretro"
+  },
+  "knuckles-chaotix-32x": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Knuckles'%20Chaotix%20(Japan%2C%20USA)%20(En).png",
+    "source": "libretro"
+  },
+  "virtua-fighter-32x": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Virtua%20Fighter%20(Japan%2C%20USA)%20(En).png",
+    "source": "libretro"
+  },
+  "kolibri-32x": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Kolibri%20(USA%2C%20Europe).png",
+    "source": "libretro"
+  },
+  "panzer-dragoon-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Panzer%20Dragoon%20(Japan).png",
+    "source": "libretro"
+  },
+  "daytona-usa-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Daytona%20USA%20(Japan).png",
+    "source": "libretro"
+  },
+  "sega-rally-championship-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Sega%20Rally%20Championship%20(Japan).png",
+    "source": "libretro"
+  },
+  "virtua-fighter-2-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Virtua%20Fighter%202%20(Japan).png",
+    "source": "libretro"
+  },
+  "virtua-cop-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Virtua%20Cop%20(Japan).png",
+    "source": "libretro"
+  },
+  "panzer-dragoon-ii-zwei-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Panzer%20Dragoon%20II%20Zwei%20(Japan).png",
+    "source": "libretro"
+  },
+  "guardian-heroes-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Guardian%20Heroes%20(Japan).png",
+    "source": "libretro"
+  },
+  "dragon-force-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Dragon%20Force%20(Japan)%20(1M%2C%202M%2C%203M).png",
+    "source": "libretro"
+  },
+  "nights-into-dreams-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/NiGHTS%20into%20Dreams...%20(Japan).png",
+    "source": "libretro"
+  },
+  "sonic-r-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Sonic%20R%20(Europe).png",
+    "source": "libretro"
+  },
+  "shining-force-iii-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Shining%20Force%20III%20-%20Scenario%201%20-%20Outo%20no%20Kyoshin%20(Japan).png",
+    "source": "libretro"
+  },
+  "panzer-dragoon-saga-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Azel%20-%20Panzer%20Dragoon%20RPG%20(Japan)%20(2M).png",
+    "source": "libretro"
+  },
+  "burning-rangers-saturn": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Burning%20Rangers%20(Japan).png",
+    "source": "libretro"
+  },
+  "sonic-adventure-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Sonic%20Adventure%20(Japan).png",
+    "source": "libretro"
+  },
+  "the-house-of-the-dead-2-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/House%20of%20the%20Dead%202%2C%20The%20(Japan).png",
+    "source": "libretro"
+  },
+  "seaman-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Seaman%20(USA).png",
+    "source": "libretro"
+  },
+  "chuchu-rocket-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/ChuChu%20Rocket!%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs).png",
+    "source": "libretro"
+  },
+  "space-channel-5-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Space%20Channel%205%20(Japan).png",
+    "source": "libretro"
+  },
+  "shenmue-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Shenmue%20(USA)%20(Disc%201).png",
+    "source": "libretro"
+  },
+  "crazy-taxi-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Crazy%20Taxi%20(Japan).png",
+    "source": "libretro"
+  },
+  "samba-de-amigo-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Samba%20de%20Amigo%20(Japan).png",
+    "source": "libretro"
+  },
+  "jet-set-radio-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Jet%20Set%20Radio%20(Japan).png",
+    "source": "libretro"
+  },
+  "virtua-tennis-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Virtua%20Tennis%20(USA).png",
+    "source": "libretro"
+  },
+  "skies-of-arcadia-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Eternal%20Arcadia%20(Japan)%20(Disc%201).png",
+    "source": "libretro"
+  },
+  "phantasy-star-online-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Phantasy%20Star%20Online%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs).png",
+    "source": "libretro"
+  },
+  "sonic-adventure-2-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Sonic%20Adventure%202%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs).png",
+    "source": "libretro"
+  },
+  "shenmue-ii-dc": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Shenmue%20II%20(Japan)%20(Disc%201).png",
+    "source": "libretro"
+  },
+  "hang-on-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Hang-On.png",
+    "source": "libretro"
+  },
+  "space-harrier-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Space%20Harrier%20(8751%20315-5163).png",
+    "source": "libretro"
+  },
+  "outrun-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Out%20Run%20(Japan%2C%20deluxe%20sitdown)%20(FD1089A%20317-0019).png",
+    "source": "libretro"
+  },
+  "after-burner-ii-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/After%20Burner%20II.png",
+    "source": "libretro"
+  },
+  "shinobi-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Shinobi%20(set%201).png",
+    "source": "libretro"
+  },
+  "virtua-racing-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Virtua%20Racing.png",
+    "source": "libretro"
+  },
+  "virtua-fighter-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Virtua%20Fighter.png",
+    "source": "libretro"
+  },
+  "daytona-usa-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Daytona_USA_arcade_flyer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
+  },
+  "the-house-of-the-dead-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/The%20House%20of%20the%20Dead%20(Revision%20A).png",
+    "source": "libretro"
+  },
+  "crazy-taxi-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/75/CrazyTaxi_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "wikipedia"
+  },
+  "super-monkey-ball-multi": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Monkey%20Ball%20(Japan)%20(Rev%202).png",
+    "source": "libretro"
+  },
+  "yakuza-multi": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Yakuza%20(USA).png",
+    "source": "libretro"
+  },
+  "valkyria-chronicles-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294860/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "bayonetta-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460790/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "vanquish-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460810/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "total-war-shogun-2-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201270/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "yakuza-0-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638970/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "sonic-mania-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/584400/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "persona-5-royal-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "yakuza-like-a-dragon-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1235140/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "sonic-frontiers-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237320/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "like-a-dragon-infinite-wealth-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "shin-megami-tensei-v-vengeance-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875830/library_600x900_2x.jpg",
+    "source": "steam"
+  },
+  "metaphor-refantazio-multi": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679460/library_600x900_2x.jpg",
+    "source": "steam"
+  }
+}
