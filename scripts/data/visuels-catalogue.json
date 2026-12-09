@@ -352,51 +352,51 @@
     "source": "libretro"
   },
   "valkyria-chronicles-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294860/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Valkyria%20Chronicles%20(USA).png",
+    "source": "libretro"
   },
   "bayonetta-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460790/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Bayonetta%20(Europe).png",
+    "source": "libretro"
   },
   "vanquish-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460810/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Vanquish%20(Europe).png",
+    "source": "libretro"
   },
   "total-war-shogun-2-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201270/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Shogun_2_Total_War_box_art.jpg",
+    "source": "wikipedia"
   },
   "yakuza-0-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638970/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Yakuza0.jpg",
+    "source": "wikipedia"
   },
   "sonic-mania-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/584400/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://art.gametdb.com/switch/coverHQ/US/ABD7C.jpg",
+    "source": "gametdb"
   },
   "persona-5-royal-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://art.gametdb.com/switch/coverHQ/US/A42UC.jpg",
+    "source": "gametdb"
   },
   "yakuza-like-a-dragon-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1235140/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Yakuza_like_a_dragon_cover_art.jpg",
+    "source": "wikipedia"
   },
   "sonic-frontiers-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237320/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://art.gametdb.com/switch/coverHQ/US/A39ZA.jpg",
+    "source": "gametdb"
   },
   "like-a-dragon-infinite-wealth-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Like_a_Dragon_Infinite_Wealth_Cover_Art.jpg",
+    "source": "wikipedia"
   },
   "shin-megami-tensei-v-vengeance-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875830/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://art.gametdb.com/switch/coverHQ/US/BBXAC.jpg",
+    "source": "gametdb"
   },
   "metaphor-refantazio-multi": {
-    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679460/library_600x900_2x.jpg",
-    "source": "steam"
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Metaphor_Refantazio_Cover_Art.png",
+    "source": "wikipedia"
   }
 }
