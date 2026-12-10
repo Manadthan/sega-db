@@ -7,16 +7,16 @@ select has_table('sega', 'objets', 'table sega.objets');
 select has_table('sega', 'profils', 'table sega.profils');
 select has_table('sega', 'possessions', 'table sega.possessions');
 select has_table('sega', 'souhaits', 'table sega.souhaits');
-select is((select count(*)::int from sega.objets), 100, '100 jeux Sega de départ répartis sur les 9 plateformes');
-select is((select count(*)::int from sega.objets where categorie = 'sg-1000'), 5, '5 jeux SG-1000');
-select is((select count(*)::int from sega.objets where categorie = 'master-system'), 10, '10 jeux Master System');
-select is((select count(*)::int from sega.objets where categorie = 'mega-drive'), 22, '22 jeux Mega Drive');
-select is((select count(*)::int from sega.objets where categorie = 'game-gear'), 6, '6 jeux Game Gear');
-select is((select count(*)::int from sega.objets where categorie = 'mega-cd-32x'), 6, '6 jeux Mega-CD / 32X');
-select is((select count(*)::int from sega.objets where categorie = 'saturn'), 13, '13 jeux Sega Saturn');
-select is((select count(*)::int from sega.objets where categorie = 'dreamcast'), 14, '14 jeux Dreamcast');
-select is((select count(*)::int from sega.objets where categorie = 'arcade'), 10, '10 jeux Arcade');
-select is((select count(*)::int from sega.objets where categorie = 'multi'), 14, '14 jeux Multiplateforme');
+select is((select count(*)::int from sega.objets), 2504, '2504 jeux Sega répartis sur les 9 plateformes');
+select is((select count(*)::int from sega.objets where categorie = 'sg-1000'), 64, '64 jeux SG-1000');
+select is((select count(*)::int from sega.objets where categorie = 'master-system'), 184, '184 jeux Master System');
+select is((select count(*)::int from sega.objets where categorie = 'mega-drive'), 254, '254 jeux Mega Drive');
+select is((select count(*)::int from sega.objets where categorie = 'game-gear'), 172, '172 jeux Game Gear');
+select is((select count(*)::int from sega.objets where categorie = 'mega-cd-32x'), 70, '70 jeux Mega-CD / 32X');
+select is((select count(*)::int from sega.objets where categorie = 'saturn'), 164, '164 jeux Sega Saturn');
+select is((select count(*)::int from sega.objets where categorie = 'dreamcast'), 93, '93 jeux Dreamcast');
+select is((select count(*)::int from sega.objets where categorie = 'arcade'), 758, '758 jeux Arcade');
+select is((select count(*)::int from sega.objets where categorie = 'multi'), 745, '745 jeux Multiplateforme');
 select is(
   (select public from storage.buckets where id = 'sega-visuels'),
   true,
@@ -90,7 +90,7 @@ select throws_ok(
 -- Un visiteur voit le catalogue public mais ne peut pas lire les possessions ni les souhaits.
 set local role anon;
 set local request.jwt.claims = '{"role": "anon"}';
-select is((select count(*)::int from sega.objets), 101, 'un visiteur lit le catalogue public');
+select is((select count(*)::int from sega.objets), 2505, 'un visiteur lit le catalogue public');
 select throws_ok(
   $$select * from sega.possessions$$,
   '42501', null, 'un visiteur n''a aucun accès à sega.possessions'

@@ -115,6 +115,28 @@ async function televerserAvecReessai(supabase, chemin, webp) {
   throw new Error(`Upload ${chemin} : ${dernierErreur?.message}`);
 }
 
+const CONCURRENCE = 6;
+const TAILLE_PAGE = 1000;
+
+async function lireTousLesObjets(supabase) {
+  const tous = [];
+  for (let de = 0; ; de += TAILLE_PAGE) {
+    const a = de + TAILLE_PAGE - 1;
+    const { data, error } = await supabase
+      .from("objets")
+      .select("id, slug, image_path")
+      .order("annee", { ascending: true, nullsFirst: false })
+      .order("slug")
+      .order("id")
+      .range(de, a);
+    if (error) throw new Error(`Lecture objets impossible : ${error.message}`);
+    const page = data ?? [];
+    tous.push(...page);
+    if (page.length < TAILLE_PAGE) break;
+  }
+  return tous;
+}
+
 async function ecrireEnBase(forcer) {
   const { url, secretKey } = await resoudreConfigSupabase();
   const supabase = createClient(url, secretKey, {
@@ -122,55 +144,60 @@ async function ecrireEnBase(forcer) {
     auth: { persistSession: false, autoRefreshToken: false },
   });
 
-  const { data: objets, error } = await supabase
-    .from("objets")
-    .select("id, slug, image_path")
-    .order("annee", { ascending: true, nullsFirst: false })
-    .order("slug");
-  if (error) throw new Error(`Lecture objets impossible : ${error.message}`);
+  const objets = await lireTousLesObjets(supabase);
 
-  const cibles = (objets ?? []).filter(
+  const cibles = objets.filter(
     (o) => SOURCES[o.slug] && (forcer || !o.image_path),
   );
   console.log(
-    `Catalogue Sega DB : ${(objets ?? []).length} objet(s) en base, ${cibles.length} visuel(s) à importer.`,
+    `Catalogue Sega DB : ${objets.length} objet(s) en base, ${cibles.length} visuel(s) à importer (concurrence ${CONCURRENCE}).`,
   );
 
   const version = `v${Date.now().toString(36).slice(-5)}`;
   let importees = 0;
   let erreurs = 0;
+  let curseur = 0;
 
-  for (const objet of cibles) {
-    try {
-      const dl = await telechargerVisuel(objet.slug, SOURCES[objet.slug]);
-      const base = `${objet.slug}-${version}`;
+  async function traiterSuivant() {
+    while (curseur < cibles.length) {
+      const objet = cibles[curseur++];
+      try {
+        const dl = await telechargerVisuel(objet.slug, SOURCES[objet.slug]);
+        const base = `${objet.slug}-${version}`;
 
-      for (const taille of TAILLES) {
-        const webp = await sharp(dl.octets)
-          .resize({ width: taille, withoutEnlargement: true })
-          .webp({ quality: 88 })
-          .toBuffer();
-        await televerserAvecReessai(supabase, `${base}-${taille}.webp`, webp);
+        for (const taille of TAILLES) {
+          const webp = await sharp(dl.octets)
+            .resize({ width: taille, withoutEnlargement: true })
+            .webp({ quality: 88 })
+            .toBuffer();
+          await televerserAvecReessai(supabase, `${base}-${taille}.webp`, webp);
+        }
+
+        const { error: errMaj } = await supabase
+          .from("objets")
+          .update({ image_path: base, updated_at: new Date().toISOString() })
+          .eq("id", objet.id);
+        if (errMaj) {
+          throw new Error(`MAJ ${objet.slug} : ${errMaj.message}`);
+        }
+
+        importees++;
+        console.log(
+          `[${importees}/${cibles.length}] ${objet.slug} : ${dl.width}×${dl.height} → ${base}`,
+        );
+      } catch (err) {
+        erreurs++;
+        console.error(`Erreur ${objet.slug} : ${err.message}`);
       }
-
-      const { error: errMaj } = await supabase
-        .from("objets")
-        .update({ image_path: base, updated_at: new Date().toISOString() })
-        .eq("id", objet.id);
-      if (errMaj) {
-        throw new Error(`MAJ ${objet.slug} : ${errMaj.message}`);
-      }
-
-      importees++;
-      console.log(
-        `[${importees}/${cibles.length}] ${objet.slug} : ${dl.width}×${dl.height} → ${base}`,
-      );
-    } catch (err) {
-      erreurs++;
-      console.error(`Erreur ${objet.slug} : ${err.message}`);
+      await pause(60);
     }
-    await pause(120);
   }
+
+  const travailleurs = Array.from(
+    { length: Math.min(CONCURRENCE, Math.max(1, cibles.length)) },
+    () => traiterSuivant(),
+  );
+  await Promise.all(travailleurs);
 
   console.log(
     `Terminé : ${importees} visuel(s) publié(s) dans ${BUCKET}, ${erreurs} erreur(s).`,
