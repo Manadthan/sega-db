@@ -47,6 +47,7 @@ export type ObjetCatalogue = {
   marche: Marche;
   titre: string;
   titreOriginal: string | null;
+  developpeur: string | null;
   editeur: string | null;
   edition: string | null;
   numero: number | null;

@@ -15,6 +15,7 @@ export type FiltresCatalogue = {
   categorie: CategorieObjet | null;
   ere: EreSega | null;
   marche: Marche | null;
+  developpeur: string | null;
   editeur: string | null;
   edition: string | null;
   annee: string | null;
@@ -27,6 +28,7 @@ export const SANS_FILTRE: FiltresCatalogue = {
   categorie: null,
   ere: null,
   marche: null,
+  developpeur: null,
   editeur: null,
   edition: null,
   annee: null,
@@ -48,7 +50,27 @@ export function motsRecherche(texte: string): string[] {
   return normaliser(texte).split(/\s+/).filter(Boolean);
 }
 
-/** Lit tous les filtres du catalogue depuis les paramètres URL (accepte aussi ?plateforme=, ?serie=, ?region=). */
+/** Découpe une liste de développeurs séparés par `,`, `/` ou `;` en noms individuels. */
+export function extraireDeveloppeurs(valeur: string | null): string[] {
+  if (!valeur) return [];
+  return valeur
+    .split(/[,/;]+/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+}
+
+/** Découpe une chaîne d'édition multi-supports (`PS4 / PS5 / Switch / PC`) en consoles individuelles. */
+export function extraireConsoles(valeur: string | null): string[] {
+  if (!valeur) return [];
+  const propre = valeur.replace(/\s*\(\+\d+\)\s*$/, "").trim();
+  if (!propre) return [];
+  return propre
+    .split(/\s+\/\s+/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+}
+
+/** Lit tous les filtres du catalogue depuis les paramètres URL (accepte aussi ?plateforme=, ?serie=, ?region=, ?dev=, ?console=). */
 export function filtresDepuisParametres(recherche: string): FiltresCatalogue {
   const params = new URLSearchParams(recherche);
   const cat =
@@ -63,8 +85,11 @@ export function filtresDepuisParametres(recherche: string): FiltresCatalogue {
     categorie: CATEGORIES.find((c) => c.valeur === cat)?.valeur ?? null,
     ere: ERES.find((e) => e.valeur === ere)?.valeur ?? null,
     marche: MARCHES.find((m) => m.valeur === marche)?.valeur ?? null,
+    developpeur:
+      params.get("developpeur")?.trim() || params.get("dev")?.trim() || null,
     editeur: params.get("editeur")?.trim() || null,
-    edition: params.get("edition")?.trim() || null,
+    edition:
+      params.get("console")?.trim() || params.get("edition")?.trim() || null,
     annee: annee && /^\d{4}$/.test(annee) ? annee : null,
     q: params.get("q")?.trim() ?? "",
     collection:
@@ -81,6 +106,7 @@ export function versParametres(filtres: FiltresCatalogue): string {
   if (filtres.categorie) params.set("categorie", filtres.categorie);
   if (filtres.ere) params.set("ere", filtres.ere);
   if (filtres.marche) params.set("marche", filtres.marche.toLowerCase());
+  if (filtres.developpeur) params.set("developpeur", filtres.developpeur);
   if (filtres.editeur) params.set("editeur", filtres.editeur);
   if (filtres.edition) params.set("edition", filtres.edition);
   if (filtres.annee) params.set("annee", filtres.annee);
@@ -96,6 +122,7 @@ export function texteRechercheObjet(objet: ObjetCatalogue): string {
     [
       objet.titre,
       objet.titreOriginal,
+      objet.developpeur,
       objet.editeur,
       objet.edition,
       objet.reference,
@@ -106,12 +133,15 @@ export function texteRechercheObjet(objet: ObjetCatalogue): string {
   );
 }
 
-/** Filtre le catalogue par plateforme, série, région, éditeur, édition, année et recherche `?q=`. */
+/** Filtre le catalogue par plateforme, série, région, développeur, éditeur, console/édition, année et recherche `?q=`. */
 export function filtrerObjets(
   objets: readonly ObjetCatalogue[],
   filtres: FiltresCatalogue,
 ): ObjetCatalogue[] {
   const mots = motsRecherche(filtres.q);
+  const developpeurNormalise = filtres.developpeur
+    ? normaliser(filtres.developpeur)
+    : null;
   const editeurNormalise = filtres.editeur ? normaliser(filtres.editeur) : null;
   const editionNormalisee = filtres.edition
     ? normaliser(filtres.edition)
@@ -121,12 +151,22 @@ export function filtrerObjets(
     if (filtres.categorie && o.categorie !== filtres.categorie) return false;
     if (filtres.ere && o.ere !== filtres.ere) return false;
     if (filtres.marche && o.marche !== filtres.marche) return false;
+    if (
+      developpeurNormalise &&
+      !extraireDeveloppeurs(o.developpeur).some(
+        (d) => normaliser(d) === developpeurNormalise,
+      )
+    ) {
+      return false;
+    }
     if (editeurNormalise && normaliser(o.editeur ?? "") !== editeurNormalise) {
       return false;
     }
     if (
       editionNormalisee &&
-      normaliser(o.edition ?? "") !== editionNormalisee
+      !extraireConsoles(o.edition).some(
+        (c) => normaliser(c) === editionNormalisee,
+      )
     ) {
       return false;
     }
@@ -139,6 +179,19 @@ export function filtrerObjets(
   });
 }
 
+export function developpeursProposes(
+  objets: readonly ObjetCatalogue[],
+): string[] {
+  const parCle = new Map<string, string>();
+  for (const o of objets) {
+    for (const d of extraireDeveloppeurs(o.developpeur)) {
+      const cle = normaliser(d);
+      if (cle && !parCle.has(cle)) parCle.set(cle, d);
+    }
+  }
+  return [...parCle.values()].sort((a, b) => a.localeCompare(b, "fr"));
+}
+
 export function editeursProposes(objets: readonly ObjetCatalogue[]): string[] {
   return [
     ...new Set(
@@ -148,11 +201,14 @@ export function editeursProposes(objets: readonly ObjetCatalogue[]): string[] {
 }
 
 export function editionsProposees(objets: readonly ObjetCatalogue[]): string[] {
-  return [
-    ...new Set(
-      objets.map((o) => o.edition?.trim()).filter((e): e is string => !!e),
-    ),
-  ].sort((a, b) => a.localeCompare(b, "fr"));
+  const parCle = new Map<string, string>();
+  for (const o of objets) {
+    for (const c of extraireConsoles(o.edition)) {
+      const cle = normaliser(c);
+      if (cle && !parCle.has(cle)) parCle.set(cle, c);
+    }
+  }
+  return [...parCle.values()].sort((a, b) => a.localeCompare(b, "fr"));
 }
 
 export function anneesProposees(objets: readonly ObjetCatalogue[]): string[] {

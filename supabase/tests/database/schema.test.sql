@@ -1,13 +1,15 @@
 -- Tests pgTAP du socle Sega DB (schéma dédié `sega`) : tables, droits, RLS et possessions privées.
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(31);
+select plan(33);
 
 select has_table('sega', 'objets', 'table sega.objets');
+select has_column('sega', 'objets', 'developpeur', 'colonne developpeur sur sega.objets');
 select has_table('sega', 'profils', 'table sega.profils');
 select has_table('sega', 'possessions', 'table sega.possessions');
 select has_table('sega', 'souhaits', 'table sega.souhaits');
 select is((select count(*)::int from sega.objets), 2504, '2504 jeux Sega répartis sur les 9 plateformes');
+select ok((select count(*)::int from sega.objets where developpeur is not null) > 1000, 'plus de 1000 jeux ont un développeur renseigné');
 select is((select count(*)::int from sega.objets where categorie = 'sg-1000'), 64, '64 jeux SG-1000');
 select is((select count(*)::int from sega.objets where categorie = 'master-system'), 184, '184 jeux Master System');
 select is((select count(*)::int from sega.objets where categorie = 'mega-drive'), 254, '254 jeux Mega Drive');

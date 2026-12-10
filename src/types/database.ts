@@ -16,6 +16,7 @@ export type Database = {
           cree_le: string;
           date_sortie: string | null;
           details: string | null;
+          developpeur: string | null;
           editeur: string | null;
           edition: string | null;
           ere: Database["sega"]["Enums"]["ere_sega"];
@@ -38,6 +39,7 @@ export type Database = {
           cree_le?: string;
           date_sortie?: string | null;
           details?: string | null;
+          developpeur?: string | null;
           editeur?: string | null;
           edition?: string | null;
           ere: Database["sega"]["Enums"]["ere_sega"];
@@ -59,6 +61,7 @@ export type Database = {
           cree_le?: string;
           date_sortie?: string | null;
           details?: string | null;
+          developpeur?: string | null;
           editeur?: string | null;
           edition?: string | null;
           ere?: Database["sega"]["Enums"]["ere_sega"];

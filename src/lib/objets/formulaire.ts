@@ -18,6 +18,7 @@ export type DonneesObjetValide = {
   marche: Marche;
   titre: string;
   titre_original: string | null;
+  developpeur: string | null;
   editeur: string | null;
   edition: string | null;
   numero: number | null;
@@ -30,8 +31,7 @@ export type DonneesObjetValide = {
 };
 
 export type ResultatValidationObjet =
-  | { ok: true; donnees: DonneesObjetValide }
-  | { ok: false; erreurs: string[] };
+  { ok: true; donnees: DonneesObjetValide } | { ok: false; erreurs: string[] };
 
 /** Génère un slug propre (`a-z`, `0-9`, `-`, ≤ 120 caractères) à partir d'un titre. */
 export function genererSlug(titre: string): string {
@@ -149,6 +149,7 @@ export function validerObjetFormulaire(
       marche,
       titre,
       titre_original: lireTexteOptionnel(formData, "titre_original"),
+      developpeur: lireTexteOptionnel(formData, "developpeur"),
       editeur: lireTexteOptionnel(formData, "editeur"),
       edition: lireTexteOptionnel(formData, "edition"),
       numero,

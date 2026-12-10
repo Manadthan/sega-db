@@ -132,7 +132,18 @@ export function FormulaireObjet({ mode, objet }: Props) {
           </label>
         </div>
 
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <label className="flex flex-col gap-1.5 text-[13px] font-semibold text-texte-doux">
+            Développeur
+            <input
+              name="developpeur"
+              type="text"
+              defaultValue={objet?.developpeur ?? ""}
+              placeholder="Ex. Sonic Team, Sega AM2, Atlus…"
+              className={champ}
+            />
+          </label>
+
           <label className="flex flex-col gap-1.5 text-[13px] font-semibold text-texte-doux">
             Éditeur
             <input
@@ -145,12 +156,12 @@ export function FormulaireObjet({ mode, objet }: Props) {
           </label>
 
           <label className="flex flex-col gap-1.5 text-[13px] font-semibold text-texte-doux">
-            Édition / Support
+            Console / Support
             <input
               name="edition"
               type="text"
               defaultValue={objet?.edition ?? ""}
-              placeholder="Ex. Mega Drive, Dreamcast, Arcade (Model 2)…"
+              placeholder="Ex. Mega Drive, PS4 / PS5 / Switch / PC…"
               className={champ}
             />
           </label>

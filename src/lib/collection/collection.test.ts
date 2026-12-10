@@ -17,6 +17,7 @@ const objet = (id: string): ObjetCatalogue => ({
   marche: "US",
   titre: id,
   titreOriginal: null,
+  developpeur: null,
   editeur: "SEGA",
   edition: "Mega Drive",
   numero: null,

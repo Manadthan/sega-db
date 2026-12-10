@@ -65,6 +65,7 @@ describe("actions CRUD jeux (propriétaire)", () => {
           categorie: "mega-drive",
           ere: "sonic",
           marche: "US",
+          developpeur: "Sega Technical Institute, Sonic Team",
           editeur: "SEGA",
           annee: "1992",
         }),
@@ -75,6 +76,7 @@ describe("actions CRUD jeux (propriétaire)", () => {
       expect.objectContaining({
         slug: "sonic-the-hedgehog-2",
         titre: "Sonic the Hedgehog 2",
+        developpeur: "Sega Technical Institute, Sonic Team",
         image_path: null,
       }),
     );

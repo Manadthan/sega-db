@@ -10,6 +10,7 @@ const BASE: Omit<
   ere: "sonic",
   marche: "US",
   titreOriginal: null,
+  developpeur: null,
   editeur: "SEGA",
   edition: "Mega Drive",
   reference: null,

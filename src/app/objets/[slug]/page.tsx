@@ -115,9 +115,10 @@ export default async function PageObjet({
           />
           <Info libelle="Série" valeur={libelleEre(objet.ere)} />
           <Info libelle="Région" valeur={libelleMarche(objet.marche)} />
+          <Info libelle="Développeur" valeur={objet.developpeur} />
           <Info libelle="Éditeur" valeur={objet.editeur} />
           {objet.edition && (
-            <Info libelle="Édition / Support" valeur={objet.edition} />
+            <Info libelle="Console / Support" valeur={objet.edition} />
           )}
           {objet.numero !== null && (
             <Info libelle="Épisode" valeur={`#${objet.numero}`} />

@@ -5,6 +5,7 @@ import { calculerSuivi, verifierJetonSuivi } from "./suivi";
 
 const BASE = {
   titreOriginal: null,
+  developpeur: null,
   edition: null,
   numero: null,
   dateSortie: null,
@@ -23,6 +24,7 @@ const OBJETS: ObjetCatalogue[] = [
     ere: "sonic",
     marche: "US",
     titre: "Sonic the Hedgehog",
+    developpeur: "Sonic Team",
     editeur: "SEGA",
     edition: "Mega Drive",
     numero: 1,
@@ -38,6 +40,7 @@ const OBJETS: ObjetCatalogue[] = [
     ere: "sonic",
     marche: "US",
     titre: "Sonic the Hedgehog 2",
+    developpeur: "Sega Technical Institute, Sonic Team",
     editeur: "SEGA",
     edition: "Mega Drive",
     numero: 2,
@@ -53,6 +56,7 @@ const OBJETS: ObjetCatalogue[] = [
     ere: "autre",
     marche: "JAP",
     titre: "Shenmue",
+    developpeur: "Sega AM2",
     editeur: "SEGA",
     edition: "Dreamcast",
     numero: 1,
@@ -89,6 +93,18 @@ describe("calculerSuivi", () => {
       suggestedTitle: "Mega Drive · Sonic · Mega Drive · États-Unis",
       url: "https://sega-db.vercel.app/?categorie=mega-drive&ere=sonic&marche=us&edition=Mega+Drive",
     });
+  });
+
+  it("inclut ?developpeur= dans le filtrage et le titre suggéré", () => {
+    const res = calculerSuivi({
+      search: "?developpeur=Sega+AM2",
+      objets: OBJETS,
+      possessions,
+    });
+    expect(res.total).toBe(1);
+    expect(res.owned).toBe(0);
+    expect(res.suggestedTitle).toBe("Sega AM2");
+    expect(res.url).toBe("https://sega-db.vercel.app/?developpeur=Sega+AM2");
   });
 
   it("retombe sur « Sega DB » sans filtre", () => {

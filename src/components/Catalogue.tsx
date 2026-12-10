@@ -6,7 +6,7 @@ import { JaquetteObjet } from "@/components/JaquetteObjet";
 import { ZoomGrille } from "@/components/ZoomGrille";
 import {
   anneesProposees,
-  editeursProposes,
+  developpeursProposes,
   editionsProposees,
   filtrerObjets,
   filtresDepuisParametres,
@@ -99,8 +99,8 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
     }
   }
 
-  const editeurs = useMemo(() => editeursProposes(objets), [objets]);
-  const editions = useMemo(() => editionsProposees(objets), [objets]);
+  const developpeurs = useMemo(() => developpeursProposes(objets), [objets]);
+  const consoles = useMemo(() => editionsProposees(objets), [objets]);
   const annees = useMemo(() => anneesProposees(objets), [objets]);
 
   const affiches = useMemo(() => {
@@ -122,6 +122,7 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
     filtres.categorie !== null ||
     filtres.ere !== null ||
     filtres.marche !== null ||
+    filtres.developpeur !== null ||
     filtres.editeur !== null ||
     filtres.edition !== null ||
     filtres.annee !== null ||
@@ -174,12 +175,12 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
         type="search"
         value={filtres.q}
         onChange={(e) => appliquer({ q: e.currentTarget.value })}
-        placeholder="Rechercher un jeu, une série, une plateforme ou une réf. (Sonic, Shenmue, MK-1009…)"
+        placeholder="Rechercher un jeu, un studio, une console ou une réf. (Sonic, Atlus, PS3, MK-1009…)"
         aria-label="Rechercher dans le catalogue"
         className="h-11 w-full rounded-xl border border-champ bg-carte px-3.5 text-sm text-texte outline-none focus:border-accent"
       />
 
-      {/* Filtres URL : série, région, éditeur, édition, année (+ collection si connecté) */}
+      {/* Filtres URL : série, région, développeur, console/support, année (+ collection si connecté) */}
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
         <select
           aria-label="Série"
@@ -218,35 +219,37 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
           ))}
         </select>
 
-        <select
-          aria-label="Éditeur"
-          value={filtres.editeur ?? ""}
-          onChange={(e) =>
-            appliquer({ editeur: e.currentTarget.value || null })
-          }
-          className="h-10 rounded-lg border border-champ bg-carte px-2.5 text-xs font-medium text-texte"
-        >
-          <option value="">Tous les éditeurs</option>
-          {editeurs.map((ed) => (
-            <option key={ed} value={ed}>
-              {ed}
-            </option>
-          ))}
-        </select>
-
-        {editions.length > 0 && (
+        {developpeurs.length > 0 && (
           <select
-            aria-label="Édition"
+            aria-label="Développeur"
+            value={filtres.developpeur ?? ""}
+            onChange={(e) =>
+              appliquer({ developpeur: e.currentTarget.value || null })
+            }
+            className="h-10 rounded-lg border border-champ bg-carte px-2.5 text-xs font-medium text-texte"
+          >
+            <option value="">Tous les développeurs</option>
+            {developpeurs.map((dev) => (
+              <option key={dev} value={dev}>
+                {dev}
+              </option>
+            ))}
+          </select>
+        )}
+
+        {consoles.length > 0 && (
+          <select
+            aria-label="Console ou support"
             value={filtres.edition ?? ""}
             onChange={(e) =>
               appliquer({ edition: e.currentTarget.value || null })
             }
             className="h-10 rounded-lg border border-champ bg-carte px-2.5 text-xs font-medium text-texte"
           >
-            <option value="">Toutes les éditions</option>
-            {editions.map((ed) => (
-              <option key={ed} value={ed}>
-                {ed}
+            <option value="">Toutes les consoles</option>
+            {consoles.map((con) => (
+              <option key={con} value={con}>
+                {con}
               </option>
             ))}
           </select>

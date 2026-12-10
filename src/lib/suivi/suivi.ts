@@ -79,6 +79,7 @@ export function calculerSuivi({
     filtres.categorie ? libelleCategorie(filtres.categorie) : null,
     filtres.ere ? libelleEre(filtres.ere) : null,
     filtres.edition,
+    filtres.developpeur,
     filtres.editeur,
     filtres.annee,
     filtres.marche ? libelleMarche(filtres.marche) : null,
