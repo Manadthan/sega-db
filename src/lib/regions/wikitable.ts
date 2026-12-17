@@ -420,6 +420,18 @@ export type InfoboxJeu = {
 };
 
 /** Infobox d'un article de jeu : image et régions de sortie pour une console du catalogue. */
+/**
+ * Nom de fichier d'une image Wikipédia tel que MediaWiki le range : sans préfixe « File: » ou
+ * « Image: », espaces en tirets bas, première lettre en majuscule (le chemin MD5 en dépend).
+ */
+export function nomFichierWiki(image: string): string {
+  const nom = image
+    .replace(/^\s*(file|image)\s*:\s*/i, "")
+    .trim()
+    .replace(/\s+/g, "_");
+  return nom.charAt(0).toUpperCase() + nom.slice(1);
+}
+
 export function lireInfobox(
   wikitexte: string,
   console: string,

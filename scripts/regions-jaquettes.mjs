@@ -20,6 +20,7 @@ import {
   cleTitre,
   lireInfobox,
   lireListeJeux,
+  nomFichierWiki,
 } from "../src/lib/regions/wikitable.ts";
 import {
   candidatsRegion,
@@ -261,7 +262,7 @@ for (const objet of aChercherWikipedia) {
     r.sorties[region] = { titre: null, date, reference: null, source: "wikipedia" };
   }
   if (infobox.image && /\.(jpe?g|png|webp)$/i.test(infobox.image)) {
-    const fichier = infobox.image.replace(/ /g, "_");
+    const fichier = nomFichierWiki(infobox.image);
     const md5 = createHash("md5").update(fichier).digest("hex");
     imagesParDefaut.set(objet.slug, { fichier, md5 });
   }

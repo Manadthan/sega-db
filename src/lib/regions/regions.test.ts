@@ -7,7 +7,12 @@ import {
   regionsDuNom,
   urlBoite,
 } from "./libretro";
-import { cleTitre, lireInfobox, lireListeJeux } from "./wikitable";
+import {
+  cleTitre,
+  lireInfobox,
+  lireListeJeux,
+  nomFichierWiki,
+} from "./wikitable";
 
 // Extraits recopiés des sources (liste Wikipédia de la Mega Drive, base No-Intro, article Yakuza 0).
 const LISTE = `
@@ -111,6 +116,19 @@ describe("listes de jeux Wikipédia", () => {
       EU: "2018-08-01",
     });
     expect(lireInfobox("Pas un jeu", "PC")).toBeNull();
+  });
+});
+
+describe("nom de fichier d'une image Wikipédia", () => {
+  it("retire le préfixe File: / Image: et met la première lettre en majuscule", () => {
+    expect(nomFichierWiki("File:Humankind cover art.jpg")).toBe(
+      "Humankind_cover_art.jpg",
+    );
+    expect(nomFichierWiki("image: Dawn of War III Cover.png")).toBe(
+      "Dawn_of_War_III_Cover.png",
+    );
+    expect(nomFichierWiki("vt2box.jpg")).toBe("Vt2box.jpg");
+    expect(nomFichierWiki("Yakuza 0.jpg")).toBe("Yakuza_0.jpg");
   });
 });
 
