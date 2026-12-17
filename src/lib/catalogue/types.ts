@@ -17,7 +17,7 @@ export const CATEGORIES: readonly {
   { valeur: "saturn", libelle: "Sega Saturn", court: "Saturn" },
   { valeur: "dreamcast", libelle: "Dreamcast", court: "Dreamcast" },
   { valeur: "arcade", libelle: "Arcade", court: "Arcade" },
-  { valeur: "multi", libelle: "Multiplateforme", court: "Multi" },
+  { valeur: "multi", libelle: "Autres consoles", court: "Autres" },
 ];
 
 export const ERES: readonly { valeur: EreSega; libelle: string }[] = [
@@ -33,17 +33,34 @@ export const ERES: readonly { valeur: EreSega; libelle: string }[] = [
   { valeur: "autre", libelle: "Autres licences" },
 ];
 
-export const MARCHES: readonly { valeur: Marche; libelle: string }[] = [
-  { valeur: "JAP", libelle: "Japon" },
-  { valeur: "US", libelle: "États-Unis" },
-  { valeur: "EU", libelle: "Europe" },
+/** Régions de sortie, dans l'ordre de la bascule JAP / US / PAL (`EU` en base, affiché « PAL »). */
+export const MARCHES: readonly {
+  valeur: Marche;
+  libelle: string;
+  code: string;
+}[] = [
+  { valeur: "JAP", libelle: "Japon", code: "JAP" },
+  { valeur: "US", libelle: "Amérique du Nord", code: "US" },
+  { valeur: "EU", libelle: "Europe (PAL)", code: "PAL" },
 ];
+
+/** Version régionale d'un jeu (`sega.sorties`) : pas de ligne = pas sorti dans la région. */
+export type SortieRegion = {
+  region: Marche;
+  titre: string | null;
+  dateSortie: string | null;
+  reference: string | null;
+  imagePath: string | null;
+};
 
 export type ObjetCatalogue = {
   id: string;
   slug: string;
   categorie: CategorieObjet;
+  /** Console du jeu (une seule par objet) : « Mega Drive », « PS4 », « Switch »… */
+  console: string;
   ere: EreSega;
+  /** Région par défaut (première sortie connue). */
   marche: Marche;
   titre: string;
   titreOriginal: string | null;
@@ -58,6 +75,8 @@ export type ObjetCatalogue = {
   lienOfficiel: string | null;
   imagePath: string | null;
   imageUrl: string | null;
+  /** Sorties régionales, dans l'ordre JAP, US, PAL. */
+  sorties: SortieRegion[];
 };
 
 export const libelleCategorie = (c: CategorieObjet) =>
@@ -68,6 +87,10 @@ export const libelleEre = (e: EreSega) =>
 
 export const libelleMarche = (m: Marche) =>
   MARCHES.find((x) => x.valeur === m)?.libelle ?? m;
+
+/** Code court d'une région : JAP, US ou PAL. */
+export const codeMarche = (m: Marche) =>
+  MARCHES.find((x) => x.valeur === m)?.code ?? m;
 
 const FORMAT_DATE_FR = new Intl.DateTimeFormat("fr-FR", {
   day: "numeric",

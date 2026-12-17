@@ -3,7 +3,7 @@ import {
   anneesProposees,
   developpeursProposes,
   editeursProposes,
-  editionsProposees,
+  consolesProposees,
   filtrerObjets,
   filtresDepuisParametres,
   SANS_FILTRE,
@@ -20,7 +20,16 @@ const BASE = {
   lienOfficiel: null,
   imagePath: null,
   imageUrl: null,
+  sorties: [],
 };
+
+const sortie = (region: "JAP" | "US" | "EU", titre: string | null = null) => ({
+  region,
+  titre,
+  dateSortie: null,
+  reference: null,
+  imagePath: null,
+});
 
 const OBJETS: ObjetCatalogue[] = [
   {
@@ -30,6 +39,8 @@ const OBJETS: ObjetCatalogue[] = [
     categorie: "mega-drive",
     ere: "sonic",
     marche: "US",
+    console: "Mega Drive",
+    sorties: [sortie("JAP"), sortie("US"), sortie("EU")],
     titre: "Sonic the Hedgehog",
     titreOriginal: "ソニック・ザ・ヘッジホッグ",
     developpeur: "Sonic Team",
@@ -48,6 +59,8 @@ const OBJETS: ObjetCatalogue[] = [
     categorie: "dreamcast",
     ere: "autre",
     marche: "JAP",
+    console: "Dreamcast",
+    sorties: [sortie("JAP"), sortie("US"), sortie("EU")],
     titre: "Shenmue",
     titreOriginal: "シェンムー 一章 横須賀",
     developpeur: "Sega AM2",
@@ -62,15 +75,17 @@ const OBJETS: ObjetCatalogue[] = [
   {
     ...BASE,
     id: "3",
-    slug: "persona-5-royal-multi",
+    slug: "persona-5-royal-switch",
     categorie: "multi",
     ere: "persona-atlus",
     marche: "JAP",
+    console: "Switch",
+    sorties: [sortie("JAP"), sortie("US"), sortie("EU")],
     titre: "Persona 5 Royal",
     titreOriginal: "ペルソナ5 ザ・ロイヤル",
     developpeur: "Atlus",
     editeur: "SEGA / Atlus",
-    edition: "PS4 / PS5 / Switch / Xbox One / Xbox Series X|S / PC",
+    edition: "Switch",
     numero: 5,
     annee: 2019,
     reference: "PLJM-16428",
@@ -78,15 +93,17 @@ const OBJETS: ObjetCatalogue[] = [
   {
     ...BASE,
     id: "4",
-    slug: "bayonetta-multi",
+    slug: "bayonetta-ps3",
     categorie: "multi",
     ere: "autre",
     marche: "JAP",
+    console: "PS3",
+    sorties: [sortie("JAP", "Bayonetta Climax"), sortie("US")],
     titre: "Bayonetta",
     titreOriginal: "ベヨネッタ",
     developpeur: "PlatinumGames, Sonic Team",
     editeur: "SEGA",
-    edition: "Xbox 360 / PS3",
+    edition: "PS3",
     numero: 1,
     annee: 2009,
     reference: "BLJM-60174",
@@ -96,7 +113,7 @@ const OBJETS: ObjetCatalogue[] = [
 describe("filtres URL sega-db", () => {
   it("lit et sérialise les filtres (y compris ?plateforme=, ?serie=, ?dev=, ?console=, ?edition= et ?tri=)", () => {
     const f = filtresDepuisParametres(
-      "?categorie=mega-drive&ere=sonic&marche=us&developpeur=Sonic+Team&editeur=SEGA&edition=Mega+Drive&annee=1991&q=sonic+team&collection=possedes",
+      "?categorie=mega-drive&ere=sonic&marche=us&developpeur=Sonic+Team&editeur=SEGA&console=Mega+Drive&annee=1991&q=sonic+team&collection=possedes",
     );
     expect(f).toEqual({
       categorie: "mega-drive",
@@ -104,27 +121,27 @@ describe("filtres URL sega-db", () => {
       marche: "US",
       developpeur: "Sonic Team",
       editeur: "SEGA",
-      edition: "Mega Drive",
+      console: "Mega Drive",
       annee: "1991",
       q: "sonic team",
       collection: "possedes",
       tri: "anciens",
     });
     expect(versParametres(f)).toBe(
-      "?categorie=mega-drive&ere=sonic&marche=us&developpeur=Sonic+Team&editeur=SEGA&edition=Mega+Drive&annee=1991&q=sonic+team&collection=possedes",
+      "?categorie=mega-drive&ere=sonic&marche=us&developpeur=Sonic+Team&editeur=SEGA&console=Mega+Drive&annee=1991&q=sonic+team&collection=possedes",
     );
 
     const fAlias = filtresDepuisParametres(
-      "?plateforme=dreamcast&serie=yakuza&region=jap&dev=Atlus&console=PS3&tri=recents",
+      "?plateforme=dreamcast&serie=yakuza&region=jap&dev=Atlus&edition=PS3&tri=recents",
     );
     expect(fAlias.categorie).toBe("dreamcast");
     expect(fAlias.ere).toBe("yakuza");
     expect(fAlias.marche).toBe("JAP");
     expect(fAlias.developpeur).toBe("Atlus");
-    expect(fAlias.edition).toBe("PS3");
+    expect(fAlias.console).toBe("PS3");
     expect(fAlias.tri).toBe("recents");
     expect(versParametres(fAlias)).toBe(
-      "?categorie=dreamcast&ere=yakuza&marche=jap&developpeur=Atlus&edition=PS3&tri=recents",
+      "?categorie=dreamcast&ere=yakuza&marche=jap&developpeur=Atlus&console=PS3&tri=recents",
     );
 
     const fSouhaits = filtresDepuisParametres("?collection=souhaits");
@@ -140,20 +157,20 @@ describe("filtres URL sega-db", () => {
     ).toEqual(SANS_FILTRE);
   });
 
-  it("filtre par console non-Sega individuelle (ex. PS3 dans « Xbox 360 / PS3 »)", () => {
+  it("filtre par console, Sega ou non (un jeu par console)", () => {
     expect(
       filtrerObjets(OBJETS, {
         ...SANS_FILTRE,
-        edition: "PS3",
+        console: "ps3",
       }).map((o) => o.slug),
-    ).toEqual(["bayonetta-multi"]);
+    ).toEqual(["bayonetta-ps3"]);
 
     expect(
       filtrerObjets(OBJETS, {
         ...SANS_FILTRE,
-        edition: "Switch",
+        console: "Switch",
       }).map((o) => o.slug),
-    ).toEqual(["persona-5-royal-multi"]);
+    ).toEqual(["persona-5-royal-switch"]);
   });
 
   it("filtre par développeur (simple ou multi-studios) et cherche par studio dans ?q=", () => {
@@ -162,28 +179,43 @@ describe("filtres URL sega-db", () => {
         ...SANS_FILTRE,
         developpeur: "Sonic Team",
       }).map((o) => o.slug),
-    ).toEqual(["sonic-the-hedgehog-md", "bayonetta-multi"]);
+    ).toEqual(["sonic-the-hedgehog-md", "bayonetta-ps3"]);
 
     expect(
       filtrerObjets(OBJETS, {
         ...SANS_FILTRE,
         developpeur: "PlatinumGames",
       }).map((o) => o.slug),
-    ).toEqual(["bayonetta-multi"]);
+    ).toEqual(["bayonetta-ps3"]);
 
     expect(
       filtrerObjets(OBJETS, { ...SANS_FILTRE, q: "platinumgames" }).map(
         (o) => o.slug,
       ),
-    ).toEqual(["bayonetta-multi"]);
+    ).toEqual(["bayonetta-ps3"]);
   });
 
-  it("filtre par plateforme, édition et cherche dans les détails", () => {
+  it("filtre par région de sortie et cherche dans les titres régionaux", () => {
+    expect(
+      filtrerObjets(OBJETS, { ...SANS_FILTRE, marche: "EU" }).map(
+        (o) => o.slug,
+      ),
+    ).toEqual([
+      "sonic-the-hedgehog-md",
+      "shenmue-dc",
+      "persona-5-royal-switch",
+    ]);
+    expect(
+      filtrerObjets(OBJETS, { ...SANS_FILTRE, q: "climax" }).map((o) => o.slug),
+    ).toEqual(["bayonetta-ps3"]);
+  });
+
+  it("filtre par plateforme, console et cherche dans les détails", () => {
     expect(
       filtrerObjets(OBJETS, {
         ...SANS_FILTRE,
         categorie: "dreamcast",
-        edition: "Dreamcast",
+        console: "Dreamcast",
       }).map((o) => o.slug),
     ).toEqual(["shenmue-dc"]);
 
@@ -194,7 +226,7 @@ describe("filtres URL sega-db", () => {
     ).toEqual(["shenmue-dc"]);
   });
 
-  it("propose développeurs, consoles individuelles, éditeurs et années triés", () => {
+  it("propose développeurs, consoles (Sega d'abord), éditeurs et années triés", () => {
     expect(developpeursProposes(OBJETS)).toEqual([
       "Atlus",
       "PlatinumGames",
@@ -202,18 +234,10 @@ describe("filtres URL sega-db", () => {
       "Sonic Team",
     ]);
     expect(editeursProposes(OBJETS)).toEqual(["SEGA", "SEGA / Atlus"]);
-    expect(editionsProposees(OBJETS)).toEqual([
-      "Dreamcast",
-      "Mega Drive",
-      "PC",
-      "PS3",
-      "PS4",
-      "PS5",
-      "Switch",
-      "Xbox 360",
-      "Xbox One",
-      "Xbox Series X|S",
-    ]);
+    expect(consolesProposees(OBJETS)).toEqual({
+      sega: ["Mega Drive", "Dreamcast"],
+      autres: ["PS3", "Switch"],
+    });
     expect(anneesProposees(OBJETS)).toEqual(["2019", "2009", "1999", "1991"]);
   });
 

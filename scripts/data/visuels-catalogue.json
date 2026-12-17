@@ -343,59 +343,59 @@
     "url": "https://upload.wikimedia.org/wikipedia/en/7/75/CrazyTaxi_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "wikipedia"
   },
-  "super-monkey-ball-multi": {
+  "super-monkey-ball-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Monkey%20Ball%20(Japan)%20(Rev%202).png",
     "source": "libretro"
   },
-  "yakuza-multi": {
+  "yakuza-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Yakuza%20(USA).png",
     "source": "libretro"
   },
-  "valkyria-chronicles-multi": {
+  "valkyria-chronicles-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Valkyria%20Chronicles%20(USA).png",
     "source": "libretro"
   },
-  "bayonetta-multi": {
+  "bayonetta-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Bayonetta%20(Europe).png",
     "source": "libretro"
   },
-  "vanquish-multi": {
+  "vanquish-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Vanquish%20(Europe).png",
     "source": "libretro"
   },
-  "total-war-shogun-2-multi": {
+  "total-war-shogun-2-pc": {
     "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Shogun_2_Total_War_box_art.jpg",
     "source": "wikipedia"
   },
-  "yakuza-0-multi": {
+  "yakuza-0-ps3": {
     "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Yakuza0.jpg",
     "source": "wikipedia"
   },
-  "sonic-mania-multi": {
+  "sonic-mania-ps4": {
     "url": "https://art.gametdb.com/switch/coverHQ/US/ABD7C.jpg",
     "source": "gametdb"
   },
-  "persona-5-royal-multi": {
+  "persona-5-royal-ps4": {
     "url": "https://art.gametdb.com/switch/coverHQ/US/A42UC.jpg",
     "source": "gametdb"
   },
-  "yakuza-like-a-dragon-multi": {
+  "yakuza-like-a-dragon-ps4": {
     "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Yakuza_like_a_dragon_cover_art.jpg",
     "source": "wikipedia"
   },
-  "sonic-frontiers-multi": {
+  "sonic-frontiers-ps4": {
     "url": "https://art.gametdb.com/switch/coverHQ/US/A39ZA.jpg",
     "source": "gametdb"
   },
-  "like-a-dragon-infinite-wealth-multi": {
+  "like-a-dragon-infinite-wealth-ps4": {
     "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Like_a_Dragon_Infinite_Wealth_Cover_Art.jpg",
     "source": "wikipedia"
   },
-  "shin-megami-tensei-v-vengeance-multi": {
+  "shin-megami-tensei-v-vengeance-ps4": {
     "url": "https://art.gametdb.com/switch/coverHQ/US/BBXAC.jpg",
     "source": "gametdb"
   },
-  "metaphor-refantazio-multi": {
+  "metaphor-refantazio-ps4": {
     "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Metaphor_Refantazio_Cover_Art.png",
     "source": "wikipedia"
   },
@@ -3595,1203 +3595,1203 @@
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/World%20Series%20Baseball%2098%20(USA).png",
     "source": "libretro"
   },
-  "spy-hunter-multi": {
+  "spy-hunter-pc": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Spy%20Hunter%20(USA)%20(En%2CFr%2CEs).png",
     "source": "libretro"
   },
-  "altered-beast-multi": {
+  "altered-beast-pc": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Altered%20Beast%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "comix-zone-multi": {
+  "comix-zone-pc": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Comix%20Zone%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sega-rally-championship-multi": {
+  "sega-rally-championship-pc": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Rally%20Championship%20(Japan).png",
     "source": "libretro"
   },
-  "sega-smash-pack-multi": {
+  "sega-smash-pack-pc": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sega%20Smash%20Pack%20(USA).png",
     "source": "libretro"
   },
-  "chuchu-rocket-multi": {
+  "chuchu-rocket-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/ChuChu%20Rocket!%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs).png",
     "source": "libretro"
   },
-  "columns-crown-multi": {
+  "columns-crown-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Columns%20Crown%20(Japan).png",
     "source": "libretro"
   },
-  "ecco-the-dolphin-defender-of-the-future-multi": {
+  "ecco-the-dolphin-defender-of-the-future-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Ecco%20the%20Dolphin%20-%20Defender%20of%20the%20Future%20(USA).png",
     "source": "libretro"
   },
-  "nfl-2k2-multi": {
+  "nfl-2k2-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/NFL%202K2%20(Japan).png",
     "source": "libretro"
   },
-  "puyo-pop-multi": {
+  "puyo-pop-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Puyo%20Pop%20(USA)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "rez-multi": {
+  "rez-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Rez%20(Japan)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "sega-bass-fishing-multi": {
+  "sega-bass-fishing-pc": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sega%20Bass%20Fishing%20(USA).png",
     "source": "libretro"
   },
-  "sonic-advance-multi": {
+  "sonic-advance-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Advance%20(Japan)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "sonic-adventure-2-battle-multi": {
+  "sonic-adventure-2-battle-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Sonic%20Adventure%202%20-%20Battle%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs).png",
     "source": "libretro"
   },
-  "vampire-night-multi": {
+  "vampire-night-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Vampire%20Night%20(Japan).png",
     "source": "libretro"
   },
-  "aero-elite-combat-academy-multi": {
+  "aero-elite-combat-academy-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Aero%20Elite%20-%20Combat%20Academy%20(USA).png",
     "source": "libretro"
   },
-  "altered-beast-guardian-of-the-realms-multi": {
+  "altered-beast-guardian-of-the-realms-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Altered%20Beast%20-%20Guardian%20of%20the%20Realms%20(USA).png",
     "source": "libretro"
   },
-  "baseball-advance-multi": {
+  "baseball-advance-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Baseball%20Advance%20(USA).png",
     "source": "libretro"
   },
-  "crazy-taxi-3-high-roller-multi": {
+  "crazy-taxi-3-high-roller-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Crazy%20Taxi%203%20-%20High%20Roller%20(USA).png",
     "source": "libretro"
   },
-  "crazy-taxi-multi": {
+  "crazy-taxi-pc": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Crazy%20Taxi%20(Japan).png",
     "source": "libretro"
   },
-  "gunvalkyrie-multi": {
+  "gunvalkyrie-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Gunvalkyrie%20(USA).png",
     "source": "libretro"
   },
-  "headhunter-multi": {
+  "headhunter-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Headhunter%20(USA).png",
     "source": "libretro"
   },
-  "home-run-king-multi": {
+  "home-run-king-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Home%20Run%20King%20(USA).png",
     "source": "libretro"
   },
-  "jet-set-radio-future-multi": {
+  "jet-set-radio-future-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Jet%20Set%20Radio%20Future%20(USA).png",
     "source": "libretro"
   },
-  "nba-2k2-multi": {
+  "nba-2k2-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/NBA%202K2%20(Japan).png",
     "source": "libretro"
   },
-  "nba-2k3-multi": {
+  "nba-2k3-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/NBA%202K3%20(Japan).png",
     "source": "libretro"
   },
-  "ncaa-college-basketball-2k3-multi": {
+  "ncaa-college-basketball-2k3-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/NCAA%20College%20Basketball%202K3%20(USA).png",
     "source": "libretro"
   },
-  "nfl-2k3-multi": {
+  "nfl-2k3-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/NFL%202K3%20(Japan).png",
     "source": "libretro"
   },
-  "online-games-dai-guru-guru-onsen-multi": {
+  "online-games-dai-guru-guru-onsen-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Online%20Games%20-%20Dai%20Guru%20Guru%20Onsen%20(Japan).png",
     "source": "libretro"
   },
-  "panzer-dragoon-orta-multi": {
+  "panzer-dragoon-orta-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Panzer%20Dragoon%20Orta%20(USA).png",
     "source": "libretro"
   },
-  "phantasy-star-online-episode-i-and-ii-multi": {
+  "phantasy-star-online-episode-i-and-ii-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Phantasy%20Star%20Online%20Episode%20I%20_%20II%20(Japan)%20(Rev%203).png",
     "source": "libretro"
   },
-  "sega-bass-fishing-duel-multi": {
+  "sega-bass-fishing-duel-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Bass%20Fishing%20Duel%20(USA).png",
     "source": "libretro"
   },
-  "sega-gt-2002-multi": {
+  "sega-gt-2002-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Sega%20GT%202002%20(USA).png",
     "source": "libretro"
   },
-  "sega-soccer-slam-multi": {
+  "sega-soccer-slam-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Soccer%20Slam%20(USA).png",
     "source": "libretro"
   },
-  "shenmue-ii-multi": {
+  "shenmue-ii-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Shenmue%20II%20(USA).png",
     "source": "libretro"
   },
-  "shining-soul-multi": {
+  "shining-soul-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Shining%20Soul%20(Japan).png",
     "source": "libretro"
   },
-  "shinobi-multi": {
+  "shinobi-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shinobi%20(Japan).png",
     "source": "libretro"
   },
-  "skies-of-arcadia-legends-multi": {
+  "skies-of-arcadia-legends-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Skies%20of%20Arcadia%20Legends%20(USA).png",
     "source": "libretro"
   },
-  "sonic-advance-2-multi": {
+  "sonic-advance-2-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Advance%202%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sonic-mega-collection-multi": {
+  "sonic-mega-collection-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Sonic%20Mega%20Collection%20(Japan).png",
     "source": "libretro"
   },
-  "space-channel-5-multi": {
+  "space-channel-5-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Space%20Channel%205%20(Japan).png",
     "source": "libretro"
   },
-  "space-channel-5-part-2-multi": {
+  "space-channel-5-part-2-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Space%20Channel%205%20Part%202%20(Japan).png",
     "source": "libretro"
   },
-  "super-monkey-ball-2-multi": {
+  "super-monkey-ball-2-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Monkey%20Ball%202%20(Japan).png",
     "source": "libretro"
   },
-  "super-monkey-ball-jr-multi": {
+  "super-monkey-ball-jr-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Monkey%20Ball%20Jr.%20(USA).png",
     "source": "libretro"
   },
-  "switch-multi": {
+  "switch-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Switch%20(Japan).png",
     "source": "libretro"
   },
-  "the-house-of-the-dead-iii-multi": {
+  "the-house-of-the-dead-iii-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/House%20of%20the%20Dead%20III%2C%20The%20(USA).png",
     "source": "libretro"
   },
-  "the-pinball-of-the-dead-multi": {
+  "the-pinball-of-the-dead-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pinball%20of%20the%20Dead%2C%20The%20(Japan).png",
     "source": "libretro"
   },
-  "the-revenge-of-shinobi-multi": {
+  "the-revenge-of-shinobi-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Revenge%20of%20Shinobi%2C%20The%20(USA).png",
     "source": "libretro"
   },
-  "toejam-and-earl-iii-mission-to-earth-multi": {
+  "toejam-and-earl-iii-mission-to-earth-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/ToeJam%20%26%20Earl%20III%20-%20Mission%20to%20Earth%20(USA).png",
     "source": "libretro"
   },
-  "virtua-cop-elite-edition-multi": {
+  "virtua-cop-elite-edition-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Virtua%20Cop%20-%20Elite%20Edition%20(Europe).png",
     "source": "libretro"
   },
-  "virtua-fighter-4-multi": {
+  "virtua-fighter-4-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Virtua%20Fighter%204%20(Japan%2C%20Asia).png",
     "source": "libretro"
   },
-  "virtua-tennis-multi": {
+  "virtua-tennis-pc": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Virtua%20Tennis%20(USA).png",
     "source": "libretro"
   },
-  "world-series-baseball-2k3-multi": {
+  "world-series-baseball-2k3-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/World%20Series%20Baseball%202K3%20(USA).png",
     "source": "libretro"
   },
-  "world-series-baseball-multi": {
+  "world-series-baseball-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/World%20Series%20Baseball%20(USA).png",
     "source": "libretro"
   },
-  "amazing-island-multi": {
+  "amazing-island-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Amazing%20Island%20(USA).png",
     "source": "libretro"
   },
-  "astro-boy-omega-factor-multi": {
+  "astro-boy-omega-factor-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Astro%20Boy%20-%20Omega%20Factor%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "billy-hatcher-and-the-giant-egg-multi": {
+  "billy-hatcher-and-the-giant-egg-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Billy%20Hatcher%20and%20the%20Giant%20Egg%20(USA).png",
     "source": "libretro"
   },
-  "crazy-taxi-catch-a-ride-multi": {
+  "crazy-taxi-catch-a-ride-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Crazy%20Taxi%20-%20Catch%20a%20Ride%20(USA).png",
     "source": "libretro"
   },
-  "cyber-troopers-virtual-on-marz-multi": {
+  "cyber-troopers-virtual-on-marz-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Cyber%20Troopers%20-%20Virtual-On%20Marz%20(USA).png",
     "source": "libretro"
   },
-  "espn-college-hoops-multi": {
+  "espn-college-hoops-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/ESPN%20College%20Hoops%20(USA)%20(v1.02).png",
     "source": "libretro"
   },
-  "espn-nba-basketball-multi": {
+  "espn-nba-basketball-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/ESPN%20NBA%20Basketball%20(USA).png",
     "source": "libretro"
   },
-  "espn-nfl-football-multi": {
+  "espn-nfl-football-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/ESPN%20NFL%20Football%20(USA).png",
     "source": "libretro"
   },
-  "f-zero-gx-multi": {
+  "f-zero-gx-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/F-Zero%20GX%20(Japan).png",
     "source": "libretro"
   },
-  "initial-d-special-stage-multi": {
+  "initial-d-special-stage-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Initial%20D%20-%20Special%20Stage%20(Japan)%20(v2.00).png",
     "source": "libretro"
   },
-  "j-league-pro-soccer-club-o-tsukurou-3-multi": {
+  "j-league-pro-soccer-club-o-tsukurou-3-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/J.League%20Pro%20Soccer%20Club%20o%20Tsukurou!%203%20(Japan).png",
     "source": "libretro"
   },
-  "jet-set-radio-multi": {
+  "jet-set-radio-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Jet%20Set%20Radio%20(Europe).png",
     "source": "libretro"
   },
-  "new-roommania-porori-seishun-multi": {
+  "new-roommania-porori-seishun-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/New%20Roommania%20-%20Porori%20Seishun%20(Japan).png",
     "source": "libretro"
   },
-  "nightshade-multi": {
+  "nightshade-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Nightshade%20(USA).png",
     "source": "libretro"
   },
-  "otogi-myth-of-demons-multi": {
+  "otogi-myth-of-demons-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Otogi%20-%20Myth%20of%20Demons%20(USA).png",
     "source": "libretro"
   },
-  "phantasy-star-online-episode-iii-c-a-r-d-revolution-multi": {
+  "phantasy-star-online-episode-iii-c-a-r-d-revolution-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Phantasy%20Star%20Online%20Episode%20III%20-%20C.A.R.D.%20Revolution%20(Japan).png",
     "source": "libretro"
   },
-  "pro-yakyuu-team-o-tsukurou-2-multi": {
+  "pro-yakyuu-team-o-tsukurou-2-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Pro%20Yakyuu%20Team%20o%20Tsukurou!%202%20(Japan).png",
     "source": "libretro"
   },
-  "pro-yakyuu-team-o-tsukurou-2003-multi": {
+  "pro-yakyuu-team-o-tsukurou-2003-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Pro%20Yakyuu%20Team%20o%20Tsukurou!%202003%20(Japan).png",
     "source": "libretro"
   },
-  "rent-a-hero-no-1-multi": {
+  "rent-a-hero-no-1-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Rent-A-Hero%20No.%201%20(Japan).png",
     "source": "libretro"
   },
-  "sakura-taisen-atsuki-chishio-ni-multi": {
+  "sakura-taisen-atsuki-chishio-ni-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sakura%20Taisen%20-%20Atsuki%20Chishio%20ni%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-1-phantasy-star-generation-1-multi": {
+  "sega-ages-2500-series-vol-1-phantasy-star-generation-1-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%201%20-%20Phantasy%20Star%20Generation-1%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-2-monaco-gp-multi": {
+  "sega-ages-2500-series-vol-2-monaco-gp-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%202%20-%20Monaco%20GP%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-3-fantasy-zone-multi": {
+  "sega-ages-2500-series-vol-3-fantasy-zone-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%203%20-%20Fantasy%20Zone%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-4-space-harrier-multi": {
+  "sega-ages-2500-series-vol-4-space-harrier-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%204%20-%20Space%20Harrier%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-5-golden-axe-multi": {
+  "sega-ages-2500-series-vol-5-golden-axe-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%205%20-%20Golden%20Axe%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-6-ichini-no-tant-r-to-bonanza-bros-multi": {
+  "sega-ages-2500-series-vol-6-ichini-no-tant-r-to-bonanza-bros-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%206%20-%20Ichini%20no%20Tant-R%20to%20Bonanza%20Bros.%20(Japan).png",
     "source": "libretro"
   },
-  "sega-arcade-gallery-multi": {
+  "sega-arcade-gallery-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sega%20Arcade%20Gallery%20(USA).png",
     "source": "libretro"
   },
-  "sega-gt-online-multi": {
+  "sega-gt-online-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Sega%20GT%20Online%20(USA).png",
     "source": "libretro"
   },
-  "shining-soul-ii-multi": {
+  "shining-soul-ii-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Shining%20Soul%20II%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-adventure-dx-directors-cut-multi": {
+  "sonic-adventure-dx-directors-cut-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Sonic%20Adventure%20DX%20-%20Director's%20Cut%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs).png",
     "source": "libretro"
   },
-  "sonic-heroes-multi": {
+  "sonic-heroes-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sonic%20Heroes%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sonic-pinball-party-multi": {
+  "sonic-pinball-party-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Pinball%20Party%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "space-channel-5-ulalas-cosmic-attack-multi": {
+  "space-channel-5-ulalas-cosmic-attack-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Space%20Channel%205%20-%20Ulala's%20Cosmic%20Attack%20(USA).png",
     "source": "libretro"
   },
-  "the-king-of-route-66-multi": {
+  "the-king-of-route-66-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/King%20of%20Route%2066%2C%20The%20(USA).png",
     "source": "libretro"
   },
-  "virtua-fighter-4-evolution-multi": {
+  "virtua-fighter-4-evolution-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Virtua%20Fighter%204%20-%20Evolution%20(Japan).png",
     "source": "libretro"
   },
-  "astro-boy-multi": {
+  "astro-boy-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Astro%20Boy%20(USA).png",
     "source": "libretro"
   },
-  "blood-will-tell-tezuka-osamus-dororo-multi": {
+  "blood-will-tell-tezuka-osamus-dororo-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Blood%20Will%20Tell%20-%20Tezuka%20Osamu's%20Dororo%20(USA).png",
     "source": "libretro"
   },
-  "espn-college-hoops-2k5-multi": {
+  "espn-college-hoops-2k5-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/ESPN%20College%20Hoops%202K5%20(USA).png",
     "source": "libretro"
   },
-  "espn-major-league-baseball-multi": {
+  "espn-major-league-baseball-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/ESPN%20Major%20League%20Baseball%20(USA).png",
     "source": "libretro"
   },
-  "espn-nba-2k5-multi": {
+  "espn-nba-2k5-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/ESPN%20NBA%202K5%20(USA).png",
     "source": "libretro"
   },
-  "espn-nfl-2k5-multi": {
+  "espn-nfl-2k5-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/ESPN%20NFL%202K5%20(USA).png",
     "source": "libretro"
   },
-  "feel-the-magic-xy-xx-multi": {
+  "feel-the-magic-xy-xx-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Feel%20the%20Magic%20-%20XY-XX%20(USA)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "finny-the-fish-and-the-seven-waters-multi": {
+  "finny-the-fish-and-the-seven-waters-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Finny%20the%20Fish%20_%20the%20Seven%20Waters%20(USA).png",
     "source": "libretro"
   },
-  "headhunter-redemption-multi": {
+  "headhunter-redemption-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Headhunter%20-%20Redemption%20(USA).png",
     "source": "libretro"
   },
-  "j-league-pro-soccer-club-o-tsukurou-04-multi": {
+  "j-league-pro-soccer-club-o-tsukurou-04-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/J.League%20Pro%20Soccer%20Club%20o%20Tsukurou!%20'04%20(Japan).png",
     "source": "libretro"
   },
-  "lilliput-oukoku-lillimoni-to-issho-puni-multi": {
+  "lilliput-oukoku-lillimoni-to-issho-puni-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Lilliput%20Oukoku%20-%20Lillimoni%20to%20Issho%20Puni!%20(Japan).png",
     "source": "libretro"
   },
-  "otogi-2-immortal-warriors-multi": {
+  "otogi-2-immortal-warriors-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Otogi%202%20-%20Immortal%20Warriors%20(USA).png",
     "source": "libretro"
   },
-  "outrun-2-multi": {
+  "outrun-2-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/OutRun%202%20(USA).png",
     "source": "libretro"
   },
-  "puyo-pop-fever-multi": {
+  "puyo-pop-fever-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Puyo%20Pop%20Fever%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sakura-taisen-monogatari-mysterious-paris-multi": {
+  "sakura-taisen-monogatari-mysterious-paris-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sakura%20Taisen%20Monogatari%20-%20Mysterious%20Paris%20(Japan).png",
     "source": "libretro"
   },
-  "sakura-taisen-v-episode-0-kouya-no-samurai-musume-multi": {
+  "sakura-taisen-v-episode-0-kouya-no-samurai-musume-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sakura%20Taisen%20V%20Episode%200%20-%20Kouya%20no%20Samurai%20Musume%20(Japan).png",
     "source": "libretro"
   },
-  "samurai-jack-the-shadow-of-aku-multi": {
+  "samurai-jack-the-shadow-of-aku-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Samurai%20Jack%20-%20The%20Shadow%20of%20Aku%20(USA).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-10-after-burner-ii-multi": {
+  "sega-ages-2500-series-vol-10-after-burner-ii-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2010%20-%20After%20Burner%20II%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-12-puyo-puyo-tsuu-perfect-set-multi": {
+  "sega-ages-2500-series-vol-12-puyo-puyo-tsuu-perfect-set-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2012%20-%20Puyo%20Puyo%20Tsuu%20-%20Perfect%20Set%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-13-outrun-multi": {
+  "sega-ages-2500-series-vol-13-outrun-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2013%20-%20OutRun%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-14-alien-syndrome-multi": {
+  "sega-ages-2500-series-vol-14-alien-syndrome-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2014%20-%20Alien%20Syndrome%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-15-decathlete-collection-multi": {
+  "sega-ages-2500-series-vol-15-decathlete-collection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2015%20-%20DecAthlete%20Collection%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-16-virtua-fighter-2-multi": {
+  "sega-ages-2500-series-vol-16-virtua-fighter-2-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2016%20-%20Virtua%20Fighter%202%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-8-virtua-racing-flatout-multi": {
+  "sega-ages-2500-series-vol-8-virtua-racing-flatout-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%208%20-%20Virtua%20Racing%20-%20FlatOut%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-9-gain-ground-multi": {
+  "sega-ages-2500-series-vol-9-gain-ground-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%209%20-%20Gain%20Ground%20(Japan).png",
     "source": "libretro"
   },
-  "sega-superstars-multi": {
+  "sega-superstars-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Superstars%20(Japan).png",
     "source": "libretro"
   },
-  "shining-force-resurrection-of-the-dark-dragon-multi": {
+  "shining-force-resurrection-of-the-dark-dragon-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Shining%20Force%20-%20Resurrection%20of%20the%20Dark%20Dragon%20(USA).png",
     "source": "libretro"
   },
-  "shining-tears-multi": {
+  "shining-tears-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shining%20Tears%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-advance-3-multi": {
+  "sonic-advance-3-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Advance%203%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sonic-battle-multi": {
+  "sonic-battle-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Battle%20(Japan)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "sonic-mega-collection-plus-multi": {
+  "sonic-mega-collection-plus-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sonic%20Mega%20Collection%20Plus%20(Japan).png",
     "source": "libretro"
   },
-  "virtua-quest-multi": {
+  "virtua-quest-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Virtua%20Quest%20(USA).png",
     "source": "libretro"
   },
-  "bleach-advance-kurenai-ni-somaru-soul-society-multi": {
+  "bleach-advance-kurenai-ni-somaru-soul-society-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Bleach%20Advance%20-%20Kurenai%20ni%20Somaru%20Soul%20Society%20(Japan).png",
     "source": "libretro"
   },
-  "bleach-gc-tasogare-ni-mamieru-shinigami-multi": {
+  "bleach-gc-tasogare-ni-mamieru-shinigami-gamecube": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Bleach%20GC%20-%20Tasogare%20ni%20Mamieru%20Shinigami%20(Japan).png",
     "source": "libretro"
   },
-  "code-of-the-samurai-multi": {
+  "code-of-the-samurai-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Code%20of%20the%20Samurai%20(Europe).png",
     "source": "libretro"
   },
-  "gunstar-super-heroes-multi": {
+  "gunstar-super-heroes-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Gunstar%20Super%20Heroes%20(Japan).png",
     "source": "libretro"
   },
-  "iron-phoenix-multi": {
+  "iron-phoenix-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Iron%20Phoenix%20(USA).png",
     "source": "libretro"
   },
-  "pro-yakyuu-team-o-tsukurou-3-multi": {
+  "pro-yakyuu-team-o-tsukurou-3-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Pro%20Yakyuu%20Team%20o%20Tsukurou!%203%20(Japan).png",
     "source": "libretro"
   },
-  "puyo-puyo-fever-2-multi": {
+  "puyo-puyo-fever-2-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Puyo%20Puyo%20Fever%202%20(Japan).png",
     "source": "libretro"
   },
-  "sakura-wars-so-long-my-love-multi": {
+  "sakura-wars-so-long-my-love-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sakura%20Wars%20-%20So%20Long%2C%20My%20Love%20(USA)%20(Disc%201)%20(English%20Voice%20Over).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-17-phantasy-star-generation-2-multi": {
+  "sega-ages-2500-series-vol-17-phantasy-star-generation-2-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2017%20-%20Phantasy%20Star%20Generation-2%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-18-dragon-force-multi": {
+  "sega-ages-2500-series-vol-18-dragon-force-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2018%20-%20Dragon%20Force%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-19-fighting-vipers-multi": {
+  "sega-ages-2500-series-vol-19-fighting-vipers-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2019%20-%20Fighting%20Vipers%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-23-sega-memorial-selection-multi": {
+  "sega-ages-2500-series-vol-23-sega-memorial-selection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2023%20-%20Sega%20Memorial%20Selection%20(Japan).png",
     "source": "libretro"
   },
-  "sega-casino-multi": {
+  "sega-casino-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Sega%20Casino%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sega-classics-collection-multi": {
+  "sega-classics-collection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Classics%20Collection%20(USA).png",
     "source": "libretro"
   },
-  "shadow-the-hedgehog-multi": {
+  "shadow-the-hedgehog-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shadow%20the%20Hedgehog%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "shining-force-neo-multi": {
+  "shining-force-neo-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shining%20Force%20Neo%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-gems-collection-multi": {
+  "sonic-gems-collection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sonic%20Gems%20Collection%20(Japan)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "sonic-rush-multi": {
+  "sonic-rush-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Sonic%20Rush%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "spartan-total-warrior-multi": {
+  "spartan-total-warrior-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Spartan%20-%20Total%20Warrior%20(USA).png",
     "source": "libretro"
   },
-  "spikeout-battle-street-multi": {
+  "spikeout-battle-street-xbox": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Spikeout%20-%20Battle%20Street%20(USA).png",
     "source": "libretro"
   },
-  "super-monkey-ball-deluxe-multi": {
+  "super-monkey-ball-deluxe-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Super%20Monkey%20Ball%20Deluxe%20(Japan).png",
     "source": "libretro"
   },
-  "super-monkey-ball-touch-and-roll-multi": {
+  "super-monkey-ball-touch-and-roll-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Super%20Monkey%20Ball%20-%20Touch%20_%20Roll%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "the-rub-rabbits-multi": {
+  "the-rub-rabbits-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Rub%20Rabbits!%2C%20The%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "virtua-tennis-world-tour-multi": {
+  "virtua-tennis-world-tour-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Virtua%20Tennis%20-%20World%20Tour%20(USA).png",
     "source": "libretro"
   },
-  "world-snooker-championship-2005-multi": {
+  "world-snooker-championship-2005-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/World%20Snooker%20Championship%202005%20(Europe).png",
     "source": "libretro"
   },
-  "bleach-the-blade-of-fate-multi": {
+  "bleach-the-blade-of-fate-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Bleach%20-%20The%20Blade%20of%20Fate%20(USA).png",
     "source": "libretro"
   },
-  "charlottes-web-multi": {
+  "charlottes-web-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Charlotte's%20Web%20(USA).png",
     "source": "libretro"
   },
-  "initial-d-street-stage-multi": {
+  "initial-d-street-stage-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Initial%20D%20-%20Street%20Stage%20(Japan).png",
     "source": "libretro"
   },
-  "jissen-pachi-slot-hisshouhou-ds-aladdin-ii-evolution-multi": {
+  "jissen-pachi-slot-hisshouhou-ds-aladdin-ii-evolution-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Jissen%20Pachi-Slot%20Hisshouhou!%20DS%20-%20Aladdin%20II%20Evolution%20(Japan).png",
     "source": "libretro"
   },
-  "jukugon-multi": {
+  "jukugon-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Jukugon%20(Japan).png",
     "source": "libretro"
   },
-  "mind-quiz-your-brain-coach-multi": {
+  "mind-quiz-your-brain-coach-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Mind%20Quiz%20-%20Your%20Brain%20Coach%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "mystery-dungeon-shiren-the-wanderer-multi": {
+  "mystery-dungeon-shiren-the-wanderer-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Mystery%20Dungeon%20-%20Shiren%20the%20Wanderer%20(USA).png",
     "source": "libretro"
   },
-  "outrun-2006-coast-2-coast-multi": {
+  "outrun-2006-coast-2-coast-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/OutRun%202006%20-%20Coast%202%20Coast%20(USA)%20(En%2CFr%2CEs).png",
     "source": "libretro"
   },
-  "phantasy-star-universe-multi": {
+  "phantasy-star-universe-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Phantasy%20Star%20Universe%20(Japan).png",
     "source": "libretro"
   },
-  "pro-soccer-club-o-tsukurou-europe-championship-multi": {
+  "pro-soccer-club-o-tsukurou-europe-championship-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Pro%20Soccer%20Club%20o%20Tsukurou!%20Europe%20Championship%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-22-advanced-daisenryaku-deutsch-dengeki-sakusen-multi": {
+  "sega-ages-2500-series-vol-22-advanced-daisenryaku-deutsch-dengeki-sakusen-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2022%20-%20Advanced%20Daisenryaku%20-%20Deutsch%20Dengeki%20Sakusen%20(Japan)%20(v2.00).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-24-last-bronx-tokyo-bangaichi-multi": {
+  "sega-ages-2500-series-vol-24-last-bronx-tokyo-bangaichi-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2024%20-%20Last%20Bronx%20-%20Tokyo%20Bangaichi%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-25-gunstar-heroes-treasure-box-multi": {
+  "sega-ages-2500-series-vol-25-gunstar-heroes-treasure-box-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2025%20-%20Gunstar%20Heroes%20-%20Treasure%20Box%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-26-dynamite-deka-multi": {
+  "sega-ages-2500-series-vol-26-dynamite-deka-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2026%20-%20Dynamite%20Deka%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-27-panzer-dragoon-multi": {
+  "sega-ages-2500-series-vol-27-panzer-dragoon-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2027%20-%20Panzer%20Dragoon%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-28-tetris-collection-multi": {
+  "sega-ages-2500-series-vol-28-tetris-collection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2028%20-%20Tetris%20Collection%20(Japan).png",
     "source": "libretro"
   },
-  "sega-genesis-collection-multi": {
+  "sega-genesis-collection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Genesis%20Collection%20(USA).png",
     "source": "libretro"
   },
-  "sega-rally-2006-multi": {
+  "sega-rally-2006-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Rally%202006%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-riders-multi": {
+  "sonic-riders-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sonic%20Riders%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sonic-rivals-multi": {
+  "sonic-rivals-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Sonic%20Rivals%20(USA).png",
     "source": "libretro"
   },
-  "sonic-the-hedgehog-genesis-multi": {
+  "sonic-the-hedgehog-genesis-gba": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20The%20Hedgehog%20-%20Genesis%20(USA).png",
     "source": "libretro"
   },
-  "super-monkey-ball-adventure-multi": {
+  "super-monkey-ball-adventure-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Super%20Monkey%20Ball%20Adventure%20(USA).png",
     "source": "libretro"
   },
-  "super-monkey-ball-banana-blitz-multi": {
+  "super-monkey-ball-banana-blitz-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Super%20Monkey%20Ball_%20Banana%20Blitz%20(USA).png",
     "source": "libretro"
   },
-  "virtua-pro-football-multi": {
+  "virtua-pro-football-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Virtua%20Pro%20Football%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "yakuza-2-multi": {
+  "yakuza-2-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Yakuza%202%20(USA).png",
     "source": "libretro"
   },
-  "after-burner-black-falcon-multi": {
+  "after-burner-black-falcon-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/After%20Burner%20-%20Black%20Falcon%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "alien-syndrome-multi": {
+  "alien-syndrome-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Alien%20Syndrome%20(USA).png",
     "source": "libretro"
   },
-  "appleseed-ex-multi": {
+  "appleseed-ex-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Appleseed%20EX%20(Japan).png",
     "source": "libretro"
   },
-  "bleach-dark-souls-multi": {
+  "bleach-dark-souls-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Bleach%20-%20Dark%20Souls%20(USA).png",
     "source": "libretro"
   },
-  "bleach-shattered-blade-multi": {
+  "bleach-shattered-blade-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Bleach_%20Shattered%20Blade%20(USA).png",
     "source": "libretro"
   },
-  "brain-assist-multi": {
+  "brain-assist-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Brain%20Assist%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "dinosaur-king-multi": {
+  "dinosaur-king-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Dinosaur%20King%20(USA).png",
     "source": "libretro"
   },
-  "doraemon-nobita-no-shin-makai-daibouken-ds-multi": {
+  "doraemon-nobita-no-shin-makai-daibouken-ds-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Doraemon%20-%20Nobita%20no%20Shin%20Makai%20Daibouken%20DS%20(Japan).png",
     "source": "libretro"
   },
-  "doraemon-wii-himitsu-dougu-ou-ketteisen-multi": {
+  "doraemon-wii-himitsu-dougu-ou-ketteisen-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Doraemon%20Wii%20-%20Himitsu%20Dougu-ou%20Ketteisen!%20(Japan).png",
     "source": "libretro"
   },
-  "ghost-squad-multi": {
+  "ghost-squad-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Ghost%20Squad%20(Japan).png",
     "source": "libretro"
   },
-  "j-league-pro-soccer-club-o-tsukurou-5-multi": {
+  "j-league-pro-soccer-club-o-tsukurou-5-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/J.League%20Pro%20Soccer%20Club%20o%20Tsukurou!%205%20(Japan).png",
     "source": "libretro"
   },
-  "kouchuu-ouja-mushi-king-super-collection-multi": {
+  "kouchuu-ouja-mushi-king-super-collection-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Kouchuu%20Ouja%20Mushi%20King%20Super%20Collection%20(Japan).png",
     "source": "libretro"
   },
-  "mario-and-sonic-at-the-olympic-games-multi": {
+  "mario-and-sonic-at-the-olympic-games-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20_%20Sonic%20at%20the%20Olympic%20Games%20(USA).png",
     "source": "libretro"
   },
-  "nights-journey-of-dreams-multi": {
+  "nights-journey-of-dreams-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/NiGHTS_%20Journey%20of%20Dreams%20(USA).png",
     "source": "libretro"
   },
-  "onsei-kanjou-sokuteiki-kokoro-scan-multi": {
+  "onsei-kanjou-sokuteiki-kokoro-scan-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Onsei%20Kanjou%20Sokuteiki%20-%20Kokoro%20Scan%20(Japan).png",
     "source": "libretro"
   },
-  "phantasy-star-universe-ambition-of-the-illuminus-multi": {
+  "phantasy-star-universe-ambition-of-the-illuminus-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Phantasy%20Star%20Universe%20-%20Ambition%20of%20the%20Illuminus%20(USA).png",
     "source": "libretro"
   },
-  "pictoimage-multi": {
+  "pictoimage-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/PictoImage%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sangokushi-taisen-ds-multi": {
+  "sangokushi-taisen-ds-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Sangokushi%20Taisen%20DS%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-29-monster-world-complete-collection-multi": {
+  "sega-ages-2500-series-vol-29-monster-world-complete-collection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2029%20-%20Monster%20World%20Complete%20Collection%20(Japan)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-30-galaxy-force-ii-special-extended-edition-multi": {
+  "sega-ages-2500-series-vol-30-galaxy-force-ii-special-extended-edition-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2030%20-%20Galaxy%20Force%20II%20-%20Special%20Extended%20Edition%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-31-dennou-senki-virtual-on-multi": {
+  "sega-ages-2500-series-vol-31-dennou-senki-virtual-on-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2031%20-%20Dennou%20Senki%20-%20Virtual%20On%20(Japan).png",
     "source": "libretro"
   },
-  "sega-rally-revo-multi": {
+  "sega-rally-revo-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Sega%20Rally%20Revo%20(Japan).png",
     "source": "libretro"
   },
-  "shikaku-kentei-ds-multi": {
+  "shikaku-kentei-ds-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Shikaku%20Kentei%20DS%20(Japan).png",
     "source": "libretro"
   },
-  "shining-force-exa-multi": {
+  "shining-force-exa-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shining%20Force%20EXA%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-and-the-secret-rings-multi": {
+  "sonic-and-the-secret-rings-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20and%20the%20Secret%20Rings%20(USA).png",
     "source": "libretro"
   },
-  "sonic-rivals-2-multi": {
+  "sonic-rivals-2-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Sonic%20Rivals%202%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sonic-rush-adventure-multi": {
+  "sonic-rush-adventure-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Sonic%20Rush%20Adventure%20(Japan)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "the-golden-compass-multi": {
+  "the-golden-compass-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Golden%20Compass%2C%20The%20(USA).png",
     "source": "libretro"
   },
-  "touch-darts-multi": {
+  "touch-darts-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Touch%20Darts%20(USA).png",
     "source": "libretro"
   },
-  "virtua-fighter-5-multi": {
+  "virtua-fighter-5-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Virtua%20Fighter%205%20(USA).png",
     "source": "libretro"
   },
-  "virtua-tennis-3-multi": {
+  "virtua-tennis-3-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Virtua%20Tennis%203%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt)%20(v1.02).png",
     "source": "libretro"
   },
-  "world-snooker-championship-2007-multi": {
+  "world-snooker-championship-2007-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/World%20Snooker%20Championship%202007%20(Europe).png",
     "source": "libretro"
   },
-  "428-fuusa-sareta-shibuya-de-multi": {
+  "428-fuusa-sareta-shibuya-de-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/428%20-%20Fuusa%20Sareta%20Shibuya%20de%20(Japan).png",
     "source": "libretro"
   },
-  "blazer-drive-multi": {
+  "blazer-drive-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Blazer%20Drive%20(Japan).png",
     "source": "libretro"
   },
-  "bleach-the-3rd-phantom-multi": {
+  "bleach-the-3rd-phantom-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Bleach%20-%20The%203rd%20Phantom%20(Japan).png",
     "source": "libretro"
   },
-  "bleach-versus-crusade-multi": {
+  "bleach-versus-crusade-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Bleach%20-%20Versus%20Crusade%20(Japan).png",
     "source": "libretro"
   },
-  "fushigi-no-dungeon-fuurai-no-shiren-ds-2-sabaku-no-majou-multi": {
+  "fushigi-no-dungeon-fuurai-no-shiren-ds-2-sabaku-no-majou-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Fushigi%20no%20Dungeon%20-%20Fuurai%20no%20Shiren%20DS%202%20-%20Sabaku%20no%20Majou%20(Japan).png",
     "source": "libretro"
   },
-  "imabikisou-kaimei-hen-multi": {
+  "imabikisou-kaimei-hen-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Imabikisou%20Kaimei-hen%20(Japan).png",
     "source": "libretro"
   },
-  "iron-man-multi": {
+  "iron-man-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Iron%20Man%20(USA)%20(En%2CFr%2CEs).png",
     "source": "libretro"
   },
-  "kaite-oboeru-doragana-multi": {
+  "kaite-oboeru-doragana-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Kaite%20Oboeru%20-%20Doragana%20(Japan).png",
     "source": "libretro"
   },
-  "lets-catch-multi": {
+  "lets-catch-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Let's%20Catch%20(Japan)%20(WiiWare).png",
     "source": "libretro"
   },
-  "lets-tap-multi": {
+  "lets-tap-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Let's%20Tap%20(Japan).png",
     "source": "libretro"
   },
-  "nights-into-dreams-multi": {
+  "nights-into-dreams-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/NiGHTS%20into%20Dreams...%20(Japan).png",
     "source": "libretro"
   },
-  "oshiri-kajiri-mushi-no-rhythm-lesson-ds-kawai-ongaku-kyoushitsu-kanshuu-multi": {
+  "oshiri-kajiri-mushi-no-rhythm-lesson-ds-kawai-ongaku-kyoushitsu-kanshuu-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Oshiri%20Kajiri%20Mushi%20no%20Rhythm%20Lesson%20DS%20-%20Kawai%20Ongaku%20Kyoushitsu%20Kanshuu%20(Japan).png",
     "source": "libretro"
   },
-  "phantasy-star-portable-multi": {
+  "phantasy-star-portable-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Phantasy%20Star%20Portable%20(Europe).png",
     "source": "libretro"
   },
-  "pro-yakyuu-team-o-tsukurou-multi": {
+  "pro-yakyuu-team-o-tsukurou-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pro%20Yakyuu%20Team%20o%20Tsukurou!%20(Japan).png",
     "source": "libretro"
   },
-  "samba-de-amigo-multi": {
+  "samba-de-amigo-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Samba%20de%20Amigo%20(Japan).png",
     "source": "libretro"
   },
-  "sands-of-destruction-multi": {
+  "sands-of-destruction-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Sands%20of%20Destruction%20(USA).png",
     "source": "libretro"
   },
-  "sangokushi-taisen-ten-multi": {
+  "sangokushi-taisen-ten-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Sangokushi%20Taisen%20Ten%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-32-phantasy-star-complete-collection-multi": {
+  "sega-ages-2500-series-vol-32-phantasy-star-complete-collection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2032%20-%20Phantasy%20Star%20Complete%20Collection%20(Japan).png",
     "source": "libretro"
   },
-  "sega-ages-2500-series-vol-33-fantasy-zone-complete-collection-multi": {
+  "sega-ages-2500-series-vol-33-fantasy-zone-complete-collection-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Ages%202500%20Series%20Vol.%2033%20-%20Fantasy%20Zone%20Complete%20Collection%20(Japan).png",
     "source": "libretro"
   },
-  "sega-superstars-tennis-multi": {
+  "sega-superstars-tennis-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Superstars%20Tennis%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "shiren-the-wanderer-multi": {
+  "shiren-the-wanderer-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Shiren%20the%20Wanderer%20(USA).png",
     "source": "libretro"
   },
-  "shiseido-beauty-solution-kaihatsu-center-kanshuu-project-beauty-multi": {
+  "shiseido-beauty-solution-kaihatsu-center-kanshuu-project-beauty-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Shiseido%20Beauty%20Solution%20Kaihatsu%20Center%20Kanshuu%20-%20Project%20Beauty%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-chronicles-the-dark-brotherhood-multi": {
+  "sonic-chronicles-the-dark-brotherhood-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Sonic%20Chronicles%20-%20The%20Dark%20Brotherhood%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sonic-riders-zero-gravity-multi": {
+  "sonic-riders-zero-gravity-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sonic%20Riders%20-%20Zero%20Gravity%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "sonic-unleashed-multi": {
+  "sonic-unleashed-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sonic%20Unleashed%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
     "source": "libretro"
   },
-  "the-house-of-the-dead-2-and-3-return-multi": {
+  "the-house-of-the-dead-2-and-3-return-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/House%20of%20the%20Dead%202%20_%203%20Return%2C%20The%20(Japan).png",
     "source": "libretro"
   },
-  "the-incredible-hulk-multi": {
+  "the-incredible-hulk-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Incredible%20Hulk%2C%20The%20(USA).png",
     "source": "libretro"
   },
-  "thunder-force-vi-multi": {
+  "thunder-force-vi-ps2": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Thunder%20Force%20VI%20(Japan)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "yume-neko-ds-multi": {
+  "yume-neko-ds-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Yume%20Neko%20DS%20(Japan).png",
     "source": "libretro"
   },
-  "zombie-shiki-eigo-ryoku-sosei-jutsu-english-of-the-dead-multi": {
+  "zombie-shiki-eigo-ryoku-sosei-jutsu-english-of-the-dead-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Zombie%20Shiki%20-%20Eigo%20Ryoku%20Sosei%20Jutsu%20-%20English%20of%20the%20Dead%20(Japan).png",
     "source": "libretro"
   },
-  "7th-dragon-multi": {
+  "7th-dragon-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/7th%20Dragon%20(Japan).png",
     "source": "libretro"
   },
-  "bleach-ds-4th-flame-bringer-multi": {
+  "bleach-ds-4th-flame-bringer-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Bleach%20DS%204th%20-%20Flame%20Bringer%20(Japan).png",
     "source": "libretro"
   },
-  "card-de-asobu-hajimete-no-ds-multi": {
+  "card-de-asobu-hajimete-no-ds-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Card%20de%20Asobu!%20Hajimete%20no%20DS%20(Japan).png",
     "source": "libretro"
   },
-  "hatsune-miku-project-diva-multi": {
+  "hatsune-miku-project-diva-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Hatsune%20Miku%20-%20Project%20Diva%20(Japan).png",
     "source": "libretro"
   },
-  "jambo-safari-animal-rescue-multi": {
+  "jambo-safari-animal-rescue-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Jambo!%20Safari%20Animal%20Rescue%20(USA).png",
     "source": "libretro"
   },
-  "madworld-multi": {
+  "madworld-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/MadWorld%20(Japan)%20(En%2CJa).png",
     "source": "libretro"
   },
-  "phantasy-star-portable-2-multi": {
+  "phantasy-star-portable-2-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Phantasy%20Star%20Portable%202%20(Europe).png",
     "source": "libretro"
   },
-  "planet-51-the-game-multi": {
+  "planet-51-the-game-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Planet%2051_%20The%20Game%20(USA).png",
     "source": "libretro"
   },
-  "puyo-puyo-7-multi": {
+  "puyo-puyo-7-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Puyo%20Puyo%207%20(Japan).png",
     "source": "libretro"
   },
-  "shining-force-feather-multi": {
+  "shining-force-feather-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Shining%20Force%20Feather%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-and-the-black-knight-multi": {
+  "sonic-and-the-black-knight-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20and%20the%20Black%20Knight%20(USA).png",
     "source": "libretro"
   },
-  "suzumiya-haruhi-no-chokuretsu-multi": {
+  "suzumiya-haruhi-no-chokuretsu-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Suzumiya%20Haruhi%20no%20Chokuretsu%20(Japan).png",
     "source": "libretro"
   },
-  "suzumiya-haruhi-no-heiretsu-multi": {
+  "suzumiya-haruhi-no-heiretsu-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Suzumiya%20Haruhi%20no%20Heiretsu%20(Japan).png",
     "source": "libretro"
   },
-  "the-conduit-multi": {
+  "the-conduit-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/The%20Conduit%20(USA).png",
     "source": "libretro"
   },
-  "the-hardy-boys-treasure-on-the-tracks-multi": {
+  "the-hardy-boys-treasure-on-the-tracks-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Hardy%20Boys%20-%20Treasure%20on%20the%20Tracks%2C%20The%20(USA).png",
     "source": "libretro"
   },
-  "the-house-of-the-dead-overkill-multi": {
+  "the-house-of-the-dead-overkill-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/House%20of%20the%20Dead%2C%20The%20-%20Overkill%20(Japan).png",
     "source": "libretro"
   },
-  "virtua-tennis-2009-multi": {
+  "virtua-tennis-2009-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Virtua%20Tennis%202009%20(USA).png",
     "source": "libretro"
   },
-  "hatsune-miku-project-diva-2nd-multi": {
+  "hatsune-miku-project-diva-2nd-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Hatsune%20Miku%20-%20Project%20Diva%202nd%20(Japan).png",
     "source": "libretro"
   },
-  "infinite-space-multi": {
+  "infinite-space-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Infinite%20Space%20(USA).png",
     "source": "libretro"
   },
-  "iron-man-2-multi": {
+  "iron-man-2-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Iron%20Man%202%20(USA).png",
     "source": "libretro"
   },
-  "kurohyou-ryu-ga-gotoku-shinshou-multi": {
+  "kurohyou-ryu-ga-gotoku-shinshou-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Kurohyou%20-%20Ryu%20ga%20Gotoku%20Shinshou%20(Japan%2C%20Asia).png",
     "source": "libretro"
   },
-  "lilpri-ds-hime-chen-apple-pink-multi": {
+  "lilpri-ds-hime-chen-apple-pink-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/LilPri%20DS%20-%20Hime%20Chen!%20Apple%20Pink%20(Japan).png",
     "source": "libretro"
   },
-  "rekishi-taisen-gettenka-tenkaichi-battle-royale-multi": {
+  "rekishi-taisen-gettenka-tenkaichi-battle-royale-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Rekishi%20Taisen%20-%20Gettenka%20-%20Tenkaichi%20Battle%20Royale%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-and-sega-all-stars-racing-multi": {
+  "sonic-and-sega-all-stars-racing-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20_%20SEGA%20All-Stars%20Racing%20(USA).png",
     "source": "libretro"
   },
-  "sonic-classic-collection-multi": {
+  "sonic-classic-collection-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Sonic%20Classic%20Collection%20(USA)%20(En%2CFr%2CEs)%20(NDSi%20Enhanced).png",
     "source": "libretro"
   },
-  "sonic-colors-multi": {
+  "sonic-colors-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20Colors%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-the-hedgehog-4-episode-i-multi": {
+  "sonic-the-hedgehog-4-episode-i-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20the%20Hedgehog%204%20-%20Episode%20I%20(Japan)%20(v0)%20(WiiWare).png",
     "source": "libretro"
   },
-  "super-monkey-ball-step-and-roll-multi": {
+  "super-monkey-ball-step-and-roll-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Super%20Monkey%20Ball_%20Step%20_%20Roll%20(USA).png",
     "source": "libretro"
   },
-  "tournament-of-legends-multi": {
+  "tournament-of-legends-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Tournament%20of%20Legends%20(USA).png",
     "source": "libretro"
   },
-  "valkyria-chronicles-ii-multi": {
+  "valkyria-chronicles-ii-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Valkyria%20Chronicles%20II%20(USA).png",
     "source": "libretro"
   },
-  "wacky-world-of-sports-multi": {
+  "wacky-world-of-sports-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wacky%20World%20of%20Sports%20(USA).png",
     "source": "libretro"
   },
-  "7th-dragon-2020-multi": {
+  "7th-dragon-2020-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/7th%20Dragon%202020%20(Japan).png",
     "source": "libretro"
   },
-  "aliens-infestation-multi": {
+  "aliens-infestation-ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Aliens%20-%20Infestation%20(USA)%20(En%2CFr%2CDe).png",
     "source": "libretro"
   },
-  "captain-america-super-soldier-multi": {
+  "captain-america-super-soldier-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Captain%20America_%20Super%20Soldier%20(USA).png",
     "source": "libretro"
   },
-  "conduit-2-multi": {
+  "conduit-2-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Conduit%202%20(USA).png",
     "source": "libretro"
   },
-  "hatsune-miku-project-diva-extend-multi": {
+  "hatsune-miku-project-diva-extend-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Hatsune%20Miku%20-%20Project%20Diva%20Extend%20(Japan).png",
     "source": "libretro"
   },
-  "mario-and-sonic-at-the-london-2012-olympic-games-multi": {
+  "mario-and-sonic-at-the-london-2012-olympic-games-wii": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20_%20Sonic%20at%20the%20London%202012%20Olympic%20Games%20(USA).png",
     "source": "libretro"
   },
-  "phantasy-star-portable-2-infinity-multi": {
+  "phantasy-star-portable-2-infinity-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Phantasy%20Star%20Portable%202%20Infinity%20(Japan).png",
     "source": "libretro"
   },
-  "puyo-puyo-20th-anniversary-multi": {
+  "puyo-puyo-20th-anniversary-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Puyo%20Puyo!!%2020th%20Anniversary%20(Japan).png",
     "source": "libretro"
   },
-  "shinobi-3d-multi": {
+  "shinobi-3d-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Shinobi%203D%20(Japan).png",
     "source": "libretro"
   },
-  "super-monkey-ball-3d-multi": {
+  "super-monkey-ball-3d-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Super%20Monkey%20Ball%203D%20(Japan).png",
     "source": "libretro"
   },
-  "thor-god-of-thunder-multi": {
+  "thor-god-of-thunder-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/THOR_%20God%20of%20Thunder%20(USA).png",
     "source": "libretro"
   },
-  "virtua-tennis-4-multi": {
+  "virtua-tennis-4-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Virtua%20Tennis%204%20(USA).png",
     "source": "libretro"
   },
-  "crush-3d-multi": {
+  "crush-3d-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Crush%203D%20(USA)%20(En%2CFr%2CEs).png",
     "source": "libretro"
   },
-  "hatsune-miku-and-future-stars-project-mirai-multi": {
+  "hatsune-miku-and-future-stars-project-mirai-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Hatsune%20Miku%20and%20Future%20Stars%20-%20Project%20Mirai%20(Japan).png",
     "source": "libretro"
   },
-  "kurohyou-2-ryu-ga-gotoku-ashura-hen-multi": {
+  "kurohyou-2-ryu-ga-gotoku-ashura-hen-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Kurohyou%202%20-%20Ryu%20ga%20Gotoku%20Ashura-hen%20(Japan).png",
     "source": "libretro"
   },
-  "rhythm-thief-and-the-emperors-treasure-multi": {
+  "rhythm-thief-and-the-emperors-treasure-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Rhythm%20Thief%20_%20the%20Emperor's%20Treasure%20(USA).png",
     "source": "libretro"
   },
-  "sonic-and-all-stars-racing-transformed-multi": {
+  "sonic-and-all-stars-racing-transformed-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Sonic%20_%20All-Stars%20Racing%20Transformed%20(USA).png",
     "source": "libretro"
   },
-  "3d-ecco-the-dolphin-multi": {
+  "3d-ecco-the-dolphin-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/3D%20Ecco%20the%20Dolphin%20(USA).png",
     "source": "libretro"
   },
-  "7th-dragon-2020-ii-multi": {
+  "7th-dragon-2020-ii-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/7th%20Dragon%202020-II%20(Japan).png",
     "source": "libretro"
   },
-  "hatsune-miku-project-mirai-2-multi": {
+  "hatsune-miku-project-mirai-2-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Hatsune%20Miku%20-%20Project%20Mirai%202%20(Japan).png",
     "source": "libretro"
   },
-  "j-league-pro-soccer-club-o-tsukurou-8-euro-plus-multi": {
+  "j-league-pro-soccer-club-o-tsukurou-8-euro-plus-psp": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/J.League%20Pro%20Soccer%20Club%20o%20Tsukurou!%208%20Euro%20Plus%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-lost-world-multi": {
+  "sonic-lost-world-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Sonic%20-%20Lost%20World%20(Japan).png",
     "source": "libretro"
   },
-  "hero-bank-2-multi": {
+  "hero-bank-2-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Hero%20Bank%202%20(Japan).png",
     "source": "libretro"
   },
-  "hero-bank-multi": {
+  "hero-bank-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Hero%20Bank%20(Japan).png",
     "source": "libretro"
   },
-  "puyo-puyo-tetris-multi": {
+  "puyo-puyo-tetris-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Puyo%20Puyo%20Tetris%20(Japan).png",
     "source": "libretro"
   },
-  "sega-3d-fukkoku-archives-multi": {
+  "sega-3d-fukkoku-archives-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/SEGA%203D%20Fukkoku%20Archives%20(Japan).png",
     "source": "libretro"
   },
-  "shining-resonance-multi": {
+  "shining-resonance-ps3": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Shining%20Resonance%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-boom-shattered-crystal-multi": {
+  "sonic-boom-shattered-crystal-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Sonic%20Boom%20-%20Shattered%20Crystal%20(USA).png",
     "source": "libretro"
   },
-  "7th-dragon-iii-code-vfd-multi": {
+  "7th-dragon-iii-code-vfd-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/7th%20Dragon%20III%20Code%20-%20VFD%20(Japan).png",
     "source": "libretro"
   },
-  "hatsune-miku-project-mirai-dx-multi": {
+  "hatsune-miku-project-mirai-dx-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Hatsune%20Miku%20-%20Project%20Mirai%20DX%20(USA).png",
     "source": "libretro"
   },
-  "sega-3d-classics-collection-multi": {
+  "sega-3d-classics-collection-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/SEGA%203D%20Classics%20Collection%20(USA).png",
     "source": "libretro"
   },
-  "stella-glow-multi": {
+  "stella-glow-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Stella%20Glow%20(Japan).png",
     "source": "libretro"
   },
-  "mario-and-sonic-at-the-rio-2016-olympic-games-multi": {
+  "mario-and-sonic-at-the-rio-2016-olympic-games-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Mario%20_%20Sonic%20at%20the%20Rio%202016%20Olympic%20Games%20(USA).png",
     "source": "libretro"
   },
-  "puyo-puyo-chronicle-multi": {
+  "puyo-puyo-chronicle-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Puyo%20Puyo%20Chronicle%20(Japan).png",
     "source": "libretro"
   },
-  "sega-3d-fukkoku-archives-3-final-stage-multi": {
+  "sega-3d-fukkoku-archives-3-final-stage-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/SEGA%203D%20Fukkoku%20Archives%203%20-%20Final%20Stage%20(Japan).png",
     "source": "libretro"
   },
-  "sonic-boom-fire-and-ice-multi": {
+  "sonic-boom-fire-and-ice-3ds": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Sonic%20Boom%20-%20Fire%20_%20Ice%20(USA)%20(En%2CFr%2CEs).png",
     "source": "libretro"
   },
@@ -5426,5 +5426,1585 @@
   "wonder-boy-sg1000": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_SG-1000/master/Named_Boxarts/Wonder%20Boy%20(Japan).png",
     "source": "libretro"
+  },
+  "after-burner-amiga": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/13/AfterBurner_JParcadeflyer.png",
+    "source": "wikipedia"
+  },
+  "after-burner-atari-st": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/13/AfterBurner_JParcadeflyer.png",
+    "source": "wikipedia"
+  },
+  "after-burner-msx": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/13/AfterBurner_JParcadeflyer.png",
+    "source": "wikipedia"
+  },
+  "after-burner-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/13/AfterBurner_JParcadeflyer.png",
+    "source": "wikipedia"
+  },
+  "after-burner-zx-spectrum": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/13/AfterBurner_JParcadeflyer.png",
+    "source": "wikipedia"
+  },
+  "alien-isolation-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/21/Alien_Isolation_2.jpg",
+    "source": "wikipedia"
+  },
+  "alien-isolation-2-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/21/Alien_Isolation_2.jpg",
+    "source": "wikipedia"
+  },
+  "alien-isolation-2-switch-2": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/21/Alien_Isolation_2.jpg",
+    "source": "wikipedia"
+  },
+  "alien-isolation-2-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/21/Alien_Isolation_2.jpg",
+    "source": "wikipedia"
+  },
+  "aliens-colonial-marines-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c5/AliensColonialMarinesBox.png",
+    "source": "wikipedia"
+  },
+  "alpha-protocol-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6c/Alpha_Protocol_cover.jpg",
+    "source": "wikipedia"
+  },
+  "altered-beast-pc-engine": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6f/AlteredBeastFlyer.png",
+    "source": "wikipedia"
+  },
+  "baku-baku-animal-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8e/Baku_Baku_Animal.jpg",
+    "source": "wikipedia"
+  },
+  "bayonetta-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Bayonetta_box_artwork.png",
+    "source": "wikipedia"
+  },
+  "bayonetta-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Bayonetta_box_artwork.png",
+    "source": "wikipedia"
+  },
+  "bayonetta-wii-u": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Bayonetta_box_artwork.png",
+    "source": "wikipedia"
+  },
+  "beach-spikers-gamecube": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Beach_Spikers_Coverart.png",
+    "source": "wikipedia"
+  },
+  "beijing-2008-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Beijing_2008_boxshot.jpg",
+    "source": "wikipedia"
+  },
+  "binary-domain-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c5/Binary_Domain_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "blade-arcus-from-shining-ex-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Blade_Arcus_from_Shining_cover.png",
+    "source": "wikipedia"
+  },
+  "blade-arcus-rebellion-from-shining-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Blade_Arcus_from_Shining_cover.png",
+    "source": "wikipedia"
+  },
+  "blade-arcus-rebellion-from-shining-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Blade_Arcus_from_Shining_cover.png",
+    "source": "wikipedia"
+  },
+  "border-break-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/43/Border_break_review.jpg",
+    "source": "wikipedia"
+  },
+  "buck-rogers-planet-of-zoom-apple-ii": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Buck_Rogers_Planet_of_Zoom.jpg",
+    "source": "wikipedia"
+  },
+  "buck-rogers-planet-of-zoom-coleco-adam": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Buck_Rogers_Planet_of_Zoom.jpg",
+    "source": "wikipedia"
+  },
+  "buck-rogers-planet-of-zoom-msx": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Buck_Rogers_Planet_of_Zoom.jpg",
+    "source": "wikipedia"
+  },
+  "buck-rogers-planet-of-zoom-vic-20": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Buck_Rogers_Planet_of_Zoom.jpg",
+    "source": "wikipedia"
+  },
+  "castle-of-illusion-starring-mickey-mouse-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Castle_of_illusion_Mickey_mouse.jpg",
+    "source": "wikipedia"
+  },
+  "castle-of-illusion-starring-mickey-mouse-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Castle_of_illusion_Mickey_mouse.jpg",
+    "source": "wikipedia"
+  },
+  "castle-of-illusion-starring-mickey-mouse-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Castle_of_illusion_Mickey_mouse.jpg",
+    "source": "wikipedia"
+  },
+  "charlottes-web-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/af/Charlotte's_Web_Coverart.png",
+    "source": "wikipedia"
+  },
+  "company-of-heroes-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Company_of_Heroes_2_cover.jpeg",
+    "source": "wikipedia"
+  },
+  "company-of-heroes-3-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Company_of_Heroes_3_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "company-of-heroes-3-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Company_of_Heroes_3_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "company-of-heroes-3-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Company_of_Heroes_3_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "condemned-criminal-origins-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/Condemned_Criminal_Origins.jpg",
+    "source": "wikipedia"
+  },
+  "congo-bongo-apple-ii": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Congo_Bongo_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "congo-bongo-msx": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Congo_Bongo_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "congo-bongo-ti-99-4a": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Congo_Bongo_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "congo-bongo-vic-20": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Congo_Bongo_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "crazy-taxi-world-tour-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Crazy_Taxi_World_Tour_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "crazy-taxi-world-tour-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Crazy_Taxi_World_Tour_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "crazy-taxi-world-tour-switch-2": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Crazy_Taxi_World_Tour_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "crazy-taxi-world-tour-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Crazy_Taxi_World_Tour_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "cyber-troopers-virtual-on-force-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/20/Cyber_Troopers_Virtual-On_Force_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "cyber-troopers-virtual-on-operation-moongate-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/74/Virtual_On_-_Cyber_Troopers_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "cyber-troopers-virtual-on-operation-moongate-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/74/Virtual_On_-_Cyber_Troopers_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "cyber-troopers-virtual-on-oratorio-tangram-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/09/Cyber_Troopers_Virtual-On_Oratorio_Tangram_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "daytona-usa-evolution-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Daytona_USA_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "daytona-usa-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Daytona_USA_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "eastside-hockey-manager-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e9/Eastside_Hockey_Manager_cover.jpg",
+    "source": "wikipedia"
+  },
+  "ecco-the-dolphin-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c8/Ecco-cover.jpg",
+    "source": "wikipedia"
+  },
+  "empire-total-war-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/08/Empire_Total_War_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "endless-dungeon-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Endless_Dungeon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "endless-dungeon-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Endless_Dungeon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "endless-dungeon-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Endless_Dungeon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "endless-dungeon-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Endless_Dungeon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "endless-dungeon-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Endless_Dungeon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "endless-space-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/59/Endless_Space_2_cover.png",
+    "source": "wikipedia"
+  },
+  "enemy-zero-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/23/Enemy_Zero_cover.jpg",
+    "source": "wikipedia"
+  },
+  "f355-challenge-ps2": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/F355-jpnflyer.jpg",
+    "source": "wikipedia"
+  },
+  "fatal-abyss-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Fatal_Abyss_cover.jpg",
+    "source": "wikipedia"
+  },
+  "fighting-vipers-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/45/Fighting_Vipers_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "fighting-vipers-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/45/Fighting_Vipers_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "fist-of-the-north-star-lost-paradise-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Fist_of_the_North_Star_Lost_Paradise_cover.png",
+    "source": "wikipedia"
+  },
+  "flesh-feast-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/FleshFeast_videogame_cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2005-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Fm2005cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2006-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0c/Fm2006cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2008-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/76/Football_Manager_2008.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2009-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/09/Football_Manager_2009.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2010-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/24/FM2010cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2011-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/Football_Manager_2011.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2013-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8a/Football_Manager_2013.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2014-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Football_Manager_2014_cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2015-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/16/Football_Manager_2015_cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2016-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Football_Manager_2016_cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2017-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/90/Football_Manager_2017_cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2018-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/39/Football_Manager_2018_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2019-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ae/Football_Manager_19_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2020-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/04/Football_Manager_2020_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2021-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Football-Manager-2021.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2022-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/00/Football_Manager_2022_cover_image.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2023-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Football_Manager_2023_cover_image.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2023-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Football_Manager_2023_cover_image.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2023-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Football_Manager_2023_cover_image.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2023-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Football_Manager_2023_cover_image.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2023-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Football_Manager_2023_cover_image.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2024-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Football_Manager_2024.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2024-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Football_Manager_2024.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2024-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Football_Manager_2024.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2024-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Football_Manager_2024.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-2024-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Football_Manager_2024.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-live-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c4/FML_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "football-manager-touch-2018-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/39/Football_Manager_2018_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "garfield-caught-in-the-act-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Garfield_-_Caught_in_the_Act_Coverart.jpg",
+    "source": "wikipedia"
+  },
+  "golden-axe-amiga": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Golden_Axe_Promo_Flyer.jpeg",
+    "source": "wikipedia"
+  },
+  "golden-axe-amstrad-cpc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Golden_Axe_Promo_Flyer.jpeg",
+    "source": "wikipedia"
+  },
+  "golden-axe-atari-st": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Golden_Axe_Promo_Flyer.jpeg",
+    "source": "wikipedia"
+  },
+  "golden-axe-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Golden_Axe_Promo_Flyer.jpeg",
+    "source": "wikipedia"
+  },
+  "golden-axe-pc-engine": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Golden_Axe_Promo_Flyer.jpeg",
+    "source": "wikipedia"
+  },
+  "golden-axe-zx-spectrum": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Golden_Axe_Promo_Flyer.jpeg",
+    "source": "wikipedia"
+  },
+  "guardian-heroes-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/69/GH_front_cover.jpg",
+    "source": "wikipedia"
+  },
+  "gunstar-heroes-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/80/Gunstar_Heroes.jpg",
+    "source": "wikipedia"
+  },
+  "hatsune-miku-project-diva-future-tone-dx-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/File%3AProject_Diva_Future_Tone_DX_boxart.jpg",
+    "source": "wikipedia"
+  },
+  "hatsune-miku-project-diva-future-tone-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/File%3AProject_Diva_Future_Tone_DX_boxart.jpg",
+    "source": "wikipedia"
+  },
+  "hatsune-miku-project-diva-x-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/HatsuneMikuProjectDIVAX.jpg",
+    "source": "wikipedia"
+  },
+  "hell-yeah-wrath-of-the-dead-rabbit-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Hell_Yeah!_cover_art.png",
+    "source": "wikipedia"
+  },
+  "hell-yeah-wrath-of-the-dead-rabbit-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Hell_Yeah!_cover_art.png",
+    "source": "wikipedia"
+  },
+  "hell-yeah-wrath-of-the-dead-rabbit-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Hell_Yeah!_cover_art.png",
+    "source": "wikipedia"
+  },
+  "humankind-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/File%3AHumankind_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "hundred-swords-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/HundredSwords_cover.jpg",
+    "source": "wikipedia"
+  },
+  "iron-man-2-psp": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/be/Iron_Man_2_video_game_cover_art.png",
+    "source": "wikipedia"
+  },
+  "iron-man-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Iron_Man_video_game_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "judgment-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Judgmentcover.jpg",
+    "source": "wikipedia"
+  },
+  "k-on-hokago-live-psp": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/63/K-On_Hokago_Live_cover.jpg",
+    "source": "wikipedia"
+  },
+  "kamaitachi-no-yoru-3-ps2": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1c/Kaimaitachi-no-yoru-x3-ps2-cover.jpg",
+    "source": "wikipedia"
+  },
+  "last-bronx-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/Last_Bronx_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-gaiden-the-man-who-erased-his-name-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Like_a_Dragon_Gaiden_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-gaiden-the-man-who-erased-his-name-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Like_a_Dragon_Gaiden_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-gaiden-the-man-who-erased-his-name-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Like_a_Dragon_Gaiden_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-gaiden-the-man-who-erased-his-name-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Like_a_Dragon_Gaiden_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-gaiden-the-man-who-erased-his-name-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Like_a_Dragon_Gaiden_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-infinite-wealth-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Like_a_Dragon_Infinite_Wealth_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-infinite-wealth-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Like_a_Dragon_Infinite_Wealth_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-infinite-wealth-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Like_a_Dragon_Infinite_Wealth_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-infinite-wealth-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Like_a_Dragon_Infinite_Wealth_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-ishin-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Ry%C5%AB_ga_Gotoku_Ishin!_cover.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-ishin-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Ry%C5%AB_ga_Gotoku_Ishin!_cover.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-ishin-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Ry%C5%AB_ga_Gotoku_Ishin!_cover.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-ishin-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Ry%C5%AB_ga_Gotoku_Ishin!_cover.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-ishin-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Ry%C5%AB_ga_Gotoku_Ishin!_cover.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-pirate-yakuza-in-hawaii-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Like_a_Dragon_Pirate_Yakuza_in_Hawaii_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-pirate-yakuza-in-hawaii-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Like_a_Dragon_Pirate_Yakuza_in_Hawaii_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-pirate-yakuza-in-hawaii-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Like_a_Dragon_Pirate_Yakuza_in_Hawaii_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-pirate-yakuza-in-hawaii-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Like_a_Dragon_Pirate_Yakuza_in_Hawaii_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "like-a-dragon-pirate-yakuza-in-hawaii-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Like_a_Dragon_Pirate_Yakuza_in_Hawaii_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "london-2012-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/32/London_2012_cover_(PAL_region).jpg",
+    "source": "wikipedia"
+  },
+  "lose-your-marbles-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Lose_Your_Marbles_Front_Cover_for_PC.jpg",
+    "source": "wikipedia"
+  },
+  "lost-judgment-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/LostJudgmentcover.png",
+    "source": "wikipedia"
+  },
+  "lost-judgment-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/LostJudgmentcover.png",
+    "source": "wikipedia"
+  },
+  "lost-judgment-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/LostJudgmentcover.png",
+    "source": "wikipedia"
+  },
+  "lost-judgment-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/LostJudgmentcover.png",
+    "source": "wikipedia"
+  },
+  "mario-and-sonic-at-the-rio-2016-olympic-games-wii-u": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/M%26s_rio_2016_wii_u_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "mario-and-sonic-at-the-sochi-2014-olympic-winter-games-wii-u": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Mario_%26_Sonic_Sochi_2014.png",
+    "source": "wikipedia"
+  },
+  "medieval-ii-total-war-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e5/Medieval_II_Total_War_pc.jpg",
+    "source": "wikipedia"
+  },
+  "metaphor-refantazio-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Metaphor_Refantazio_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "metaphor-refantazio-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Metaphor_Refantazio_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "metaphor-refantazio-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Metaphor_Refantazio_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "miyasato-miyoshi-kyoudai-naizou-sega-golf-club-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5f/Miyasato_Miyoshi_Kyoudai_Naizou_-_Sega_Golf_Club_Coverart.png",
+    "source": "wikipedia"
+  },
+  "napoleon-total-war-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/30/Napoleon_Total_War.jpg",
+    "source": "wikipedia"
+  },
+  "nhl-eastside-hockey-manager-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/File%3ANHL_Eastside_Hockey_Manager_2004_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "outrun-2006-coast-2-coast-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/df/Coast_2_Coast.jpg",
+    "source": "wikipedia"
+  },
+  "outrun-online-arcade-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/08/OutrunOnline.jpg",
+    "source": "wikipedia"
+  },
+  "outrun-online-arcade-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/08/OutrunOnline.jpg",
+    "source": "wikipedia"
+  },
+  "panzer-dragoon-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/PanzerDragoon_JeanGiraud.jpg",
+    "source": "wikipedia"
+  },
+  "phantasy-star-ii-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Phantasy_Star_II.jpg",
+    "source": "wikipedia"
+  },
+  "phantasy-star-online-2-new-genesis-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Phantasy_star_online_2_logo.png",
+    "source": "wikipedia"
+  },
+  "phantasy-star-online-2-new-genesis-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Phantasy_star_online_2_logo.png",
+    "source": "wikipedia"
+  },
+  "phantasy-star-online-2-new-genesis-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Phantasy_star_online_2_logo.png",
+    "source": "wikipedia"
+  },
+  "phantasy-star-online-2-new-genesis-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Phantasy_star_online_2_logo.png",
+    "source": "wikipedia"
+  },
+  "phantasy-star-online-2-new-genesis-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Phantasy_star_online_2_logo.png",
+    "source": "wikipedia"
+  },
+  "phantasy-star-online-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/48/Phantasy_star_online_2_logo.png",
+    "source": "wikipedia"
+  },
+  "phantasy-star-online-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d3/Phantasy_Star_Online_cover_art_jp.png",
+    "source": "wikipedia"
+  },
+  "phantasy-star-universe-ambition-of-the-illuminus-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Phantasy_Star_Universe_box_US.jpg",
+    "source": "wikipedia"
+  },
+  "phantasy-star-universe-ambition-of-the-illuminus-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Phantasy_Star_Universe_box_US.jpg",
+    "source": "wikipedia"
+  },
+  "phantasy-star-universe-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Phantasy_Star_Universe_box_US.jpg",
+    "source": "wikipedia"
+  },
+  "phantasy-star-zero-ds": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Phantasy_Star_Zero.jpg",
+    "source": "wikipedia"
+  },
+  "plane-crazy-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/da/Planecrazylogo.PNG",
+    "source": "wikipedia"
+  },
+  "puyo-pop-fever-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/22/Puyopopfever.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-15th-anniversary-ds": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8c/Puyo_Puyo!_15th_Anniversary_cover.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-20th-anniversary-ds": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Puyo_Puyo_20th_Anniversary.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-20th-anniversary-wii": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Puyo_Puyo_20th_Anniversary.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-champions-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Puyo_Puyo_eSports_boxart.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-champions-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Puyo_Puyo_eSports_boxart.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-sun-ps1": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/puyopuyosun.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tetris-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/File%3APuyo_Puyo_Tetris_2_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tetris-2-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/File%3APuyo_Puyo_Tetris_2_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tetris-2-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/File%3APuyo_Puyo_Tetris_2_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tetris-2-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/File%3APuyo_Puyo_Tetris_2_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tetris-2-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/File%3APuyo_Puyo_Tetris_2_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tetris-2-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/File%3APuyo_Puyo_Tetris_2_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tetris-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0c/Puyo_Puyo_Tetris_cover.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tsuu-neo-geo-pocket-color": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Puyo_Puyo_2_PS_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-tsuu-wonderswan-color": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Puyo_Puyo_2_PS_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "renegade-ops-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/84/Renegade_Ops_cover.png",
+    "source": "wikipedia"
+  },
+  "renegade-ops-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/84/Renegade_Ops_cover.png",
+    "source": "wikipedia"
+  },
+  "renegade-ops-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/84/Renegade_Ops_cover.png",
+    "source": "wikipedia"
+  },
+  "rocket-jockey-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Rocket_Jockey_Box.jpg",
+    "source": "wikipedia"
+  },
+  "ryu-ga-gotoku-ishin-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Ry%C5%AB_ga_Gotoku_Ishin!_cover.jpg",
+    "source": "wikipedia"
+  },
+  "ryu-ga-gotoku-ishin-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Ry%C5%AB_ga_Gotoku_Ishin!_cover.jpg",
+    "source": "wikipedia"
+  },
+  "ryu-ga-gotoku-kenzan-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/12/Ryu_ga_Gotoku_Kenzan!_cover.png",
+    "source": "wikipedia"
+  },
+  "sakura-taisen-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Sakura_Wars_2_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "sakura-taisen-3-ps2": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/Sakura_Wars_3_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "samba-de-amigo-party-central-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/File%3ASamba_de_Amigo_Party_Central_icon.png",
+    "source": "wikipedia"
+  },
+  "samba-de-amigo-virtual-party-meta-quest": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/File%3ASamba_de_Amigo_Party_Central_icon.png",
+    "source": "wikipedia"
+  },
+  "sega-genesis-classics-pack-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/46/300px-Sega_Mega_Drive_and_Genesis_Classics_cover.jpg",
+    "source": "wikipedia"
+  },
+  "sega-genesis-classics-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/46/300px-Sega_Mega_Drive_and_Genesis_Classics_cover.jpg",
+    "source": "wikipedia"
+  },
+  "sega-genesis-classics-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/46/300px-Sega_Mega_Drive_and_Genesis_Classics_cover.jpg",
+    "source": "wikipedia"
+  },
+  "sega-genesis-classics-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/46/300px-Sega_Mega_Drive_and_Genesis_Classics_cover.jpg",
+    "source": "wikipedia"
+  },
+  "sega-marine-fishing-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/72/Segamarinefishing.jpg",
+    "source": "wikipedia"
+  },
+  "sega-rally-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Sega_Rally_2_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "sega-rally-online-arcade-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Sega_Rally_3_Arcade.jpg",
+    "source": "wikipedia"
+  },
+  "sega-rally-online-arcade-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Sega_Rally_3_Arcade.jpg",
+    "source": "wikipedia"
+  },
+  "sega-rally-revo-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/39/Sega_Rally_Revo_(XB360_USA).PNG",
+    "source": "wikipedia"
+  },
+  "sega-superstars-tennis-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/10/SEGA_Superstars_Tennis.jpg",
+    "source": "wikipedia"
+  },
+  "sega-touring-car-championship-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/SegaTouringCarBox.jpg",
+    "source": "wikipedia"
+  },
+  "sega-vintage-collection-monster-world-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Monster_World_MW_logo.png",
+    "source": "wikipedia"
+  },
+  "sega-vintage-collection-streets-of-rage-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Streets_of_Rage_logo_(2024).png",
+    "source": "wikipedia"
+  },
+  "sega-worldwide-soccer-97-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Sega_Worldwide_Soccer_'97_Coverart.png",
+    "source": "wikipedia"
+  },
+  "shin-megami-tensei-v-vengeance-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Shin_Megami_Tensei_V.png",
+    "source": "wikipedia"
+  },
+  "shin-megami-tensei-v-vengeance-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Shin_Megami_Tensei_V.png",
+    "source": "wikipedia"
+  },
+  "shin-megami-tensei-v-vengeance-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Shin_Megami_Tensei_V.png",
+    "source": "wikipedia"
+  },
+  "shin-megami-tensei-v-vengeance-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Shin_Megami_Tensei_V.png",
+    "source": "wikipedia"
+  },
+  "shin-megami-tensei-v-vengeance-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Shin_Megami_Tensei_V.png",
+    "source": "wikipedia"
+  },
+  "shining-resonance-refrain-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/File%3AShiningResonanceRefrain.jpg",
+    "source": "wikipedia"
+  },
+  "shining-resonance-refrain-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/File%3AShiningResonanceRefrain.jpg",
+    "source": "wikipedia"
+  },
+  "shining-resonance-refrain-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/File%3AShiningResonanceRefrain.jpg",
+    "source": "wikipedia"
+  },
+  "shining-resonance-refrain-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/File%3AShiningResonanceRefrain.jpg",
+    "source": "wikipedia"
+  },
+  "shinobi-art-of-vengeance-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Shinobi_Art_of_Vengeance_Cover.webp",
+    "source": "wikipedia"
+  },
+  "shinobi-art-of-vengeance-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Shinobi_Art_of_Vengeance_Cover.webp",
+    "source": "wikipedia"
+  },
+  "shinobi-art-of-vengeance-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Shinobi_Art_of_Vengeance_Cover.webp",
+    "source": "wikipedia"
+  },
+  "shinobi-art-of-vengeance-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Shinobi_Art_of_Vengeance_Cover.webp",
+    "source": "wikipedia"
+  },
+  "shinobi-art-of-vengeance-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Shinobi_Art_of_Vengeance_Cover.webp",
+    "source": "wikipedia"
+  },
+  "sky-target-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/File%3ASky_Target_1996_Arcade_Flyer.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-3d-flickies-island-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/36/Sonic3D.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-adventure-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/99/Sonic_Adventure_2_cover.png",
+    "source": "wikipedia"
+  },
+  "sonic-adventure-2-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/99/Sonic_Adventure_2_cover.png",
+    "source": "wikipedia"
+  },
+  "sonic-adventure-2-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/99/Sonic_Adventure_2_cover.png",
+    "source": "wikipedia"
+  },
+  "sonic-adventure-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/60/Sonic_Adventure.PNG",
+    "source": "wikipedia"
+  },
+  "sonic-adventure-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/60/Sonic_Adventure.PNG",
+    "source": "wikipedia"
+  },
+  "sonic-and-all-stars-racing-transformed-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/89/Sonic_%26_All-Stars_Racing_Transformed_box_artwork.png",
+    "source": "wikipedia"
+  },
+  "sonic-and-all-stars-racing-transformed-wii-u": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/89/Sonic_%26_All-Stars_Racing_Transformed_box_artwork.png",
+    "source": "wikipedia"
+  },
+  "sonic-and-knuckles-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d3/Sonic_%26_Knuckles_cover.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-and-sega-all-stars-racing-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/SEGA_Racing.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-and-sega-all-stars-racing-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/SEGA_Racing.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-boom-rise-of-lyric-wii-u": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Sonicboomwiiu.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-cd-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Sonic_CD_North_American_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-cd-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Sonic_CD_North_American_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-forces-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/SonicForcesArtwork.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-forces-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/SonicForcesArtwork.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-forces-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/SonicForcesArtwork.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-forces-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/SonicForcesArtwork.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-frontiers-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/SonicFrontiersCoverArt.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-frontiers-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/SonicFrontiersCoverArt.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-frontiers-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/SonicFrontiersCoverArt.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-frontiers-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/SonicFrontiersCoverArt.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-frontiers-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/SonicFrontiersCoverArt.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-mania-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Sonic_Mania_(artwork).jpg",
+    "source": "wikipedia"
+  },
+  "sonic-mania-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Sonic_Mania_(artwork).jpg",
+    "source": "wikipedia"
+  },
+  "sonic-mania-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Sonic_Mania_(artwork).jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-plus-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-plus-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-plus-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-plus-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-plus-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-plus-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-origins-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sonic_Origins_official_art.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-r-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Sonic_R.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-riders-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/15/Sonic_Riders_Coverart.png",
+    "source": "wikipedia"
+  },
+  "sonic-rumble-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/09/Sonic_Rumble_icon.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-superstars-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Sonic_Superstars_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "sonic-superstars-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Sonic_Superstars_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "sonic-superstars-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Sonic_Superstars_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "sonic-superstars-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Sonic_Superstars_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "sonic-superstars-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Sonic_Superstars_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "sonic-superstars-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Sonic_Superstars_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "sonic-the-fighters-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5b/Sonic_the_Fighters.png",
+    "source": "wikipedia"
+  },
+  "sonic-the-fighters-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5b/Sonic_the_Fighters.png",
+    "source": "wikipedia"
+  },
+  "sonic-the-hedgehog-2-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0c/Sonic_2_US_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-the-hedgehog-3-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/07/Sonic3-box-us-225.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-the-hedgehog-4-episode-i-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/S4%2CEP1_boxart.png",
+    "source": "wikipedia"
+  },
+  "sonic-the-hedgehog-4-episode-i-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/S4%2CEP1_boxart.png",
+    "source": "wikipedia"
+  },
+  "sonic-the-hedgehog-4-episode-ii-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1f/S4E2_Boxart.png",
+    "source": "wikipedia"
+  },
+  "sonic-the-hedgehog-4-episode-ii-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1f/S4E2_Boxart.png",
+    "source": "wikipedia"
+  },
+  "sonic-the-hedgehog-4-episode-ii-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1f/S4E2_Boxart.png",
+    "source": "wikipedia"
+  },
+  "sonic-the-hedgehog-cd-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Sonic_CD_North_American_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "space-siege-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a9/Space_Siege.jpg",
+    "source": "wikipedia"
+  },
+  "spiral-knights-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Spiral_Knights_Logo.png",
+    "source": "wikipedia"
+  },
+  "spy-hunter-atari-8-bit": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Spy_Hunter_side_art.png",
+    "source": "wikipedia"
+  },
+  "spy-hunter-bbc-micro": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Spy_Hunter_side_art.png",
+    "source": "wikipedia"
+  },
+  "spy-hunter-zx-spectrum": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Spy_Hunter_side_art.png",
+    "source": "wikipedia"
+  },
+  "star-trek-strategic-operations-simulator-apple-ii": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/AZC-StarTrek.jpg",
+    "source": "wikipedia"
+  },
+  "star-trek-strategic-operations-simulator-atari-8-bit": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/AZC-StarTrek.jpg",
+    "source": "wikipedia"
+  },
+  "stormrise-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ef/Stormrise.jpg",
+    "source": "wikipedia"
+  },
+  "stranger-than-heaven-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/File%3AStranger_Than_Heaven_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "stranger-than-heaven-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/File%3AStranger_Than_Heaven_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "stranger-than-heaven-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/File%3AStranger_Than_Heaven_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "streets-of-rage-2-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/26/Streets_of_Rage_2.jpg",
+    "source": "wikipedia"
+  },
+  "tapper-amstrad-cpc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Tapper_Arcade_Flyer.jpg",
+    "source": "wikipedia"
+  },
+  "tapper-apple-ii": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Tapper_Arcade_Flyer.jpg",
+    "source": "wikipedia"
+  },
+  "tapper-bbc-micro": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Tapper_Arcade_Flyer.jpg",
+    "source": "wikipedia"
+  },
+  "tapper-zx-spectrum": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Tapper_Arcade_Flyer.jpg",
+    "source": "wikipedia"
+  },
+  "team-sonic-racing-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/Team_Sonic_Racing_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "team-sonic-racing-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/Team_Sonic_Racing_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "team-sonic-racing-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/Team_Sonic_Racing_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "team-sonic-racing-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/Team_Sonic_Racing_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "tembo-the-badass-elephant-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/File%3ATembo_the_Badass_Elephant_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "tembo-the-badass-elephant-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/File%3ATembo_the_Badass_Elephant_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "tembo-the-badass-elephant-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/File%3ATembo_the_Badass_Elephant_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "the-cave-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/49/The_cave_video_game_cover.png",
+    "source": "wikipedia"
+  },
+  "the-cave-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/49/The_cave_video_game_cover.png",
+    "source": "wikipedia"
+  },
+  "the-cave-wii-u": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/49/The_cave_video_game_cover.png",
+    "source": "wikipedia"
+  },
+  "the-cave-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/49/The_cave_video_game_cover.png",
+    "source": "wikipedia"
+  },
+  "the-club-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/32/The_club_front.jpg",
+    "source": "wikipedia"
+  },
+  "the-golden-compass-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/99/TGCompass_PS2_front.jpg",
+    "source": "wikipedia"
+  },
+  "the-house-of-the-dead-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/House_Of_The_Dead_2%2C_Thelogo.png",
+    "source": "wikipedia"
+  },
+  "the-house-of-the-dead-4-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/House_of_the_Dead_4_logo.jpg",
+    "source": "wikipedia"
+  },
+  "the-house-of-the-dead-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/House_of_the_Dead_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "the-matrix-online-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/The_Matrix_Online_Coverart.png",
+    "source": "wikipedia"
+  },
+  "the-murder-of-sonic-the-hedgehog-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/32/The_Murder_of_Sonic_the_Hedgehog_Steam_artwork.jpg",
+    "source": "wikipedia"
+  },
+  "the-space-bar-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/SpaceBarBoxArtIsometric.png",
+    "source": "wikipedia"
+  },
+  "the-typing-of-the-dead-overkill-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/The_House_of_the_Dead_Overkill_USA.jpg",
+    "source": "wikipedia"
+  },
+  "the-typing-of-the-dead-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5a/TTOTD_Packshot.jpeg",
+    "source": "wikipedia"
+  },
+  "three-dirty-dwarves-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/64/Sega_Saturn_Three_Dirty_Dwarves_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "tomcat-alley-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Tomcatalley_mcd.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-arena-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9a/Total_War_Arena_cover.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-attila-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c4/Total_WarAttila_boxart.png",
+    "source": "wikipedia"
+  },
+  "total-war-battles-shogun-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Total_War_Battles_Shogun_cover.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-pharaoh-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Total_War_Pharaoh_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-rome-ii-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/da/Total_War_Rome_II_cover.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-saga-thrones-of-britannia-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a9/Total_War_Saga_Thrones_of_Britannia_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-shogun-ii-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Shogun_2_Total_War_box_art.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-three-kingdoms-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/File%3ATotal_War_Three_Kingdoms_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-warhammer-ii-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/70/Total_War_Warhammer_II_Cover_Image.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-warhammer-iii-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/27/Total_War_Warhammer_3_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "total-war-warhammer-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Total_War_Warhammer_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-campus-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Two_Point_Campus_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-campus-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Two_Point_Campus_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-campus-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Two_Point_Campus_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-campus-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Two_Point_Campus_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-campus-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Two_Point_Campus_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-hospital-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Two_Point_Hospital_-_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-museum-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/File%3ATwo_Point_Museum_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-museum-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/File%3ATwo_Point_Museum_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "two-point-museum-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/File%3ATwo_Point_Museum_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "universe-at-war-earth-assault-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Uawea-cover.jpg",
+    "source": "wikipedia"
+  },
+  "upn-down-apple-ii": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Up'n_Down_cover.jpg",
+    "source": "wikipedia"
+  },
+  "upn-down-atari-8-bit": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Up'n_Down_cover.jpg",
+    "source": "wikipedia"
+  },
+  "upn-down-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Up'n_Down_cover.jpg",
+    "source": "wikipedia"
+  },
+  "valkyria-chronicles-4-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/69/Valkyria_Chronicles_4.png",
+    "source": "wikipedia"
+  },
+  "valkyria-chronicles-4-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/69/Valkyria_Chronicles_4.png",
+    "source": "wikipedia"
+  },
+  "valkyria-chronicles-4-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/69/Valkyria_Chronicles_4.png",
+    "source": "wikipedia"
+  },
+  "valkyria-chronicles-4-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/69/Valkyria_Chronicles_4.png",
+    "source": "wikipedia"
+  },
+  "valkyria-chronicles-iii-psp": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Valkyria_Chronicles_3.jpg",
+    "source": "wikipedia"
+  },
+  "valkyria-chronicles-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Valkyria_cover.jpg",
+    "source": "wikipedia"
+  },
+  "valkyria-chronicles-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Valkyria_cover.jpg",
+    "source": "wikipedia"
+  },
+  "valkyria-chronicles-switch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Valkyria_cover.jpg",
+    "source": "wikipedia"
+  },
+  "valkyria-revolution-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Valkyria_Azure_Revolution.png",
+    "source": "wikipedia"
+  },
+  "valkyria-revolution-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Valkyria_Azure_Revolution.png",
+    "source": "wikipedia"
+  },
+  "vancouver-2010-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/Van_2010_Game.jpg",
+    "source": "wikipedia"
+  },
+  "vanquish-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/PG_Vanquish_box_artwork.png",
+    "source": "wikipedia"
+  },
+  "vanquish-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/PG_Vanquish_box_artwork.png",
+    "source": "wikipedia"
+  },
+  "vanquish-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/PG_Vanquish_box_artwork.png",
+    "source": "wikipedia"
+  },
+  "vigilance-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Vigilance_Vidoegame_Box_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-cop-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/56/Virtuacop2.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-cop-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ca/Virtuacop.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-fighter-2-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/01/Virtua-fighter-2-box.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-fighter-5-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Virtua_Fighter_5_Box_Art.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-striker-3-gamecube": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Virtua_Striker.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-striker-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Virtua_Striker.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-striker-xbox-360": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Virtua_Striker.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-2-ps2": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/39/vt2box.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-2009-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Virtua_Tennis_2009_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-3-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/54/Virtuatennis3front-1-.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-4-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Virtua_Tennis_4_cover.png",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-4-ps-vita": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Virtua_Tennis_4_cover.png",
+    "source": "wikipedia"
+  },
+  "warhammer-40-000-dawn-of-war-iii-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/File%3ADawn_of_War_III_Cover.png",
+    "source": "wikipedia"
+  },
+  "world-series-baseball-96-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/aa/World_Series_Baseball_96_cover.jpg",
+    "source": "wikipedia"
+  },
+  "world-snooker-championship-2005-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/70/World_Championship_Snooker_2005_box_art.jpg",
+    "source": "wikipedia"
+  },
+  "world-snooker-championship-2005-psp": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/70/World_Championship_Snooker_2005_box_art.jpg",
+    "source": "wikipedia"
+  },
+  "world-snooker-championship-2007-psp": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ec/World_snooker_championship_2007_xbox.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-0-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Yakuza0.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-0-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Yakuza0.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-0-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Yakuza0.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-5-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b8/Yakuza5.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-6-the-song-of-life-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/95/Yakuza_6_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-2-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Yakuza_Kiwami_2.png",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-3-and-dark-ties-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Yakuza_Kiwami_3_%26_Dark_Ties_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-3-and-dark-ties-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Yakuza_Kiwami_3_%26_Dark_Ties_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-3-and-dark-ties-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Yakuza_Kiwami_3_%26_Dark_Ties_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-3-and-dark-ties-switch-2": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Yakuza_Kiwami_3_%26_Dark_Ties_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-3-and-dark-ties-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Yakuza_Kiwami_3_%26_Dark_Ties_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-3-and-dark-ties-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Yakuza_Kiwami_3_%26_Dark_Ties_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-ps3": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/Yakuza_Kiwami_cover.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-kiwami-ps4": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/Yakuza_Kiwami_cover.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-like-a-dragon-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Yakuza_like_a_dragon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-like-a-dragon-ps5": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Yakuza_like_a_dragon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-like-a-dragon-xbox-one": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Yakuza_like_a_dragon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "yakuza-like-a-dragon-xbox-series": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Yakuza_like_a_dragon_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "yoot-tower-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Yoot_Tower_Coverart.png",
+    "source": "wikipedia"
   }
 }

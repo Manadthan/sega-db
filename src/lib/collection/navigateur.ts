@@ -6,13 +6,20 @@ import {
   clientNavigateur,
   clientSiSession,
 } from "@/lib/supabase/navigateur";
-import { avecObjet, ensemblePossessions, ensembleSouhaits } from "./collection";
+import type { Marche } from "@/lib/catalogue/types";
+import {
+  avecVersion,
+  ensemblePossessions,
+  ensembleSouhaits,
+  type Versions,
+} from "./collection";
 
 export type EtatCollection = {
   connecte: boolean | null;
   proprietaire: boolean;
-  possessions: ReadonlySet<string>;
-  souhaits: ReadonlySet<string>;
+  /** Versions cochées : clés `{objet_id}:{région}`. */
+  possessions: Versions;
+  souhaits: Versions;
   erreur: string | null;
 };
 
@@ -68,8 +75,8 @@ async function charger() {
       { data: lignesSouhaits, error: erreurSouhaits },
       { data: estProp },
     ] = await Promise.all([
-      supabase.from("possessions").select("objet_id"),
-      supabase.from("souhaits").select("objet_id"),
+      supabase.from("possessions").select("objet_id, region"),
+      supabase.from("souhaits").select("objet_id, region"),
       supabase.rpc("est_proprietaire"),
     ]);
     if (error || (erreurSouhaits && !tableAbsente(erreurSouhaits))) {
@@ -126,12 +133,19 @@ export function useCollection(): EtatCollection {
   );
 }
 
-export async function basculerObjet(objetId: string, avoir: boolean) {
+/** Coche ou décoche « Je l'ai » pour une version régionale (retire la même version des souhaits). */
+export async function basculerVersion(
+  objetId: string,
+  region: Marche,
+  avoir: boolean,
+) {
   const avantPossessions = etat.possessions;
   const avantSouhaits = etat.souhaits;
   changer({
-    possessions: avecObjet(avantPossessions, objetId, avoir),
-    souhaits: avoir ? avecObjet(avantSouhaits, objetId, false) : avantSouhaits,
+    possessions: avecVersion(avantPossessions, objetId, region, avoir),
+    souhaits: avoir
+      ? avecVersion(avantSouhaits, objetId, region, false)
+      : avantSouhaits,
     erreur: null,
   });
   const supabase = await clientNavigateur();
@@ -145,8 +159,8 @@ export async function basculerObjet(objetId: string, avoir: boolean) {
   }
   const table = supabase.from("possessions");
   const { error } = avoir
-    ? await table.insert({ objet_id: objetId })
-    : await table.delete().eq("objet_id", objetId);
+    ? await table.insert({ objet_id: objetId, region })
+    : await table.delete().eq("objet_id", objetId).eq("region", region);
   if (error && error.code !== "23505") {
     changer({
       possessions: avantPossessions,
@@ -156,13 +170,18 @@ export async function basculerObjet(objetId: string, avoir: boolean) {
   }
 }
 
-export async function basculerSouhait(objetId: string, souhaiter: boolean) {
+/** Ajoute ou retire une version régionale de la liste de souhaits (retire la même version des possessions). */
+export async function basculerSouhait(
+  objetId: string,
+  region: Marche,
+  souhaiter: boolean,
+) {
   const avantPossessions = etat.possessions;
   const avantSouhaits = etat.souhaits;
   changer({
-    souhaits: avecObjet(avantSouhaits, objetId, souhaiter),
+    souhaits: avecVersion(avantSouhaits, objetId, region, souhaiter),
     possessions: souhaiter
-      ? avecObjet(avantPossessions, objetId, false)
+      ? avecVersion(avantPossessions, objetId, region, false)
       : avantPossessions,
     erreur: null,
   });
@@ -177,8 +196,8 @@ export async function basculerSouhait(objetId: string, souhaiter: boolean) {
   }
   const table = supabase.from("souhaits");
   const { error } = souhaiter
-    ? await table.insert({ objet_id: objetId })
-    : await table.delete().eq("objet_id", objetId);
+    ? await table.insert({ objet_id: objetId, region })
+    : await table.delete().eq("objet_id", objetId).eq("region", region);
   if (error && error.code !== "23505") {
     changer({
       possessions: avantPossessions,

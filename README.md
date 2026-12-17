@@ -2,7 +2,7 @@
 
 Base de référence et suivi de collection **Sega**, construite avec la même méthode SDLC et la même stack que [`nintendo-db`](https://github.com/Manadthan/nintendo-db) et [`dragonball-db`](https://github.com/Manadthan/dragonball-db).
 
-## 9 plateformes natives
+## Plateformes
 
 - **SG-1000** (`sg-1000`)
 - **Master System** (`master-system`)
@@ -12,7 +12,9 @@ Base de référence et suivi de collection **Sega**, construite avec la même m�
 - **Sega Saturn** (`saturn`)
 - **Dreamcast** (`dreamcast`)
 - **Arcade** (`arcade`)
-- **Multiplateforme** (`multi`)
+- **Autres consoles** (`multi`) : PS2 à PS5, Switch, Xbox, PC… — un jeu par console
+
+Chaque jeu indique s'il est sorti au **Japon (JAP)**, en **Amérique du Nord (US)** et en **Europe (PAL)**, avec le titre, la date, la référence et la jaquette de chaque version ; la collection se coche par version.
 
 ## Base de données partagée avec `mon-site-sdlc`
 

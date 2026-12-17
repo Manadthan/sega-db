@@ -32,13 +32,16 @@ describe("formulaire de jeu sega-db", () => {
         reference: "SEGA-1966",
         lien_officiel: "https://www.sega.jp/",
         details: "Jeu électromécanique emblématique de SEGA",
+        sortie_EU: "on",
       }),
     );
     expect(res).toEqual({
       ok: true,
+      sorties: ["JAP", "EU"],
       donnees: {
         slug: "periscope",
         categorie: "arcade",
+        console: "Arcade",
         ere: "arcade-classics",
         marche: "JAP",
         titre: "Periscope",
@@ -55,6 +58,29 @@ describe("formulaire de jeu sega-db", () => {
         image_url: null,
       },
     });
+  });
+
+  it("exige une console pour les autres consoles que Sega et garde celle saisie", () => {
+    const sans = validerObjetFormulaire(
+      form({
+        titre: "Sonic Mania",
+        categorie: "multi",
+        ere: "sonic",
+        marche: "us",
+      }),
+    );
+    expect(sans.ok).toBe(false);
+    const avec = validerObjetFormulaire(
+      form({
+        titre: "Sonic Mania",
+        categorie: "multi",
+        ere: "sonic",
+        marche: "us",
+        console: "Switch",
+      }),
+    );
+    expect(avec.ok && avec.donnees.console).toBe("Switch");
+    expect(avec.ok && avec.sorties).toEqual(["US"]);
   });
 
   it("rejette les valeurs invalides (titre vide, année < 1966, URL javascript, numéro <= 0)", () => {

@@ -15,12 +15,22 @@ const BASE = {
   imagePath: null,
 };
 
+const sortie = (region: "JAP" | "US" | "EU") => ({
+  region,
+  titre: null,
+  dateSortie: null,
+  reference: null,
+  imagePath: null,
+});
+
 const OBJETS: ObjetCatalogue[] = [
   {
     ...BASE,
     id: "o1",
     slug: "sonic-the-hedgehog-md",
     categorie: "mega-drive",
+    console: "Mega Drive",
+    sorties: [sortie("US"), sortie("EU")],
     ere: "sonic",
     marche: "US",
     titre: "Sonic the Hedgehog",
@@ -37,6 +47,8 @@ const OBJETS: ObjetCatalogue[] = [
     id: "o2",
     slug: "sonic-the-hedgehog-2-md",
     categorie: "mega-drive",
+    console: "Mega Drive",
+    sorties: [sortie("US"), sortie("EU")],
     ere: "sonic",
     marche: "US",
     titre: "Sonic the Hedgehog 2",
@@ -53,6 +65,8 @@ const OBJETS: ObjetCatalogue[] = [
     id: "o3",
     slug: "shenmue-dc",
     categorie: "dreamcast",
+    console: "Dreamcast",
+    sorties: [sortie("JAP")],
     ere: "autre",
     marche: "JAP",
     titre: "Shenmue",
@@ -75,9 +89,9 @@ describe("verifierJetonSuivi", () => {
 });
 
 describe("calculerSuivi", () => {
-  const possessions = ensemblePossessions([{ objet_id: "o1" }]);
+  const possessions = ensemblePossessions([{ objet_id: "o1", region: "US" }]);
 
-  it("calcule possédés, total, couverture, titre suggéré avec ?edition= et retire ?collection=", () => {
+  it("calcule possédés, total, couverture, titre suggéré avec ?edition= (ancien nom de ?console=) et retire ?collection=", () => {
     expect(
       calculerSuivi({
         search:
@@ -90,8 +104,8 @@ describe("calculerSuivi", () => {
       owned: 1,
       total: 2,
       coverUrl: "https://exemple.fr/sonic1-680.webp",
-      suggestedTitle: "Mega Drive · Sonic · Mega Drive · États-Unis",
-      url: "https://sega-db.vercel.app/?categorie=mega-drive&ere=sonic&marche=us&edition=Mega+Drive",
+      suggestedTitle: "Mega Drive · Sonic · Mega Drive · Amérique du Nord",
+      url: "https://sega-db.vercel.app/?categorie=mega-drive&ere=sonic&marche=us&console=Mega+Drive",
     });
   });
 
@@ -105,6 +119,18 @@ describe("calculerSuivi", () => {
     expect(res.owned).toBe(0);
     expect(res.suggestedTitle).toBe("Sega AM2");
     expect(res.url).toBe("https://sega-db.vercel.app/?developpeur=Sega+AM2");
+  });
+
+  it("avec ?marche=, ne compte que la version de la région", () => {
+    const res = calculerSuivi({
+      search: "?marche=pal",
+      objets: OBJETS,
+      possessions,
+    });
+    expect(res.total).toBe(2);
+    expect(res.owned).toBe(0);
+    expect(res.suggestedTitle).toBe("Europe (PAL)");
+    expect(res.url).toBe("https://sega-db.vercel.app/?marche=pal");
   });
 
   it("retombe sur « Sega DB » sans filtre", () => {
@@ -124,7 +150,7 @@ describe("calculerSuivi", () => {
       possessions,
     });
     expect(res.url).toBe(
-      "https://sega-db.vercel.app/?categorie=mega-drive&ere=sonic&marche=us&edition=Mega+Drive",
+      "https://sega-db.vercel.app/?categorie=mega-drive&ere=sonic&marche=us&console=Mega+Drive",
     );
     expect(res.items).toEqual([
       {

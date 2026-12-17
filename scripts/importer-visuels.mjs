@@ -1,6 +1,8 @@
-// Import des visuels officiels du catalogue Sega DB
-// (sources vérifiées dans scripts/data/visuels-catalogue.json : libretro-thumbnails, Steam, Wikipedia)
-// vers le bucket public `sega-visuels` (WebP 300w + 680w, idempotent).
+// Import des visuels officiels du catalogue Sega DB vers le bucket public `sega-visuels` (WebP 300w + 680w,
+// idempotent) :
+//   - jaquette par défaut d'un jeu (sega.objets.image_path) : scripts/data/visuels-catalogue.json ;
+//   - jaquette de chaque version régionale (sega.sorties.image_path) : scripts/data/jaquettes-regions.json
+//     (boîtes libretro-thumbnails, générées par scripts/regions-jaquettes.mjs).
 //
 // Usages :
 //   node scripts/importer-visuels.mjs --ecrire
@@ -20,6 +22,9 @@ const TAILLES = [300, 680];
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const SOURCES = JSON.parse(
   readFileSync(join(__dirname, "data/visuels-catalogue.json"), "utf8"),
+);
+const SOURCES_REGIONS = JSON.parse(
+  readFileSync(join(__dirname, "data/jaquettes-regions.json"), "utf8"),
 );
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -62,7 +67,7 @@ async function resoudreConfigSupabase() {
   return { url, secretKey };
 }
 
-async function telechargerVisuel(slug, source) {
+async function telechargerVisuel(slug, source, profondeur = 0) {
   let dernierErreur = "aucune source";
   for (let essai = 1; essai <= 3; essai++) {
     const res = await fetch(source.url, {
@@ -77,6 +82,22 @@ async function telechargerVisuel(slug, source) {
       continue;
     }
     let octets = Buffer.from(await res.arrayBuffer());
+    // Lien symbolique de libretro-thumbnails : le contenu est le chemin relatif de la vraie image.
+    if (
+      octets.length < 1024 &&
+      profondeur < 3 &&
+      source.url.includes("raw.githubusercontent.com")
+    ) {
+      const cible = octets.toString("utf8").trim();
+      if (/\.(png|jpe?g)$/i.test(cible)) {
+        const dossier = source.url.slice(0, source.url.lastIndexOf("/") + 1);
+        const url = new URL(
+          cible.split("/").map((p) => (p === ".." ? p : encodeURIComponent(p))).join("/"),
+          dossier,
+        ).href;
+        return telechargerVisuel(slug, { ...source, url }, profondeur + 1);
+      }
+    }
     if (source.rognerBlanc) {
       octets = await sharp(octets)
         .trim({ background: "#ffffff", threshold: 20 })
@@ -202,11 +223,99 @@ async function ecrireEnBase(forcer) {
   console.log(
     `Terminé : ${importees} visuel(s) publié(s) dans ${BUCKET}, ${erreurs} erreur(s).`,
   );
+  if (importees === 0 && erreurs > 0) process.exitCode = 1;
+}
+
+async function lireToutesLesSorties(supabase) {
+  const toutes = [];
+  for (let de = 0; ; de += TAILLE_PAGE) {
+    const { data, error } = await supabase
+      .from("sorties")
+      .select("objet_id, region, image_path")
+      .order("objet_id")
+      .order("region")
+      .range(de, de + TAILLE_PAGE - 1);
+    if (error) throw new Error(`Lecture sorties impossible : ${error.message}`);
+    toutes.push(...(data ?? []));
+    if ((data ?? []).length < TAILLE_PAGE) break;
+  }
+  return toutes;
+}
+
+/** Jaquettes des versions régionales (JAP / US / PAL) → sega.sorties.image_path. */
+async function ecrireJaquettesRegionales(forcer) {
+  const { url, secretKey } = await resoudreConfigSupabase();
+  const supabase = createClient(url, secretKey, {
+    db: { schema: "sega" },
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+  const slugs = new Map(
+    (await lireTousLesObjets(supabase)).map((o) => [o.id, o.slug]),
+  );
+  const cibles = (await lireToutesLesSorties(supabase))
+    .map((s) => ({ ...s, slug: slugs.get(s.objet_id) }))
+    .filter(
+      (s) =>
+        s.slug &&
+        SOURCES_REGIONS[s.slug]?.[s.region] &&
+        (forcer || !s.image_path),
+    );
+  console.log(`Jaquettes régionales à importer : ${cibles.length}.`);
+
+  const version = `v${Date.now().toString(36).slice(-5)}`;
+  let importees = 0;
+  let erreurs = 0;
+  let curseur = 0;
+  async function traiterSuivant() {
+    while (curseur < cibles.length) {
+      const sortie = cibles[curseur++];
+      const nom = `${sortie.slug} ${sortie.region}`;
+      try {
+        const dl = await telechargerVisuel(
+          nom,
+          SOURCES_REGIONS[sortie.slug][sortie.region],
+        );
+        const base = `${sortie.slug}-${sortie.region.toLowerCase()}-${version}`;
+        for (const taille of TAILLES) {
+          const webp = await sharp(dl.octets)
+            .resize({ width: taille, withoutEnlargement: true })
+            .webp({ quality: 88 })
+            .toBuffer();
+          await televerserAvecReessai(supabase, `${base}-${taille}.webp`, webp);
+        }
+        const { error } = await supabase
+          .from("sorties")
+          .update({ image_path: base, updated_at: new Date().toISOString() })
+          .eq("objet_id", sortie.objet_id)
+          .eq("region", sortie.region);
+        if (error) throw new Error(`MAJ ${nom} : ${error.message}`);
+        importees++;
+        if (importees % 50 === 0 || importees === cibles.length) {
+          console.log(`[${importees}/${cibles.length}] ${nom} → ${base}`);
+        }
+      } catch (err) {
+        erreurs++;
+        console.error(`Erreur ${nom} : ${err.message}`);
+      }
+      await pause(60);
+    }
+  }
+  await Promise.all(
+    Array.from(
+      { length: Math.min(CONCURRENCE, Math.max(1, cibles.length)) },
+      () => traiterSuivant(),
+    ),
+  );
+  console.log(
+    `Terminé : ${importees} jaquette(s) régionale(s) publiée(s), ${erreurs} erreur(s).`,
+  );
   if (importees === 0 && erreurs > 0) process.exit(1);
 }
 
 if (process.argv.includes("--ecrire")) {
-  await ecrireEnBase(process.argv.includes("--forcer"));
+  const forcer = process.argv.includes("--forcer");
+  await ecrireEnBase(forcer);
+  await ecrireJaquettesRegionales(forcer);
 } else {
   console.error(
     "Usage : node scripts/importer-visuels.mjs --ecrire [--forcer]",

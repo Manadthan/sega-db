@@ -13,6 +13,7 @@ export type Database = {
         Row: {
           annee: number | null;
           categorie: Database["sega"]["Enums"]["categorie_objet"];
+          console: string;
           cree_le: string;
           date_sortie: string | null;
           details: string | null;
@@ -36,6 +37,7 @@ export type Database = {
         Insert: {
           annee?: number | null;
           categorie: Database["sega"]["Enums"]["categorie_objet"];
+          console: string;
           cree_le?: string;
           date_sortie?: string | null;
           details?: string | null;
@@ -58,6 +60,7 @@ export type Database = {
         Update: {
           annee?: number | null;
           categorie?: Database["sega"]["Enums"]["categorie_objet"];
+          console?: string;
           cree_le?: string;
           date_sortie?: string | null;
           details?: string | null;
@@ -83,17 +86,20 @@ export type Database = {
         Row: {
           cree_le: string;
           objet_id: string;
+          region: Database["sega"]["Enums"]["marche"];
           user_id: string;
         };
         ComputedFields: never;
         Insert: {
           cree_le?: string;
           objet_id: string;
+          region: Database["sega"]["Enums"]["marche"];
           user_id?: string;
         };
         Update: {
           cree_le?: string;
           objet_id?: string;
+          region?: Database["sega"]["Enums"]["marche"];
           user_id?: string;
         };
         Relationships: [
@@ -128,21 +134,66 @@ export type Database = {
         };
         Relationships: [];
       };
+      sorties: {
+        Row: {
+          date_sortie: string | null;
+          image_path: string | null;
+          objet_id: string;
+          reference: string | null;
+          region: Database["sega"]["Enums"]["marche"];
+          source: string | null;
+          titre: string | null;
+          updated_at: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          date_sortie?: string | null;
+          image_path?: string | null;
+          objet_id: string;
+          reference?: string | null;
+          region: Database["sega"]["Enums"]["marche"];
+          source?: string | null;
+          titre?: string | null;
+          updated_at?: string;
+        };
+        Update: {
+          date_sortie?: string | null;
+          image_path?: string | null;
+          objet_id?: string;
+          reference?: string | null;
+          region?: Database["sega"]["Enums"]["marche"];
+          source?: string | null;
+          titre?: string | null;
+          updated_at?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "sorties_objet_id_fkey";
+            columns: ["objet_id"];
+            isOneToOne: false;
+            referencedRelation: "objets";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
       souhaits: {
         Row: {
           cree_le: string;
           objet_id: string;
+          region: Database["sega"]["Enums"]["marche"];
           user_id: string;
         };
         ComputedFields: never;
         Insert: {
           cree_le?: string;
           objet_id: string;
+          region: Database["sega"]["Enums"]["marche"];
           user_id?: string;
         };
         Update: {
           cree_le?: string;
           objet_id?: string;
+          region?: Database["sega"]["Enums"]["marche"];
           user_id?: string;
         };
         Relationships: [
