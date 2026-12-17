@@ -28,6 +28,31 @@ const SOURCES_REGIONS = JSON.parse(
 );
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Wikimedia refuse les rafales (HTTP 429) : un appel par seconde au plus, tous travailleurs confondus.
+const INTERVALLE_PAR_HOTE = { "upload.wikimedia.org": 1000 };
+const prochainAppel = new Map();
+const ESSAIS = 5;
+
+async function attendreSonTour(url) {
+  const hote = new URL(url).host;
+  const intervalle = INTERVALLE_PAR_HOTE[hote];
+  if (!intervalle) return;
+  const maintenant = Date.now();
+  const tour = Math.max(maintenant, prochainAppel.get(hote) ?? 0);
+  prochainAppel.set(hote, tour + intervalle);
+  if (tour > maintenant) await pause(tour - maintenant);
+}
+
+// Attente avant un nouvel essai : Retry-After du serveur pour un 429 (60 s au plus), sinon de plus en plus longue.
+function attenteAvantEssai(res, essai) {
+  if (res.status === 429) {
+    const secondes = Number(res.headers?.get?.("retry-after"));
+    if (Number.isFinite(secondes) && secondes > 0) return Math.min(secondes, 60) * 1000;
+    return Math.min(5000 * 2 ** (essai - 1), 60_000);
+  }
+  return 1000 * essai;
+}
+
 async function resoudreConfigSupabase() {
   const ref = process.env.SUPABASE_PROJECT_REF?.trim();
   const url = (
@@ -69,7 +94,8 @@ async function resoudreConfigSupabase() {
 
 async function telechargerVisuel(slug, source, profondeur = 0) {
   let dernierErreur = "aucune source";
-  for (let essai = 1; essai <= 3; essai++) {
+  for (let essai = 1; essai <= ESSAIS; essai++) {
+    await attendreSonTour(source.url);
     const res = await fetch(source.url, {
       headers: {
         "User-Agent": "sega-db/1.0 (https://github.com/Manadthan/sega-db)",
@@ -78,7 +104,8 @@ async function telechargerVisuel(slug, source, profondeur = 0) {
     }).catch((e) => ({ ok: false, status: e.message }));
     if (!res.ok) {
       dernierErreur = `HTTP ${res.status}`;
-      if (essai < 3) await pause(1000 * essai);
+      if (res.status === 404) break;
+      if (essai < ESSAIS) await pause(attenteAvantEssai(res, essai));
       continue;
     }
     let octets = Buffer.from(await res.arrayBuffer());
