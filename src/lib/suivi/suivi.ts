@@ -12,7 +12,9 @@ import {
   libelleMarche,
   type ObjetCatalogue,
 } from "@/lib/catalogue/types";
-import { possedeObjet } from "@/lib/collection/collection";
+import { versionAffichee } from "@/lib/catalogue/regions";
+import { possede, type Versions } from "@/lib/collection/collection";
+import { resoudreImageObjet } from "@/lib/visuels/stockage";
 
 export const NOM_SITE = "Sega DB";
 export const URL_SITE_DEFAUT = "https://sega-db.vercel.app";
@@ -59,7 +61,8 @@ export function calculerSuivi({
 }: {
   search: string;
   objets: readonly ObjetCatalogue[];
-  possessions: ReadonlySet<string>;
+  /** Versions possédées (`{objet_id}:{région}`). */
+  possessions: Versions;
   urlSite?: string;
   /** Retourne aussi le détail de chaque item filtré (utilisé pour le partage lecture seule). */
   inclureItems?: boolean;
@@ -70,15 +73,24 @@ export function calculerSuivi({
     filtres.tri,
   );
   const total = filtresActifs.length;
+  // Avec `?marche=`, seule la version de cette région compte ; sinon n'importe quelle version.
   const owned = filtresActifs.filter((o) =>
-    possedeObjet(possessions, o.id),
+    possede(possessions, o.id, filtres.marche),
   ).length;
-  const coverUrl = filtresActifs.find((o) => o.imageUrl)?.imageUrl ?? null;
+  const image = (o: ObjetCatalogue) => {
+    if (!filtres.marche) return o.imageUrl;
+    const v = versionAffichee(o, filtres.marche);
+    return v.imagePath
+      ? resoudreImageObjet({ imagePath: v.imagePath, imageUrl: null })
+      : o.imageUrl;
+  };
+  const coverUrl =
+    filtresActifs.map(image).find((url): url is string => !!url) ?? null;
 
   const partiesTitre = [
     filtres.categorie ? libelleCategorie(filtres.categorie) : null,
     filtres.ere ? libelleEre(filtres.ere) : null,
-    filtres.edition,
+    filtres.console,
     filtres.developpeur,
     filtres.editeur,
     filtres.annee,
@@ -107,9 +119,11 @@ export function calculerSuivi({
   if (avecItems) {
     reponse.items = filtresActifs.map((o) => ({
       id: o.id,
-      title: o.titre,
-      imageUrl: o.imageUrl,
-      owned: possedeObjet(possessions, o.id),
+      title: filtres.marche
+        ? versionAffichee(o, filtres.marche).titre
+        : o.titre,
+      imageUrl: image(o),
+      owned: possede(possessions, o.id, filtres.marche),
       url: `${base}/objets/${o.slug}`,
     }));
   }

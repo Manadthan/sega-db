@@ -117,7 +117,7 @@ export function FormulaireObjet({ mode, objet }: Props) {
           </label>
 
           <label className="flex flex-col gap-1.5 text-[13px] font-semibold text-texte-doux">
-            Région *
+            Région par défaut *
             <select
               name="marche"
               defaultValue={objet?.marche ?? "JAP"}
@@ -131,6 +131,32 @@ export function FormulaireObjet({ mode, objet }: Props) {
             </select>
           </label>
         </div>
+
+        <fieldset className="flex flex-col gap-1.5">
+          <legend className="text-[13px] font-semibold text-texte-doux">
+            Sorti en (la région par défaut est toujours cochée)
+          </legend>
+          <div className="flex flex-wrap gap-2">
+            {MARCHES.map((m) => (
+              <label
+                key={m.valeur}
+                className="flex min-h-11 items-center gap-2 rounded-lg border border-champ bg-carte px-3 text-sm font-semibold"
+              >
+                <input
+                  type="checkbox"
+                  name={`sortie_${m.valeur}`}
+                  defaultChecked={
+                    objet
+                      ? objet.sorties.some((s) => s.region === m.valeur)
+                      : m.valeur === "JAP"
+                  }
+                  className="size-5 accent-accent"
+                />
+                {m.code}
+              </label>
+            ))}
+          </div>
+        </fieldset>
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           <label className="flex flex-col gap-1.5 text-[13px] font-semibold text-texte-doux">
@@ -156,12 +182,23 @@ export function FormulaireObjet({ mode, objet }: Props) {
           </label>
 
           <label className="flex flex-col gap-1.5 text-[13px] font-semibold text-texte-doux">
-            Console / Support
+            Console
+            <input
+              name="console"
+              type="text"
+              defaultValue={objet?.console ?? ""}
+              placeholder="Vide = console de la plateforme ; ex. PS4, Switch"
+              className={champ}
+            />
+          </label>
+
+          <label className="flex flex-col gap-1.5 text-[13px] font-semibold text-texte-doux">
+            Support
             <input
               name="edition"
               type="text"
               defaultValue={objet?.edition ?? ""}
-              placeholder="Ex. Mega Drive, PS4 / PS5 / Switch / PC…"
+              placeholder="Ex. Arcade (NAOMI), Game Gear Micro…"
               className={champ}
             />
           </label>

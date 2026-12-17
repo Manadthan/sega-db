@@ -14,6 +14,7 @@ const FORMAT_URL = /^https?:\/\/.+/i;
 export type DonneesObjetValide = {
   slug: string;
   categorie: CategorieObjet;
+  console: string;
   ere: EreSega;
   marche: Marche;
   titre: string;
@@ -31,7 +32,26 @@ export type DonneesObjetValide = {
 };
 
 export type ResultatValidationObjet =
-  { ok: true; donnees: DonneesObjetValide } | { ok: false; erreurs: string[] };
+  | {
+      ok: true;
+      donnees: DonneesObjetValide;
+      /** Régions où le jeu est sorti (cases JAP / US / PAL), région par défaut toujours comprise. */
+      sorties: Marche[];
+    }
+  | { ok: false; erreurs: string[] };
+
+/** Console proposée pour une plateforme Sega quand le champ « Console » est vide. */
+export const CONSOLE_PAR_CATEGORIE: Record<CategorieObjet, string | null> = {
+  "sg-1000": "SG-1000",
+  "master-system": "Master System",
+  "mega-drive": "Mega Drive",
+  "game-gear": "Game Gear",
+  "mega-cd-32x": "Mega-CD",
+  saturn: "Saturn",
+  dreamcast: "Dreamcast",
+  arcade: "Arcade",
+  multi: null,
+};
 
 /** Génère un slug propre (`a-z`, `0-9`, `-`, ≤ 120 caractères) à partir d'un titre. */
 export function genererSlug(titre: string): string {
@@ -136,15 +156,30 @@ export function validerObjetFormulaire(
     erreurs.push("L'URL d'image doit commencer par http:// ou https://.");
   }
 
-  if (erreurs.length > 0 || !categorie || !ere || !marche) {
+  const consoleSaisie = lireTexteOptionnel(formData, "console");
+  const console =
+    consoleSaisie ?? (categorie ? CONSOLE_PAR_CATEGORIE[categorie] : null);
+  if (!console) {
+    erreurs.push("La console est obligatoire pour une autre console que Sega.");
+  } else if (console.length > 60) {
+    erreurs.push("La console ne doit pas dépasser 60 caractères.");
+  }
+
+  if (erreurs.length > 0 || !categorie || !ere || !marche || !console) {
     return { ok: false, erreurs };
   }
 
+  const sorties = MARCHES.map((m) => m.valeur).filter(
+    (r) => r === marche || formData.get(`sortie_${r}`) === "on",
+  );
+
   return {
     ok: true,
+    sorties,
     donnees: {
       slug,
       categorie,
+      console,
       ere,
       marche,
       titre,

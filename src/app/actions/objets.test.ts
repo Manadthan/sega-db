@@ -10,6 +10,8 @@ const {
   updateEq,
   deleteEq,
   maybeSingle,
+  upsertSorties,
+  deleteSortiesIn,
 } = vi.hoisted(() => ({
   exigerProprietaire: vi.fn(),
   televerserVisuel: vi.fn(),
@@ -22,6 +24,8 @@ const {
   updateEq: vi.fn(),
   deleteEq: vi.fn(),
   maybeSingle: vi.fn(),
+  upsertSorties: vi.fn(),
+  deleteSortiesIn: vi.fn(),
 }));
 
 vi.mock("next/cache", () => ({ revalidatePath }));
@@ -45,18 +49,28 @@ function form(champs: Record<string, string>): FormData {
 describe("actions CRUD jeux (propriétaire)", () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    upsertSorties.mockResolvedValue({ error: null });
+    deleteSortiesIn.mockResolvedValue({ error: null });
     exigerProprietaire.mockResolvedValue({
-      from: () => ({
-        insert,
-        select: () => ({ eq: () => ({ maybeSingle }) }),
-        update: () => ({ eq: updateEq }),
-        delete: () => ({ eq: deleteEq }),
-      }),
+      from: (table: string) =>
+        table === "sorties"
+          ? {
+              upsert: upsertSorties,
+              delete: () => ({ eq: () => ({ in: deleteSortiesIn }) }),
+            }
+          : {
+              insert: (ligne: unknown) => ({
+                select: () => ({ single: () => insert(ligne) }),
+              }),
+              select: () => ({ eq: () => ({ maybeSingle }) }),
+              update: () => ({ eq: updateEq }),
+              delete: () => ({ eq: deleteEq }),
+            },
     });
   });
 
   it("crée un jeu valide, révalide / et redirige vers sa fiche", async () => {
-    insert.mockResolvedValueOnce({ error: null });
+    insert.mockResolvedValueOnce({ data: { id: ID }, error: null });
     await expect(
       creerObjet(
         {},
@@ -68,15 +82,27 @@ describe("actions CRUD jeux (propriétaire)", () => {
           developpeur: "Sega Technical Institute, Sonic Team",
           editeur: "SEGA",
           annee: "1992",
+          sortie_JAP: "on",
         }),
       ),
     ).rejects.toThrow("REDIRECT:/objets/sonic-the-hedgehog-2");
+
+    // Sorties JAP (cochée) et US (région par défaut) enregistrées, PAL retirée.
+    expect(upsertSorties).toHaveBeenCalledWith(
+      [
+        { objet_id: ID, region: "JAP", source: "manuel" },
+        { objet_id: ID, region: "US", source: "manuel" },
+      ],
+      { onConflict: "objet_id,region", ignoreDuplicates: true },
+    );
+    expect(deleteSortiesIn).toHaveBeenCalledWith("region", ["EU"]);
 
     expect(insert).toHaveBeenCalledWith(
       expect.objectContaining({
         slug: "sonic-the-hedgehog-2",
         titre: "Sonic the Hedgehog 2",
         developpeur: "Sega Technical Institute, Sonic Team",
+        console: "Mega Drive",
         image_path: null,
       }),
     );
@@ -85,7 +111,10 @@ describe("actions CRUD jeux (propriétaire)", () => {
   });
 
   it("signale un doublon de slug (code 23505)", async () => {
-    insert.mockResolvedValueOnce({ error: { code: "23505", message: "dup" } });
+    insert.mockResolvedValueOnce({
+      data: null,
+      error: { code: "23505", message: "dup" },
+    });
     const res = await creerObjet(
       {},
       form({

@@ -117,3 +117,42 @@ test("les boutons zoom et dézoom ajustent le nombre de colonnes et sont mémori
   await expect(zoom).toBeDisabled();
   await expect(dezoom).toBeEnabled();
 });
+
+test("filtre par console (Sega ou non) et par région de sortie, bascule JAP / US / PAL sur la fiche", async ({
+  page,
+}) => {
+  await page.goto("/");
+
+  // Filtre Console : un jeu par console, consoles non-Sega comprises.
+  await page.getByLabel("Console", { exact: true }).selectOption("PS5");
+  await expect(page).toHaveURL("/?console=PS5");
+  await expect(page.getByText("1 objet affiché sur 5")).toBeVisible();
+  await page.getByLabel("Console", { exact: true }).selectOption("");
+
+  // Région de sortie : OutRun (arcade) n'est sorti qu'au Japon.
+  await page.getByLabel("Région de sortie").selectOption("EU");
+  await expect(page).toHaveURL("/?marche=pal");
+  await expect(page.getByText("4 objets affichés sur 5")).toBeVisible();
+
+  // La fiche ouverte depuis le catalogue PAL montre la version PAL.
+  await page.getByRole("link", { name: /Shenmue/i }).click();
+  await expect(page).toHaveURL("/objets/shenmue-dc?region=pal");
+  await expect(
+    page.getByRole("button", { name: "Version Europe (PAL)", exact: true }),
+  ).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByText("1 décembre 2000")).toBeVisible();
+
+  // Bascule vers la version japonaise : date et référence japonaises.
+  await page
+    .getByRole("button", { name: "Version Japon", exact: true })
+    .click();
+  await expect(page).toHaveURL("/objets/shenmue-dc");
+  await expect(page.getByText("29 décembre 1999")).toBeVisible();
+  await expect(page.getByText("HDR-0016")).toBeVisible();
+
+  // Une région où le jeu n'est pas sorti est barrée et ne se choisit pas.
+  await page.goto("/objets/outrun-arcade");
+  await expect(
+    page.getByRole("button", { name: "Europe (PAL) : non sorti", exact: true }),
+  ).toBeDisabled();
+});

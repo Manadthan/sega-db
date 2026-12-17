@@ -7,6 +7,7 @@ const BASE: Omit<
   "id" | "slug" | "titre" | "annee" | "dateSortie" | "numero"
 > = {
   categorie: "mega-drive",
+  console: "Mega Drive",
   ere: "sonic",
   marche: "US",
   titreOriginal: null,
@@ -18,6 +19,7 @@ const BASE: Omit<
   lienOfficiel: null,
   imagePath: null,
   imageUrl: null,
+  sorties: [],
 };
 
 const OBJETS: ObjetCatalogue[] = [

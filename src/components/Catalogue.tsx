@@ -7,7 +7,7 @@ import { ZoomGrille } from "@/components/ZoomGrille";
 import {
   anneesProposees,
   developpeursProposes,
-  editionsProposees,
+  consolesProposees,
   filtrerObjets,
   filtresDepuisParametres,
   SANS_FILTRE,
@@ -19,8 +19,11 @@ import {
   trierObjets,
   type TriCatalogue,
 } from "@/lib/catalogue/tri";
+import { regionVersTexte } from "@/lib/catalogue/adresse-region";
+import { regionsSorties, versionAffichee } from "@/lib/catalogue/regions";
 import {
   CATEGORIES,
+  codeMarche,
   ERES,
   libelleEre,
   MARCHES,
@@ -34,11 +37,7 @@ import {
   enregistrerZoom,
   lireZoom,
 } from "@/lib/catalogue/zoom";
-import {
-  filtrerCollection,
-  possedeObjet,
-  souhaiteObjet,
-} from "@/lib/collection/collection";
+import { filtrerCollection, possede } from "@/lib/collection/collection";
 import { useCollection } from "@/lib/collection/navigateur";
 
 const abonnesUrl = new Set<() => void>();
@@ -100,7 +99,7 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
   }
 
   const developpeurs = useMemo(() => developpeursProposes(objets), [objets]);
-  const consoles = useMemo(() => editionsProposees(objets), [objets]);
+  const consoles = useMemo(() => consolesProposees(objets), [objets]);
   const annees = useMemo(() => anneesProposees(objets), [objets]);
 
   const affiches = useMemo(() => {
@@ -111,6 +110,7 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
           filtres.collection,
           collection.possessions,
           collection.souhaits,
+          filtres.marche,
         )
       : base;
     return trierObjets(liste, filtres.tri);
@@ -124,14 +124,14 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
     filtres.marche !== null ||
     filtres.developpeur !== null ||
     filtres.editeur !== null ||
-    filtres.edition !== null ||
+    filtres.console !== null ||
     filtres.annee !== null ||
     filtres.q !== "" ||
     (connecte && filtres.collection !== null);
 
   return (
     <div className="flex flex-col gap-4">
-      {/* 9 plateformes en pilules défilables */}
+      {/* Plateformes Sega + « Autres consoles » en pilules défilables */}
       <div
         className="flex gap-2 overflow-x-auto pb-1"
         role="group"
@@ -180,7 +180,7 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
         className="h-11 w-full rounded-xl border border-champ bg-carte px-3.5 text-sm text-texte outline-none focus:border-accent"
       />
 
-      {/* Filtres URL : série, région, développeur, console/support, année (+ collection si connecté) */}
+      {/* Filtres URL : série, région de sortie, développeur, console, année (+ collection si connecté) */}
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
         <select
           aria-label="Série"
@@ -201,7 +201,7 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
         </select>
 
         <select
-          aria-label="Région"
+          aria-label="Région de sortie"
           value={filtres.marche ?? ""}
           onChange={(e) =>
             appliquer({
@@ -237,23 +237,34 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
           </select>
         )}
 
-        {consoles.length > 0 && (
-          <select
-            aria-label="Console ou support"
-            value={filtres.edition ?? ""}
-            onChange={(e) =>
-              appliquer({ edition: e.currentTarget.value || null })
-            }
-            className="h-10 rounded-lg border border-champ bg-carte px-2.5 text-xs font-medium text-texte"
-          >
-            <option value="">Toutes les consoles</option>
-            {consoles.map((con) => (
-              <option key={con} value={con}>
-                {con}
-              </option>
-            ))}
-          </select>
-        )}
+        <select
+          aria-label="Console"
+          value={filtres.console ?? ""}
+          onChange={(e) =>
+            appliquer({ console: e.currentTarget.value || null })
+          }
+          className="h-10 rounded-lg border border-champ bg-carte px-2.5 text-xs font-medium text-texte"
+        >
+          <option value="">Toutes les consoles</option>
+          {consoles.sega.length > 0 && (
+            <optgroup label="Consoles Sega">
+              {consoles.sega.map((con) => (
+                <option key={con} value={con}>
+                  {con}
+                </option>
+              ))}
+            </optgroup>
+          )}
+          {consoles.autres.length > 0 && (
+            <optgroup label="Autres consoles">
+              {consoles.autres.map((con) => (
+                <option key={con} value={con}>
+                  {con}
+                </option>
+              ))}
+            </optgroup>
+          )}
+        </select>
 
         <select
           aria-label="Année"
@@ -343,16 +354,24 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
         <>
           <ul data-zoom={zoom} className={CLASSES_GRILLE[zoom]}>
             {visibles.map((objet) => {
-              const possede =
-                connecte && possedeObjet(collection.possessions, objet.id);
+              const version = versionAffichee(objet, filtres.marche);
+              const possedee =
+                connecte &&
+                possede(collection.possessions, objet.id, filtres.marche);
               const souhaite =
-                connecte && souhaiteObjet(collection.souhaits, objet.id);
+                connecte &&
+                possede(collection.souhaits, objet.id, filtres.marche);
+              const regions = regionsSorties(objet);
               return (
                 <li key={objet.id}>
                   <Link
-                    href={`/objets/${objet.slug}`}
+                    href={`/objets/${objet.slug}${
+                      filtres.marche
+                        ? `?region=${regionVersTexte(filtres.marche)}`
+                        : ""
+                    }`}
                     className={`flex h-full flex-col border bg-carte ${
-                      possede
+                      possedee
                         ? "border-possede ring-1 ring-possede"
                         : "border-bordure hover:border-accent"
                     } ${
@@ -365,10 +384,15 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
                   >
                     <div className="relative overflow-hidden rounded-lg">
                       <JaquetteObjet
-                        objet={objet}
+                        objet={{
+                          titre: version.titre,
+                          categorie: objet.categorie,
+                          imagePath: version.imagePath,
+                          imageUrl: version.imagePath ? null : objet.imageUrl,
+                        }}
                         sizes={TAILLES_JAQUETTE[zoom]}
                       />
-                      {possede && (
+                      {possedee && (
                         <span
                           data-testid="coche-possede"
                           className={`absolute top-0 right-0 bg-possede text-white [clip-path:polygon(0_0,100%_0,100%_100%)] ${
@@ -390,7 +414,7 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
                           <span className="sr-only">✓ Je l&apos;ai</span>
                         </span>
                       )}
-                      {!possede && souhaite && (
+                      {!possedee && souhaite && (
                         <span
                           className={`absolute bg-souhait font-bold text-inverse shadow-sm ${
                             compact
@@ -415,23 +439,24 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
                         {libelleEre(objet.ere)}
                       </span>
                       <span
-                        className={`rounded bg-surface font-semibold text-texte-doux ${
+                        className={`rounded bg-accent-doux font-semibold text-accent-fonce ${
                           compact
                             ? "px-1 py-0.5 text-[9px]"
                             : "px-1.5 py-0.5 text-[10px]"
                         }`}
                       >
-                        {objet.marche}
+                        {objet.console}
                       </span>
-                      {objet.edition && (
+                      {regions.length > 0 && (
                         <span
-                          className={`rounded bg-accent-doux font-semibold text-accent-fonce ${
+                          aria-label={`Sorti en ${regions.map(codeMarche).join(", ")}`}
+                          className={`rounded bg-surface font-semibold text-texte-doux ${
                             compact
                               ? "px-1 py-0.5 text-[9px]"
                               : "px-1.5 py-0.5 text-[10px]"
                           }`}
                         >
-                          {objet.edition}
+                          {regions.map(codeMarche).join(" · ")}
                         </span>
                       )}
                     </div>
@@ -444,14 +469,17 @@ export function Catalogue({ objets }: { objets: ObjetCatalogue[] }) {
                             : "text-sm leading-snug"
                       }`}
                     >
-                      {objet.titre}
+                      {version.titre}
                     </h2>
                     <p
                       className={`mt-auto text-texte-discret ${
                         compact ? "truncate text-[10px]" : "text-[11px]"
                       }`}
                     >
-                      {[objet.reference, objet.annee]
+                      {[
+                        version.reference,
+                        version.dateSortie?.slice(0, 4) ?? objet.annee,
+                      ]
                         .filter(Boolean)
                         .join(" · ")}
                     </p>

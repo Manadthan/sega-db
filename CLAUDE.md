@@ -13,7 +13,11 @@ Base de référence et suivi de collection **Sega** couvrant 9 plateformes nativ
 - `saturn` — Sega Saturn
 - `dreamcast` — Dreamcast
 - `arcade` — Arcade
-- `multi` — Multiplateforme
+- `multi` — Autres consoles (PS4, Switch, PC, Xbox…)
+
+**Un jeu par console** : chaque objet porte une seule console (`sega.objets.console`, filtre `?console=`). Les anciens jeux « multiplateforme » ont été éclatés (migration 0005).
+
+**Régions JAP / US / PAL** : `sega.sorties` (une ligne par jeu et par région où il est sorti ; pas de ligne = pas sorti) avec titre, date, référence et jaquette propres à la région. `sega.objets.marche` = région par défaut. Les cases « Je l'ai » / « Liste de souhaits » portent sur une **version** (`possessions` et `souhaits` ont une colonne `region`). Fiche : bascule JAP / US / PAL (`?region=pal`) ; catalogue : `?marche=` garde les jeux sortis dans la région et montre leur jaquette régionale.
 
 Compatible nativement avec `mon-site-sdlc` via le contrat **`GET /api/suivi`** (`Authorization: Bearer <SUIVI_API_TOKEN>`).
 Partage le projet Supabase de **`mon-site-sdlc`** via un schéma Postgres dédié **`sega`** (zéro conflit avec `public` et zéro impact sur les migrations de `mon-site-sdlc`).
@@ -39,4 +43,8 @@ npm run e2e        # Playwright 375 × 812
 npm run db:start   # base Supabase locale (Docker)
 npm run db:test    # tests pgTAP
 npm run db:types   # régénérer src/types/database.ts après une migration
+node scripts/regions-jaquettes.mjs --catalogue export.tsv --cache /dossier  # régions + jaquettes régionales (depuis la session ; Node 22 : --experimental-strip-types)
+node scripts/importer-visuels.mjs --ecrire  # images → bucket (tâche GitHub « Import des visuels », après chaque déploiement du schéma)
 ```
+
+Données des régions et jaquettes : listes Wikipédia par console Sega, bases No-Intro / Redump de libretro-database, boîtes libretro-thumbnails, infobox Wikipédia des jeux récents. Analyse pure et testée dans `src/lib/regions/` (lue par le script) ; jaquettes régionales listées dans `scripts/data/jaquettes-regions.json`, jaquettes par défaut dans `scripts/data/visuels-catalogue.json`.

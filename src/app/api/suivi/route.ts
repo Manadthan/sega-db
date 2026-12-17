@@ -1,5 +1,9 @@
 import { chargerCatalogue } from "@/lib/catalogue/charger";
-import { ensemblePossessions } from "@/lib/collection/collection";
+import {
+  ensemblePossessions,
+  type Versions,
+} from "@/lib/collection/collection";
+import type { Marche } from "@/lib/catalogue/types";
 import {
   calculerSuivi,
   URL_SITE_DEFAUT,
@@ -13,7 +17,7 @@ export const dynamic = "force-dynamic";
 
 const ENTETES = { "Cache-Control": "no-store" } as const;
 
-async function chargerPossessionsProprietaire(): Promise<ReadonlySet<string>> {
+async function chargerPossessionsProprietaire(): Promise<Versions> {
   if (!supabaseEnvOptionnel() || !process.env.SUPABASE_SECRET_KEY?.trim()) {
     return new Set();
   }
@@ -28,13 +32,14 @@ async function chargerPossessionsProprietaire(): Promise<ReadonlySet<string>> {
   if (error) throw new Error(`Propriétaire illisible : ${error.message}`);
   if (!proprietaire) return new Set();
 
-  const lignes = await toutesLesPages<{ objet_id: string }>(
+  const lignes = await toutesLesPages<{ objet_id: string; region: Marche }>(
     (de, a) =>
       admin
         .from("possessions")
-        .select("objet_id")
+        .select("objet_id, region")
         .eq("user_id", proprietaire.user_id)
         .order("objet_id")
+        .order("region")
         .range(de, a),
     "Possessions",
   );

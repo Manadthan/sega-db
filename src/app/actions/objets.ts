@@ -2,8 +2,11 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
+import type { SupabaseClient } from "@supabase/supabase-js";
 import { exigerProprietaire } from "@/lib/auth/proprietaire";
+import { MARCHES, type Marche } from "@/lib/catalogue/types";
 import { validerObjetFormulaire } from "@/lib/objets/formulaire";
+import type { Database } from "@/types/database";
 import {
   supprimerVisuelStocke,
   televerserVisuel,
@@ -19,6 +22,31 @@ const FORMAT_UUID =
 function extraireFichierVisuel(formData: FormData): File | null {
   const champ = formData.get("visuel");
   if (champ instanceof File && champ.size > 0) return champ;
+  return null;
+}
+
+/** Aligne les sorties régionales (JAP / US / PAL) d'un objet sur les cases cochées du formulaire. */
+async function synchroniserSorties(
+  supabase: SupabaseClient<Database, "sega">,
+  objetId: string,
+  regions: readonly Marche[],
+): Promise<string | null> {
+  const { error } = await supabase.from("sorties").upsert(
+    regions.map((region) => ({ objet_id: objetId, region, source: "manuel" })),
+    { onConflict: "objet_id,region", ignoreDuplicates: true },
+  );
+  if (error) return `Régions non enregistrées : ${error.message}`;
+  const absentes = MARCHES.map((m) => m.valeur).filter(
+    (r) => !regions.includes(r),
+  );
+  if (absentes.length > 0) {
+    const { error: errSuppr } = await supabase
+      .from("sorties")
+      .delete()
+      .eq("objet_id", objetId)
+      .in("region", absentes);
+    if (errSuppr) return `Régions non enregistrées : ${errSuppr.message}`;
+  }
   return null;
 }
 
@@ -40,10 +68,14 @@ export async function creerObjet(
       ? await televerserVisuel(supabase, validation.donnees.slug, fichier)
       : null;
 
-    const { error } = await supabase.from("objets").insert({
-      ...validation.donnees,
-      image_path: imagePath,
-    });
+    const { data: cree, error } = await supabase
+      .from("objets")
+      .insert({
+        ...validation.donnees,
+        image_path: imagePath,
+      })
+      .select("id")
+      .single();
 
     if (error) {
       await supprimerVisuelStocke(supabase, imagePath);
@@ -56,6 +88,12 @@ export async function creerObjet(
       }
       return { erreurs: [`Création impossible : ${error.message}`] };
     }
+    const erreurSorties = await synchroniserSorties(
+      supabase,
+      cree.id,
+      validation.sorties,
+    );
+    if (erreurSorties) return { erreurs: [erreurSorties] };
     slugCree = validation.donnees.slug;
   } catch (e) {
     return {
@@ -140,6 +178,13 @@ export async function modifierObjet(
       }
       return { erreurs: [`Modification impossible : ${errMaj.message}`] };
     }
+
+    const erreurSorties = await synchroniserSorties(
+      supabase,
+      id,
+      validation.sorties,
+    );
+    if (erreurSorties) return { erreurs: [erreurSorties] };
 
     if (ancienVisuelASupprimer && ancienVisuelASupprimer !== imagePath) {
       await supprimerVisuelStocke(supabase, ancienVisuelASupprimer);

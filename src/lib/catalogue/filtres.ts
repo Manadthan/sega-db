@@ -1,8 +1,8 @@
+import { regionDepuisTexte, regionVersTexte } from "./adresse-region";
 import { estTriCatalogue, TRI_PAR_DEFAUT, type TriCatalogue } from "./tri";
 import {
   CATEGORIES,
   ERES,
-  MARCHES,
   type CategorieObjet,
   type EreSega,
   type Marche,
@@ -17,7 +17,8 @@ export type FiltresCatalogue = {
   marche: Marche | null;
   developpeur: string | null;
   editeur: string | null;
-  edition: string | null;
+  /** Console du jeu (`?console=PS4`). */
+  console: string | null;
   annee: string | null;
   q: string;
   collection: FiltreCollection | null;
@@ -30,7 +31,7 @@ export const SANS_FILTRE: FiltresCatalogue = {
   marche: null,
   developpeur: null,
   editeur: null,
-  edition: null,
+  console: null,
   annee: null,
   q: "",
   collection: null,
@@ -59,24 +60,15 @@ export function extraireDeveloppeurs(valeur: string | null): string[] {
     .filter(Boolean);
 }
 
-/** Découpe une chaîne d'édition multi-supports (`PS4 / PS5 / Switch / PC`) en consoles individuelles. */
-export function extraireConsoles(valeur: string | null): string[] {
-  if (!valeur) return [];
-  const propre = valeur.replace(/\s*\(\+\d+\)\s*$/, "").trim();
-  if (!propre) return [];
-  return propre
-    .split(/\s+\/\s+/)
-    .map((p) => p.trim())
-    .filter(Boolean);
-}
-
 /** Lit tous les filtres du catalogue depuis les paramètres URL (accepte aussi ?plateforme=, ?serie=, ?region=, ?dev=, ?console=). */
 export function filtresDepuisParametres(recherche: string): FiltresCatalogue {
   const params = new URLSearchParams(recherche);
   const cat =
     params.get("categorie") ?? params.get("plateforme") ?? params.get("type");
   const ere = params.get("ere") ?? params.get("serie");
-  const marche = (params.get("marche") ?? params.get("region"))?.toUpperCase();
+  const marche = regionDepuisTexte(
+    params.get("marche") ?? params.get("region"),
+  );
   const annee = params.get("annee");
   const col = params.get("collection");
   const triBrut = params.get("tri");
@@ -84,11 +76,11 @@ export function filtresDepuisParametres(recherche: string): FiltresCatalogue {
   return {
     categorie: CATEGORIES.find((c) => c.valeur === cat)?.valeur ?? null,
     ere: ERES.find((e) => e.valeur === ere)?.valeur ?? null,
-    marche: MARCHES.find((m) => m.valeur === marche)?.valeur ?? null,
+    marche,
     developpeur:
       params.get("developpeur")?.trim() || params.get("dev")?.trim() || null,
     editeur: params.get("editeur")?.trim() || null,
-    edition:
+    console:
       params.get("console")?.trim() || params.get("edition")?.trim() || null,
     annee: annee && /^\d{4}$/.test(annee) ? annee : null,
     q: params.get("q")?.trim() ?? "",
@@ -105,10 +97,10 @@ export function versParametres(filtres: FiltresCatalogue): string {
   const params = new URLSearchParams();
   if (filtres.categorie) params.set("categorie", filtres.categorie);
   if (filtres.ere) params.set("ere", filtres.ere);
-  if (filtres.marche) params.set("marche", filtres.marche.toLowerCase());
+  if (filtres.marche) params.set("marche", regionVersTexte(filtres.marche));
   if (filtres.developpeur) params.set("developpeur", filtres.developpeur);
   if (filtres.editeur) params.set("editeur", filtres.editeur);
-  if (filtres.edition) params.set("edition", filtres.edition);
+  if (filtres.console) params.set("console", filtres.console);
   if (filtres.annee) params.set("annee", filtres.annee);
   if (filtres.q.trim()) params.set("q", filtres.q.trim());
   if (filtres.collection) params.set("collection", filtres.collection);
@@ -124,8 +116,10 @@ export function texteRechercheObjet(objet: ObjetCatalogue): string {
       objet.titreOriginal,
       objet.developpeur,
       objet.editeur,
+      objet.console,
       objet.edition,
       objet.reference,
+      ...objet.sorties.flatMap((s) => [s.titre, s.reference]),
       objet.details,
     ]
       .filter(Boolean)
@@ -133,7 +127,7 @@ export function texteRechercheObjet(objet: ObjetCatalogue): string {
   );
 }
 
-/** Filtre le catalogue par plateforme, série, région, développeur, éditeur, console/édition, année et recherche `?q=`. */
+/** Filtre le catalogue par plateforme, série, région de sortie, développeur, éditeur, console, année et recherche `?q=`. */
 export function filtrerObjets(
   objets: readonly ObjetCatalogue[],
   filtres: FiltresCatalogue,
@@ -143,14 +137,16 @@ export function filtrerObjets(
     ? normaliser(filtres.developpeur)
     : null;
   const editeurNormalise = filtres.editeur ? normaliser(filtres.editeur) : null;
-  const editionNormalisee = filtres.edition
-    ? normaliser(filtres.edition)
+  const consoleNormalisee = filtres.console
+    ? normaliser(filtres.console)
     : null;
 
   return objets.filter((o) => {
     if (filtres.categorie && o.categorie !== filtres.categorie) return false;
     if (filtres.ere && o.ere !== filtres.ere) return false;
-    if (filtres.marche && o.marche !== filtres.marche) return false;
+    if (filtres.marche && !o.sorties.some((s) => s.region === filtres.marche)) {
+      return false;
+    }
     if (
       developpeurNormalise &&
       !extraireDeveloppeurs(o.developpeur).some(
@@ -162,12 +158,7 @@ export function filtrerObjets(
     if (editeurNormalise && normaliser(o.editeur ?? "") !== editeurNormalise) {
       return false;
     }
-    if (
-      editionNormalisee &&
-      !extraireConsoles(o.edition).some(
-        (c) => normaliser(c) === editionNormalisee,
-      )
-    ) {
+    if (consoleNormalisee && normaliser(o.console) !== consoleNormalisee) {
       return false;
     }
     if (filtres.annee && String(o.annee ?? "") !== filtres.annee) return false;
@@ -200,15 +191,32 @@ export function editeursProposes(objets: readonly ObjetCatalogue[]): string[] {
   ].sort((a, b) => a.localeCompare(b, "fr"));
 }
 
-export function editionsProposees(objets: readonly ObjetCatalogue[]): string[] {
-  const parCle = new Map<string, string>();
-  for (const o of objets) {
-    for (const c of extraireConsoles(o.edition)) {
-      const cle = normaliser(c);
-      if (cle && !parCle.has(cle)) parCle.set(cle, c);
-    }
-  }
-  return [...parCle.values()].sort((a, b) => a.localeCompare(b, "fr"));
+/** Consoles des plateformes Sega, dans l'ordre chronologique du sélecteur. */
+export const CONSOLES_SEGA = [
+  "SG-1000",
+  "Master System",
+  "Mega Drive",
+  "Game Gear",
+  "Game Gear Micro",
+  "Mega-CD",
+  "32X",
+  "Mega-CD 32X",
+  "Saturn",
+  "Dreamcast",
+  "Arcade",
+] as const;
+
+/** Consoles proposées dans le filtre : celles de Sega d'abord, puis les autres par ordre alphabétique. */
+export function consolesProposees(objets: readonly ObjetCatalogue[]): {
+  sega: string[];
+  autres: string[];
+} {
+  const presentes = new Set(objets.map((o) => o.console));
+  const sega = CONSOLES_SEGA.filter((c) => presentes.has(c));
+  const autres = [...presentes]
+    .filter((c) => !(CONSOLES_SEGA as readonly string[]).includes(c))
+    .sort((a, b) => a.localeCompare(b, "fr", { numeric: true }));
+  return { sega, autres };
 }
 
 export function anneesProposees(objets: readonly ObjetCatalogue[]): string[] {
