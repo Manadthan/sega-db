@@ -7002,5 +7002,41 @@
   "yoot-tower-pc": {
     "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Yoot_Tower_Coverart.png",
     "source": "wikipedia"
+  },
+  "spiral-knights-pc": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Spiral_Knights_Logo.png",
+    "source": "wikipedia"
+  },
+  "alien-3-the-gun-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Alien3_%20The%20Gun.png",
+    "source": "libretro"
+  },
+  "bull-fight-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Bullfight.png",
+    "source": "libretro"
+  },
+  "m-v-p-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/MVP%20(set%202%2C%20US%2C%20FD1094%20317-0143).png",
+    "source": "libretro"
+  },
+  "spider-man-the-video-game-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Spider-Man_%20The%20Videogame%20(US).png",
+    "source": "libretro"
+  },
+  "teddy-boy-blues-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/TeddyBoy%20Blues%20(315-5115%2C%20New%20Ver.).png",
+    "source": "libretro"
+  },
+  "waverunner-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Wave%20Runner%20(Japan%2C%20Revision%20A).png",
+    "source": "libretro"
+  },
+  "turbo-outrun-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Turbo%20Out%20Run%20(cockpit%2C%20FD1094%20317-0106).png",
+    "source": "libretro"
+  },
+  "waverunner-gp-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Wave%20Runner%20GP.png",
+    "source": "libretro"
   }
 }

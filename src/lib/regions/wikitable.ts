@@ -413,13 +413,74 @@ function champInfobox(wikitexte: string, nom: string): string | null {
   return wikitexte.slice(depart, i).trim();
 }
 
+/**
+ * Date de sortie lue dans un champ « released » écrit sans {{Video game release}} :
+ * plateformes en gras suivies de leur date (listes {{ubl}}, <br />), ou une date seule.
+ * Une date sans région vaut pour le monde entier (choix du 18/12/2026). `undefined` : pas de date
+ * pour cette console ; `null` : sortie sans jour connu.
+ */
+function sortieEnTexte(
+  sortie: string,
+  alias: string[],
+): string | null | undefined {
+  const lignes = sortie
+    .replace(/\{\{\s*(?:dts|start date)\s*\|([^{}]*)\}\}/gi, (_, p: string) => {
+      const [a, m, j] = p
+        .split("|")
+        .map((x) => x.trim())
+        .filter((x) => x && !x.includes("="));
+      return a && m && j && /^\d{4}$/.test(a) && /^\d{1,2}$/.test(m)
+        ? `${a}-${m.padStart(2, "0")}-${j.padStart(2, "0")}`
+        : [a, m, j].filter(Boolean).join(" ");
+    })
+    .replace(/\{\{\s*nowrap\s*\|([^{}]*)\}\}/gi, "$1")
+    .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/\{\{[^|{}]*\|/g, "\n")
+    .replace(/\}\}|\|/g, "\n")
+    .split("\n")
+    .map((l) => l.trim())
+    .filter((l) => l && !/^\w+\s*=/.test(l));
+  let plateformes: string[] | null = null;
+  let resultat: string | null | undefined;
+  for (const ligne of lignes) {
+    const gras = [...ligne.matchAll(/'''([^']+)'''/g)];
+    if (gras.length > 0) {
+      plateformes = gras
+        .flatMap((m) => (m[1] ?? "").split(/\s*,\s*/))
+        .map((p) => texteBrut(p).toLowerCase().trim())
+        .filter(Boolean);
+    }
+    const reste = texteBrut(ligne.replace(/'''[^']+'''/g, " "));
+    let date = lireDateTexte(reste);
+    if (
+      date === undefined &&
+      /\b(19|20)\d{2}\b/.test(reste) &&
+      !/tba|tbd|cancel/i.test(reste)
+    ) {
+      date = null;
+    }
+    if (date === undefined) continue;
+    const concerne =
+      plateformes === null || plateformes.some((p) => alias.includes(p));
+    if (!concerne) continue;
+    if (
+      resultat === undefined ||
+      (resultat === null && date) ||
+      (date && resultat && date < resultat)
+    ) {
+      resultat = date;
+    }
+  }
+  return resultat;
+}
+
 export type InfoboxJeu = {
   /** Nom du fichier image de l'infobox (`Yakuza0.jpg`). */
   image: string | null;
   sorties: Partial<Record<RegionSortie, string | null>>;
 };
 
-/** Infobox d'un article de jeu : image et régions de sortie pour une console du catalogue. */
 /**
  * Nom de fichier d'une image Wikipédia tel que MediaWiki le range : sans préfixe « File: » ou
  * « Image: », espaces en tirets bas, première lettre en majuscule (le chemin MD5 en dépend).
@@ -432,6 +493,7 @@ export function nomFichierWiki(image: string): string {
   return nom.charAt(0).toUpperCase() + nom.slice(1);
 }
 
+/** Infobox d'un article de jeu : image et régions de sortie pour une console du catalogue. */
 export function lireInfobox(
   wikitexte: string,
   console: string,
@@ -508,6 +570,13 @@ export function lireInfobox(
       const date =
         precises[region] !== undefined ? precises[region] : mondiales[region];
       if (date !== undefined) sorties[region] = date;
+    }
+    if (segments.length === 0) {
+      const date = sortieEnTexte(sortie, alias);
+      if (date !== undefined) {
+        for (const region of ["JAP", "US", "EU"] as const)
+          sorties[region] = date;
+      }
     }
   }
   return { image, sorties };
