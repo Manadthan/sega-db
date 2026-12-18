@@ -359,8 +359,10 @@ for (const r of sansRegion) {
 }
 const nomsPlateformes = new Map();
 for (const q of new Set([...elements.values()].flatMap(plateformesCitees))) {
-  const reponse = await wikidata(`nom-${q}`, { action: "wbgetentities", ids: q, props: "labels", languages: "en" });
-  nomsPlateformes.set(q, reponse.entities?.[q]?.labels?.en?.value ?? "");
+  // Libellé anglais, sinon libellé « mul » (commun à toutes les langues, cas de « Nintendo Switch »).
+  const reponse = await wikidata(`nom-${q}`, { action: "wbgetentities", ids: q, props: "labels", languages: "en|mul" });
+  const libelles = reponse.entities?.[q]?.labels ?? {};
+  nomsPlateformes.set(q, (libelles.en ?? libelles.mul)?.value ?? "");
 }
 let trouvesWikidata = 0;
 for (const r of sansRegion) {

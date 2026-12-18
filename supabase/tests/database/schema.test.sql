@@ -2,7 +2,7 @@
 -- sorties régionales (JAP / US / PAL) et cases cochées par version.
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(47);
+select plan(48);
 
 select has_table('sega', 'objets', 'table sega.objets');
 select has_column('sega', 'objets', 'developpeur', 'colonne developpeur sur sega.objets');
@@ -61,6 +61,12 @@ select ok(
    where o.console = 'PS4' and s.date_sortie = date '2021-09-24'
      and o.slug = 'lost-judgment-ps4') = 3,
   'jeu récent : date sans région = sortie mondiale (Lost Judgment PS4)'
+);
+select is(
+  (select count(*)::int from sega.sorties s join sega.objets o on o.id = s.objet_id
+   where o.slug = 'persona-5-royal-switch' and s.date_sortie = date '2022-10-21'),
+  3,
+  'Switch : régions lues dans Wikidata (Persona 5 Royal)'
 );
 select is(
   (select public from storage.buckets where id = 'sega-visuels'),
