@@ -7,12 +7,14 @@
 //   - articles Wikipédia des jeux récents (PS4, Switch, PC…) : régions de l'infobox et image par défaut.
 //
 // Usage (Node 24, ou Node 22 avec --experimental-strip-types) :
-//   node scripts/regions-jaquettes.mjs --catalogue catalogue.tsv --cache /dossier/cache
+//   node scripts/regions-jaquettes.mjs --catalogue catalogue.tsv --cache /dossier/cache --migration 0008_xxx.sql
 // catalogue.tsv : id, slug, titre, console, categorie, marche, annee, titre_original (export de sega.objets).
-// Écrit : supabase/migrations/0007_sorties_regionales_donnees.sql, scripts/data/jaquettes-regions.json,
-// les visuels par défaut ajoutés à scripts/data/visuels-catalogue.json, et un rapport dans le cache.
+// Écrit : la migration nommée (seulement les lignes absentes des migrations précédentes : une migration
+// appliquée ne se modifie jamais), scripts/data/jaquettes-regions.json, les visuels par défaut ajoutés à
+// scripts/data/visuels-catalogue.json, et un rapport dans le cache.
+//   - arcade : versions des ROM de la base MAME (régions, approximatif) et affiches libretro-thumbnails.
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -29,6 +31,14 @@ import {
   SOURCES_LIBRETRO,
   urlBoite,
 } from "../src/lib/regions/libretro.ts";
+import {
+  affichesArcade,
+  DEPOT_MAME,
+  indexerMame,
+  lireDatMame,
+  regionsVersion,
+  versionsArcade,
+} from "../src/lib/regions/arcade.ts";
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), "..");
 const AGENT = "sega-db-catalogue/1.0 (personal collection site)";
@@ -40,8 +50,11 @@ const arg = (nom) => {
 };
 const CATALOGUE = arg("--catalogue");
 const CACHE = arg("--cache");
-if (!CATALOGUE || !CACHE) {
-  console.error("Usage : node scripts/regions-jaquettes.mjs --catalogue catalogue.tsv --cache /dossier");
+const MIGRATION = arg("--migration");
+if (!CATALOGUE || !CACHE || !MIGRATION) {
+  console.error(
+    "Usage : node scripts/regions-jaquettes.mjs --catalogue catalogue.tsv --cache /dossier --migration 0008_xxx.sql",
+  );
   process.exit(1);
 }
 mkdirSync(CACHE, { recursive: true });
@@ -162,6 +175,11 @@ for (const console of new Set(catalogue.map((o) => o.console))) {
   );
   indexDat[console] = indexerDat(lireDat(texte));
 }
+const indexMame = indexerMame(
+  lireDatMame(
+    await texteEnCache("dat-mame-MAME.dat", "https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/mame/MAME.dat"),
+  ),
+);
 const REFERENCES_FIABLES = new Set([
   "Mega-CD", "Saturn", "Dreamcast", "PS1", "PS2", "PS3", "PSP", "PS Vita", "Xbox", "Xbox 360", "GameCube", "Wii",
 ]);
@@ -183,11 +201,32 @@ function titreRegional(ligne, region) {
   );
 }
 
+const visuelsExistants = JSON.parse(readFileSync(join(RACINE, "scripts/data/visuels-catalogue.json"), "utf8"));
+
 // 4. Rapprochement.
 const resultats = new Map(); // slug → { sorties: {region: {titre, date, reference, source}}, boites: {region: [urls]}, wiki: bool }
 const aChercherWikipedia = [];
 for (const objet of catalogue) {
-  if (objet.console === "Arcade") continue;
+  if (objet.console === "Arcade") {
+    // Régions des versions MAME, ajoutées à la région par défaut (jamais retirée : approximatif).
+    const versions = versionsArcade(indexMame, objet.titre, objet.annee);
+    const sorties = {};
+    for (const region of new Set(versions.flatMap((v) => regionsVersion(v.nom)))) {
+      sorties[region] = { titre: null, date: null, reference: null, source: "libretro" };
+    }
+    if (Object.keys(sorties).length > 0) {
+      sorties[objet.marche] ??= { titre: null, date: null, reference: null, source: "catalogue" };
+    }
+    resultats.set(objet.slug, {
+      objet,
+      sorties,
+      boites: {},
+      affiches: affichesArcade(versions).map((nom) => urlBoite(DEPOT_MAME, nom)),
+    });
+    // Article Wikipédia : affiche de l'infobox et régions du modèle {{Video game release}}.
+    if (!visuelsExistants[objet.slug] || Object.keys(sorties).length === 0) aChercherWikipedia.push(objet);
+    continue;
+  }
   const sorties = {};
   const ligne = indexWiki[objet.console] ? ligneWiki(objet) : null;
   if (ligne) {
@@ -255,11 +294,15 @@ const imagesParDefaut = new Map(); // slug → url
 for (const objet of aChercherWikipedia) {
   const texte = articles.get(objet.titre);
   if (!texte) continue;
-  const infobox = lireInfobox(texte, objet.console);
+  const arcade = objet.console === "Arcade";
+  const infobox = lireInfobox(texte, objet.console, { dateSansRegion: !arcade });
   if (!infobox) continue;
   const r = resultats.get(objet.slug);
   for (const [region, date] of Object.entries(infobox.sorties)) {
     r.sorties[region] = { titre: null, date, reference: null, source: "wikipedia" };
+  }
+  if (arcade && Object.keys(r.sorties).length > 0) {
+    r.sorties[objet.marche] ??= { titre: null, date: null, reference: null, source: "catalogue" };
   }
   if (infobox.image && /\.(jpe?g|png|webp)$/i.test(infobox.image)) {
     const fichier = nomFichierWiki(infobox.image);
@@ -291,6 +334,19 @@ await enParallele(verifications, async (v) => {
     writeFileSync(join(CACHE, "images.json"), JSON.stringify(Object.fromEntries(verifiees)));
   }
 });
+// Affiches d'arcade : seulement pour les jeux encore sans visuel.
+const affiches = new Map();
+const aVerifier = [...resultats.values()].filter((r) => r.affiches?.length && !visuelsExistants[r.objet.slug]);
+console.log(`Affiches d'arcade à vérifier : ${aVerifier.length}`);
+await enParallele(aVerifier, async (r) => {
+  for (const url of r.affiches) {
+    const finale = await imageExiste(url);
+    if (finale) {
+      affiches.set(r.objet.slug, finale);
+      break;
+    }
+  }
+});
 // Image de l'infobox : fichier propre à Wikipédia en anglais (jaquettes non libres) s'il y a une page
 // « File: » locale, sinon fichier de Wikimedia Commons. L'import (tâche GitHub) vérifie l'image.
 const defauts = new Map();
@@ -317,20 +373,34 @@ for (const [slug, r] of [...resultats].sort(([a], [b]) => a.localeCompare(b))) {
   regionsParSlug.push(`(${sql(slug)}, ${sql(`{${regions.join(",")}}`)})`);
   for (const region of regions) {
     const s = r.sorties[region];
+    if (s.source === "catalogue") continue;
     valeurs.push(`(${[slug, region, s.titre, s.date, s.reference, s.source].map(sql).join(", ")})`);
   }
 }
+// Lignes déjà écrites par une migration précédente : retirées (une migration appliquée ne change plus).
+const DOSSIER_MIGRATIONS = join(RACINE, "supabase/migrations");
+const dejaEcrites = new Set(
+  readdirSync(DOSSIER_MIGRATIONS)
+    .filter((f) => f.endsWith(".sql") && f !== MIGRATION)
+    .flatMap((f) => readFileSync(join(DOSSIER_MIGRATIONS, f), "utf8").split("\n").map((l) => l.trim().replace(/,$/, ""))),
+);
+const nouvelles = (lignes) => lignes.filter((l) => !dejaEcrites.has(l));
+const regionsNouvelles = nouvelles(regionsParSlug);
+const valeursNouvelles = nouvelles(valeurs);
+console.log(`Migration ${MIGRATION} : ${regionsNouvelles.length} jeux, ${valeursNouvelles.length} sorties nouvelles`);
 writeFileSync(
-  join(RACINE, "supabase/migrations/0007_sorties_regionales_donnees.sql"),
+  join(DOSSIER_MIGRATIONS, MIGRATION),
   `-- Régions de sortie (JAP / US / PAL) du catalogue, générées par scripts/regions-jaquettes.mjs
 -- (listes Wikipédia par console Sega, bases No-Intro / Redump de libretro, boîtes libretro-thumbnails,
--- infobox Wikipédia des jeux récents). Arcade : non traité (région par défaut seulement).
+-- infobox Wikipédia des jeux récents : une date sans région vaut pour le monde entier ; arcade : versions
+-- des ROM de la base MAME, la région par défaut est gardée). Seulement ce que les migrations précédentes
+-- n'ont pas déjà écrit.
 
 -- Régions connues par jeu : la région par défaut (sega.objets.marche) qui n'en fait pas partie est
 -- remplacée par la première région connue, sauf si une case cochée l'utilise déjà.
 create temporary table regions_connues (slug text primary key, regions sega.marche[]);
 insert into regions_connues (slug, regions) values
-  ${regionsParSlug.join(",\n  ")};
+  ${regionsNouvelles.join(",\n  ")};
 
 delete from sega.sorties s
 using sega.objets o, regions_connues r
@@ -351,7 +421,7 @@ where r.slug = o.slug
 insert into sega.sorties (objet_id, region, titre, date_sortie, reference, source)
 select o.id, v.region::sega.marche, v.titre, v.date_sortie::date, v.reference, v.source
 from (values
-  ${valeurs.join(",\n  ")}
+  ${valeursNouvelles.join(",\n  ")}
 ) as v (slug, region, titre, date_sortie, reference, source)
 join sega.objets o on o.slug = v.slug
 on conflict (objet_id, region) do update
@@ -381,6 +451,13 @@ for (const [slug, url] of defauts) {
     ajoutsDefaut++;
   }
 }
+let affichesAjoutees = 0;
+for (const [slug, url] of affiches) {
+  if (!visuels[slug]) {
+    visuels[slug] = { url, source: "libretro" };
+    affichesAjoutees++;
+  }
+}
 writeFileSync(join(RACINE, "scripts/data/visuels-catalogue.json"), `${JSON.stringify(visuels, null, 2)}\n`);
 
 // 8. Rapport par console.
@@ -399,6 +476,6 @@ const lignes = [...parConsole].sort((a, b) => b[1].jeux - a[1].jeux).map(
   ([c, v]) => `${c.padEnd(22)} ${String(v.jeux).padStart(4)} jeux · régions connues ${String(v.regions).padStart(4)} · plusieurs régions ${String(v.multi).padStart(4)} · avec jaquette ${String(v.jaquette).padStart(4)}`,
 );
 const total = [...parConsole.values()].reduce((s, v) => ({ jeux: s.jeux + v.jeux, jaquette: s.jaquette + v.jaquette }), { jeux: 0, jaquette: 0 });
-lignes.push(`TOTAL ${total.jeux} jeux, ${total.jaquette} avec jaquette ; ${valeurs.length} sorties ; ${Object.keys(jaquettes).length} jeux avec boîtes régionales ; ${ajoutsDefaut} visuels Wikipédia ajoutés`);
+lignes.push(`TOTAL ${total.jeux} jeux, ${total.jaquette} avec jaquette ; ${valeurs.length} sorties ; ${Object.keys(jaquettes).length} jeux avec boîtes régionales ; ${ajoutsDefaut} visuels Wikipédia ajoutés ; ${affichesAjoutees} affiches d'arcade ajoutées`);
 writeFileSync(join(CACHE, "rapport.txt"), `${lignes.join("\n")}\n`);
 console.log(lignes.join("\n"));

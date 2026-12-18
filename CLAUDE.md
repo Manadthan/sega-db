@@ -43,8 +43,8 @@ npm run e2e        # Playwright 375 × 812
 npm run db:start   # base Supabase locale (Docker)
 npm run db:test    # tests pgTAP
 npm run db:types   # régénérer src/types/database.ts après une migration
-node scripts/regions-jaquettes.mjs --catalogue export.tsv --cache /dossier  # régions + jaquettes régionales (depuis la session ; Node 22 : --experimental-strip-types)
+node scripts/regions-jaquettes.mjs --catalogue export.tsv --cache /dossier --migration 00NN_xxx.sql  # régions + jaquettes régionales (depuis la session ; Node 22 : --experimental-strip-types) ; n'écrit que les lignes absentes des migrations précédentes
 node scripts/importer-visuels.mjs --ecrire  # images → bucket (tâche GitHub « Import des visuels », après chaque déploiement du schéma)
 ```
 
-Données des régions et jaquettes : listes Wikipédia par console Sega, bases No-Intro / Redump de libretro-database, boîtes libretro-thumbnails, infobox Wikipédia des jeux récents. Analyse pure et testée dans `src/lib/regions/` (lue par le script) ; jaquettes régionales listées dans `scripts/data/jaquettes-regions.json`, jaquettes par défaut dans `scripts/data/visuels-catalogue.json`.
+Données des régions et jaquettes : listes Wikipédia par console Sega, bases No-Intro / Redump de libretro-database, boîtes libretro-thumbnails, infobox Wikipédia des jeux récents (une date sans région = sortie mondiale), base MAME pour l'arcade (régions des versions des ROM, approximatives ; affiches libretro-thumbnails « MAME »). Analyse pure et testée dans `src/lib/regions/` (lue par le script) ; jaquettes régionales listées dans `scripts/data/jaquettes-regions.json`, jaquettes par défaut dans `scripts/data/visuels-catalogue.json`.

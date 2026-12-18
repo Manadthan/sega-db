@@ -117,6 +117,54 @@ describe("listes de jeux Wikipédia", () => {
     });
     expect(lireInfobox("Pas un jeu", "PC")).toBeNull();
   });
+
+  it("lit les régions d'un jeu d'arcade, sans supposer de sortie mondiale", () => {
+    const article = `{{Infobox video game
+| title = Borderline
+| image = Borderline arcade flyer.jpg
+| platforms = [[Arcade video game|Arcade]], [[SG-1000]]
+| released = '''Arcade'''{{Video game release|JP|1981|NA|1981}}'''SG-1000'''{{Video game release|JP|July 15, 1983}}
+}}`;
+    expect(lireInfobox(article, "Arcade", { dateSansRegion: false })).toEqual({
+      image: "Borderline arcade flyer.jpg",
+      sorties: { JAP: null, US: null },
+    });
+    const seule = `{{Infobox video game\n| released = 1995\n}}`;
+    expect(
+      lireInfobox(seule, "Arcade", { dateSansRegion: false })?.sorties,
+    ).toEqual({});
+  });
+
+  it("lit les dates sans modèle de régions comme des sorties mondiales", () => {
+    const infobox = (released: string) =>
+      `{{Infobox video game\n| title = Jeu\n| released = ${released}\n| genre = Action\n}}`;
+    const monde = (date: string) => ({ JAP: date, US: date, EU: date });
+    // Liste « plateformes en gras, puis date » dans {{ubl}}.
+    const ubl = infobox(
+      "{{ubl|'''Windows''',  '''PS4''', '''PS5''', '''Xbox One''', '''Xbox Series X/S'''|October 19, 2023|'''Nintendo Switch'''|TBA}}",
+    );
+    expect(lireInfobox(ubl, "PS4")?.sorties).toEqual(monde("2023-10-19"));
+    expect(lireInfobox(ubl, "Switch")?.sorties).toEqual({});
+    // Plateformes séparées par des virgules dans un même gras, dates au format européen.
+    const br = infobox(
+      "'''PS4, PS5, Xbox One, {{nowrap|Xbox Series X/S}}'''<br/>September 24, 2021<br/>'''Windows'''<br/>14 September 2022",
+    );
+    expect(lireInfobox(br, "Xbox Series X|S")?.sorties).toEqual(
+      monde("2021-09-24"),
+    );
+    expect(lireInfobox(br, "PC")?.sorties).toEqual(monde("2022-09-14"));
+    // Une seule date, sans plateforme : sortie mondiale.
+    expect(lireInfobox(infobox("6 November 2023"), "PC")?.sorties).toEqual(
+      monde("2023-11-06"),
+    );
+    expect(
+      lireInfobox(infobox("{{Start date|2019|3|21}}"), "PS4")?.sorties,
+    ).toEqual(monde("2019-03-21"));
+    // Plateformes nommées, mais pas la console : rien.
+    expect(
+      lireInfobox(infobox("'''Windows'''<br/>8 November 2022"), "PS5")?.sorties,
+    ).toEqual({});
+  });
 });
 
 describe("nom de fichier d'une image Wikipédia", () => {

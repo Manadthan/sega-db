@@ -7002,5 +7002,665 @@
   "yoot-tower-pc": {
     "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Yoot_Tower_Coverart.png",
     "source": "wikipedia"
+  },
+  "alien-3-the-gun-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Alien3_%20The%20Gun.png",
+    "source": "libretro"
+  },
+  "bull-fight-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Bullfight.png",
+    "source": "libretro"
+  },
+  "m-v-p-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/MVP%20(set%202%2C%20US%2C%20FD1094%20317-0143).png",
+    "source": "libretro"
+  },
+  "spider-man-the-video-game-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Spider-Man_%20The%20Videogame%20(US).png",
+    "source": "libretro"
+  },
+  "teddy-boy-blues-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/TeddyBoy%20Blues%20(315-5115%2C%20New%20Ver.).png",
+    "source": "libretro"
+  },
+  "waverunner-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Wave%20Runner%20(Japan%2C%20Revision%20A).png",
+    "source": "libretro"
+  },
+  "turbo-outrun-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Turbo%20Out%20Run%20(cockpit%2C%20FD1094%20317-0106).png",
+    "source": "libretro"
+  },
+  "waverunner-gp-arcade": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Boxarts/Wave%20Runner%20GP.png",
+    "source": "libretro"
+  },
+  "18-wheeler-american-pro-trucker-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/80/18_Wheeler_American_Pro_Trucker_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "ali-baba-and-40-thieves-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a0/Ali_Baba_and_the_40_Thieves.png",
+    "source": "wikipedia"
+  },
+  "astron-belt-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Astronbelt-arcadegame.jpg",
+    "source": "wikipedia"
+  },
+  "aurail-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Aurail_Arcade_Flyer.png",
+    "source": "wikipedia"
+  },
+  "batman-forever-the-arcade-game-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/40/Batman_Forever_-_The_Arcade_Game_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "beach-spikers-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Beach_Spikers_Coverart.png",
+    "source": "wikipedia"
+  },
+  "blade-arcus-from-shining-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Blade_Arcus_from_Shining_cover.png",
+    "source": "wikipedia"
+  },
+  "blade-strangers-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Blade_Strangers.png",
+    "source": "wikipedia"
+  },
+  "blazblue-cross-tag-battle-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/35/BlazBlue_Cross_Tag_Battle.png",
+    "source": "wikipedia"
+  },
+  "bomber-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Bomber_1987_video_game_manual.jpg",
+    "source": "wikipedia"
+  },
+  "border-break-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/43/Border_break_review.jpg",
+    "source": "wikipedia"
+  },
+  "border-down-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Border_Down_flyer.png",
+    "source": "wikipedia"
+  },
+  "borderline-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Borderline_Game.jpg",
+    "source": "wikipedia"
+  },
+  "caladrius-ac-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/07/Caladrius_Blaze.jpg",
+    "source": "wikipedia"
+  },
+  "cannon-spike-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Cannon_Spike.PNG",
+    "source": "wikipedia"
+  },
+  "chaos-field-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Chaos_Field_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "chunithm-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/Chunithm_logo.png",
+    "source": "wikipedia"
+  },
+  "columns-ii-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Columns_II_Title.png",
+    "source": "wikipedia"
+  },
+  "confidential-mission-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5c/Confidential_Mission_Box_Art.jpg",
+    "source": "wikipedia"
+  },
+  "cotton-2-magical-night-dreams-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Cotton_2_-_Magical_Night_Dreams_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "cotton-fantastic-night-dreams-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Cotton_-_Fantastic_Night_Dreams_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "crazy-taxi-3-high-roller-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e9/Crazy_Taxi_3_-_High_Roller_Coverart.png",
+    "source": "wikipedia"
+  },
+  "crazy-taxi-arcade-2": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/75/CrazyTaxi_cover.png",
+    "source": "wikipedia"
+  },
+  "cyber-police-eswat-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6b/ESWATCyberPolice_arcadeflyer.png",
+    "source": "wikipedia"
+  },
+  "cyber-troopers-virtual-on-force-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/20/Cyber_Troopers_Virtual-On_Force_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "cyber-troopers-virtual-on-oratorio-tangram-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/09/Cyber_Troopers_Virtual-On_Oratorio_Tangram_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "daytona-usa-2-battle-on-the-edge-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2c/Daytona_USA_2_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "dead-or-alive-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d6/Dead_or_Alive_2_cover_art.png",
+    "source": "wikipedia"
+  },
+  "dead-or-alive-6-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Dead_or_Alive_6_decalless.jpg",
+    "source": "wikipedia"
+  },
+  "death-crimson-ox-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Death_Crimson_OX_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "decathlete-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/23/AthleteKingsBox.JPG",
+    "source": "wikipedia"
+  },
+  "deep-scan-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/53/Deep_Scan_VICDual_NA_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "dengeki-bunko-fighting-climax-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/20/Dengeki_Bunko_Fighting_Climax.jpg",
+    "source": "wikipedia"
+  },
+  "derby-owners-club-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/47/DOC-Derby_Owners_Club.jpg",
+    "source": "wikipedia"
+  },
+  "dinosaur-king-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/54/Dinosaur_King_Artbox.jpg",
+    "source": "wikipedia"
+  },
+  "dirt-showdown-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/27/Dirt_Showdown_cover.png",
+    "source": "wikipedia"
+  },
+  "dive-bomber-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/Night_raider_spectrum_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "dragon-treasure-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9d/DragonTreasureArcadeFlyer.jpg",
+    "source": "wikipedia"
+  },
+  "dynamite-cop-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Dynamite_cop.jpg",
+    "source": "wikipedia"
+  },
+  "exzeus-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6b/Counter_Force.jpg",
+    "source": "wikipedia"
+  },
+  "f1-world-grand-prix-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/F-1_World_Grand_Prix_Coverart.png",
+    "source": "wikipedia"
+  },
+  "f355-challenge-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/F355-jpnflyer.jpg",
+    "source": "wikipedia"
+  },
+  "fighting-vipers-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Fighting_Vipers_2.jpg",
+    "source": "wikipedia"
+  },
+  "fonz-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Fonz_1976_sega_arcade_flyer.JPG",
+    "source": "wikipedia"
+  },
+  "fox-hunt-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fox_Hunt%27s_Cover%2C_Fox_Hunt_is_a_game_made_for_Windows_3.x_and_PSX_systems_in_1996..jpg",
+    "source": "wikipedia"
+  },
+  "galaxy-force-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/be/Galaxy_Force_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "ghost-squad-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/Ghost_Squad_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "ghost-squad-evolution-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/Ghost_Squad_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "grand-prix-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c5/Grand_Prix_Atari_2600_cover.jpg",
+    "source": "wikipedia"
+  },
+  "groove-on-fight-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4f/Groove_on_Fight_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "guilty-gear-strive-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7d/Guilty_Gear_Strive.jpg",
+    "source": "wikipedia"
+  },
+  "guilty-gear-xx-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/83/Guilty_Gear_XX_PS2_JP.jpg",
+    "source": "wikipedia"
+  },
+  "harley-davidson-and-l-a-riders-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Harley-Davidson_%26_L.A._Riders.jpg",
+    "source": "wikipedia"
+  },
+  "hatsune-miku-project-diva-arcade-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4a/Projectdivaarcade.png",
+    "source": "wikipedia"
+  },
+  "hatsune-miku-project-diva-future-tone-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Project_Diva_Future_Tone_DX_boxart.jpg",
+    "source": "wikipedia"
+  },
+  "helicopter-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/04/Raid_on_Bungeling_Bay_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "house-of-the-dead-scarlet-dawn-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/House_of_the_Dead_Scarlet_Dawn_cover.webp",
+    "source": "wikipedia"
+  },
+  "ikaruga-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Ikaruga_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "im-sorry-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/I%27m_Sorry_Arcade_Flyer.png",
+    "source": "wikipedia"
+  },
+  "inu-no-osanpo-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8a/Inu_no_Osanpo_cover.png",
+    "source": "wikipedia"
+  },
+  "jambo-safari-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/af/Jambo_safari_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "karous-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Karous_DC_cover.jpg",
+    "source": "wikipedia"
+  },
+  "last-bronx-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/Last_Bronx_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "le-mans-24-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/Le_Mans_24_1997_Arcade_Flyer.jpg",
+    "source": "wikipedia"
+  },
+  "lets-go-jungle-lost-on-the-island-of-spice-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/LetsGoJungleLostontheIslandofSpiceArcadeFlyer.jpg",
+    "source": "wikipedia"
+  },
+  "line-of-fire-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/18/Line_of_fire_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "mamoru-kun-wa-norowarete-shimatta-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ed/Mamorukun_Curse%21_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "man-t-t-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Fonz_1976_sega_arcade_flyer.JPG",
+    "source": "wikipedia"
+  },
+  "manx-tt-superbike-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b2/ManxTTSuperbikeBox.jpg",
+    "source": "wikipedia"
+  },
+  "monaco-gp-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/18/Monaco_gp_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "monkey-ball-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/96/Super_Monkey_Ball_Coverart.png",
+    "source": "wikipedia"
+  },
+  "motor-raid-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Motor_Raid_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "mushiking-the-king-of-beetles-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Mushiking.jpg",
+    "source": "wikipedia"
+  },
+  "neogeo-battle-coliseum-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/Neo_Geo_Battle_Coliseum.jpg",
+    "source": "wikipedia"
+  },
+  "ninja-assault-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/Ninja_Assault_Flyer.jpeg",
+    "source": "wikipedia"
+  },
+  "ollie-king-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/78/Ollie_King_Poster.png",
+    "source": "wikipedia"
+  },
+  "oshare-majo-love-and-berry-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/56/Loveandberry.jpg",
+    "source": "wikipedia"
+  },
+  "outlaws-of-the-lost-dynasty-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c0/OutlawsOfTheLostDynasty_arcadeflyer.png",
+    "source": "wikipedia"
+  },
+  "outrun-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/22/Outruncover.jpg",
+    "source": "wikipedia"
+  },
+  "outtrigger-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/94/Outtrigger_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "pitfall-ii-the-lost-caverns-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Pitfall2-Arcade-Flyer.jpg",
+    "source": "wikipedia"
+  },
+  "planet-harriers-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/79/Planet_Harriers.png",
+    "source": "wikipedia"
+  },
+  "power-stone-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Power_Stone_2_J_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "power-stone-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cd/Power_Stone_Dreamcast.jpg",
+    "source": "wikipedia"
+  },
+  "primeval-hunt-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/12/Primeval_Hunt.jpg",
+    "source": "wikipedia"
+  },
+  "project-justice-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Project_Justice_arcade_flyer.png",
+    "source": "wikipedia"
+  },
+  "purikura-daisakusen-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Purikura_Daisakusen.png",
+    "source": "wikipedia"
+  },
+  "puyo-pop-fever-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/22/Puyopopfever.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-da-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/35/PuyopopDA.jpg",
+    "source": "wikipedia"
+  },
+  "puyo-puyo-quest-arcade-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Sppq_game_icon.webp",
+    "source": "wikipedia"
+  },
+  "puzzle-and-action-treasure-hunt-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/64/SandRcover.jpg",
+    "source": "wikipedia"
+  },
+  "quest-of-d-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/QuestofDArcadeFlyer.png",
+    "source": "wikipedia"
+  },
+  "r-tuned-ultimate-street-racing-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/R-Tuned_Ultimate_Street_Racing_US.jpg",
+    "source": "wikipedia"
+  },
+  "race-driver-grid-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Race_Driver_-_GRID_%28box_art%29.png",
+    "source": "wikipedia"
+  },
+  "radirgy-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Radirgy_dreamcast_cover.png",
+    "source": "wikipedia"
+  },
+  "repulse-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Repulse_instruction_card.png",
+    "source": "wikipedia"
+  },
+  "rhythm-tengoku-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Rhythm_Tengoku_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "ryukyu-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/Ryukyu_Cover_Art.png",
+    "source": "wikipedia"
+  },
+  "samba-de-amigo-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/91/SambaDeAmigo.jpg",
+    "source": "wikipedia"
+  },
+  "sangokushi-taisen-4-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/SangoTaisen.jpg",
+    "source": "wikipedia"
+  },
+  "sangokushi-taisen-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/SangoTaisen.jpg",
+    "source": "wikipedia"
+  },
+  "scud-race-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Scud_Race_flyer.png",
+    "source": "wikipedia"
+  },
+  "sdi-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/77/SDI_arcadeflyer.png",
+    "source": "wikipedia"
+  },
+  "sega-bass-fishing-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/SegaBassFishing.png",
+    "source": "wikipedia"
+  },
+  "sega-marine-fishing-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/72/Segamarinefishing.jpg",
+    "source": "wikipedia"
+  },
+  "sega-network-taisen-mahjong-mj-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1c/MJArcadeflyer.jpg",
+    "source": "wikipedia"
+  },
+  "sega-race-tv-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/SEGARACETV.jpg",
+    "source": "wikipedia"
+  },
+  "sega-racing-classic-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Daytona_USA_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "sega-rally-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Sega_Rally_2_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "sega-rally-3-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Sega_Rally_3_Arcade.jpg",
+    "source": "wikipedia"
+  },
+  "senko-no-ronde-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/WarTech.jpg",
+    "source": "wikipedia"
+  },
+  "shanghai-triple-threat-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cd/Shanghai_Triple-Threat_cover.jpg",
+    "source": "wikipedia"
+  },
+  "shikigami-no-shiro-ii-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/53/Castle_Shikigami_2_PS2.jpg",
+    "source": "wikipedia"
+  },
+  "shining-force-cross-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/ShiningForceCross.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-and-sega-all-stars-racing-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/SEGA_Racing.jpg",
+    "source": "wikipedia"
+  },
+  "sonic-the-fighters-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5b/Sonic_the_Fighters.png",
+    "source": "wikipedia"
+  },
+  "spawn-in-the-demons-hand-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Spawn_-_In_the_Demon%27s_Hand_Coverart.png",
+    "source": "wikipedia"
+  },
+  "spikeout-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/01/Spikeout_-_Digital_Battle_Online_1998_Arcade_Flyer.jpg",
+    "source": "wikipedia"
+  },
+  "sports-jam-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Sports_Jam_cover.jpg",
+    "source": "wikipedia"
+  },
+  "star-wars-trilogy-arcade-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/37/Star_Wars_Trilogy_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "steep-slope-sliders-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/31/Steep_Slope_Sliders_EU_cover_art.jpg",
+    "source": "wikipedia"
+  },
+  "street-fighter-zero-3-upper-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Street_Fighter_Alpha_3_flyer.png",
+    "source": "wikipedia"
+  },
+  "super-major-league-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/SuperMajorLeague_title.png",
+    "source": "wikipedia"
+  },
+  "tetris-giant-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Tetris_Giant_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "the-house-of-the-dead-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/House_Of_The_Dead_2%2C_Thelogo.png",
+    "source": "wikipedia"
+  },
+  "the-house-of-the-dead-4-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/House_of_the_Dead_4_logo.jpg",
+    "source": "wikipedia"
+  },
+  "the-house-of-the-dead-iii-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/08/The_House_of_the_Dead_III_Poster.png",
+    "source": "wikipedia"
+  },
+  "the-king-of-fighters-neowave-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/The_King_of_Fighters_Neowave_boxart.jpg",
+    "source": "wikipedia"
+  },
+  "the-king-of-fighters-xi-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/KofXI_poster_06.jpg",
+    "source": "wikipedia"
+  },
+  "the-ocean-hunter-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/65/Ocean_Hunter_poster.jpg",
+    "source": "wikipedia"
+  },
+  "the-typing-of-the-dead-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5a/TTOTD_Packshot.jpeg",
+    "source": "wikipedia"
+  },
+  "top-skater-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/Top_Skater_cover.jpg",
+    "source": "wikipedia"
+  },
+  "tracer-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/45/Tracer_1995_Cover_Art.jpg",
+    "source": "wikipedia"
+  },
+  "transformers-human-alliance-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6c/Transformers-_Human_Alliance_Arcade_Cabnet.jpg",
+    "source": "wikipedia"
+  },
+  "trigger-heart-exelica-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ae/Triggerheart_Exelica_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "trizeal-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Trizeal_Cover.jpg",
+    "source": "wikipedia"
+  },
+  "umihara-kawase-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Umihara_Kawase_Coverart.png",
+    "source": "wikipedia"
+  },
+  "under-defeat-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/69/Under_Defeat_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "under-night-in-birth-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b8/UnderNightGameCover.jpg",
+    "source": "wikipedia"
+  },
+  "vampire-night-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/45/Vampire_Night_Flyer.jpeg",
+    "source": "wikipedia"
+  },
+  "virtua-cop-3-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Virtuacop3.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-fighter-3-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/85/Virtua_Fighter_3_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-fighter-4-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/67/Virtua-fighter-4-box.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-fighter-5-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Virtua_Fighter_5_Box_Art.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-striker-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/78/Virtua_Striker_2_cover.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-striker-2002-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Virtua_Striker.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-striker-3-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Virtua_Striker.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-striker-4-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Virtua_Striker.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Vt2box.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-3-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/54/Virtuatennis3front-1-.jpg",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-4-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Virtua_Tennis_4_cover.png",
+    "source": "wikipedia"
+  },
+  "virtua-tennis-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/Virtua_Tennis_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "virtual-on-cyber-troopers-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/74/Virtual_On_-_Cyber_Troopers_arcade_flyer.jpg",
+    "source": "wikipedia"
+  },
+  "wacca-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/08/WACCA_logo.png",
+    "source": "wikipedia"
+  },
+  "wild-gunman-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Wild_Gunman_Coverart.png",
+    "source": "wikipedia"
+  },
+  "winter-heat-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Winter_Heat_cover.png",
+    "source": "wikipedia"
+  },
+  "zero-gunner-2-arcade": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Zero_Gunner_2_Coverart.png",
+    "source": "wikipedia"
   }
 }

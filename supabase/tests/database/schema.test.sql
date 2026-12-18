@@ -2,7 +2,7 @@
 -- sorties régionales (JAP / US / PAL) et cases cochées par version.
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(45);
+select plan(47);
 
 select has_table('sega', 'objets', 'table sega.objets');
 select has_column('sega', 'objets', 'developpeur', 'colonne developpeur sur sega.objets');
@@ -49,6 +49,18 @@ select is(
    where o.slug = 'streets-of-rage-md' and s.region = 'JAP'),
   'Bare Knuckle: Ikari no Tetsuken',
   'titre japonais de Streets of Rage'
+);
+select is(
+  (select array_agg(s.region::text order by s.region) from sega.sorties s
+   join sega.objets o on o.id = s.objet_id where o.slug = 'virtua-fighter-arcade'),
+  array['JAP', 'US', 'EU'],
+  'arcade : Virtua Fighter sorti au Japon, aux États-Unis et en Europe'
+);
+select ok(
+  (select count(*)::int from sega.sorties s join sega.objets o on o.id = s.objet_id
+   where o.console = 'PS4' and s.date_sortie = date '2021-09-24'
+     and o.slug = 'lost-judgment-ps4') = 3,
+  'jeu récent : date sans région = sortie mondiale (Lost Judgment PS4)'
 );
 select is(
   (select public from storage.buckets where id = 'sega-visuels'),
