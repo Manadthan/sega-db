@@ -118,6 +118,30 @@ describe("listes de jeux Wikipédia", () => {
     expect(lireInfobox("Pas un jeu", "PC")).toBeNull();
   });
 
+  it("lit les plateformes groupées dans un même gras ou séparées par un retour à la ligne", () => {
+    const infobox = (released: string) =>
+      `{{Infobox video game\n| title = Jeu\n| released = ${released}\n| genre = Action\n}}`;
+    const groupe = infobox(
+      "'''Microsoft Windows, Mac OS X'''{{vgrelease|EU|5 November 2010|NA|9 November 2010}}",
+    );
+    expect(lireInfobox(groupe, "PC")?.sorties).toEqual({
+      US: "2010-11-09",
+      EU: "2010-11-05",
+    });
+    const esperluette = infobox(
+      "'''OS X & Windows'''{{Video game release|WW|17 February 2015}}'''Linux'''{{Video game release|WW|10 December 2015}}",
+    );
+    expect(lireInfobox(esperluette, "PC")?.sorties).toEqual({
+      JAP: "2015-02-17",
+      US: "2015-02-17",
+      EU: "2015-02-17",
+    });
+    const retour = infobox(
+      "{{collapsible list|title=December 1999|'''Arcade'''<br />{{vgrelease|JP|December 1999}}'''Windows'''<br />{{vgrelease|EU|March 8, 2002}}}}",
+    );
+    expect(lireInfobox(retour, "PC")?.sorties).toEqual({ EU: "2002-03-08" });
+  });
+
   it("lit les régions d'un jeu d'arcade, sans supposer de sortie mondiale", () => {
     const article = `{{Infobox video game
 | title = Borderline

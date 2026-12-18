@@ -12,6 +12,7 @@
 // Écrit : la migration nommée (seulement les lignes absentes des migrations précédentes : une migration
 // appliquée ne se modifie jamais), scripts/data/jaquettes-regions.json, les visuels par défaut ajoutés à
 // scripts/data/visuels-catalogue.json, et un rapport dans le cache.
+//   - Wikidata (dates P577 par plateforme et lieu) et tableau « Sega Ages » pour les jeux récents restants ;
 //   - arcade : versions des ROM de la base MAME (régions, approximatif) et affiches libretro-thumbnails.
 
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -22,8 +23,10 @@ import {
   cleTitre,
   lireInfobox,
   lireListeJeux,
+  lireTableauJaponMonde,
   nomFichierWiki,
 } from "../src/lib/regions/wikitable.ts";
+import { choisirElement, plateformesCitees, sortiesWikidata } from "../src/lib/regions/wikidata.ts";
 import {
   candidatsRegion,
   indexerDat,
@@ -310,6 +313,68 @@ for (const objet of aChercherWikipedia) {
     imagesParDefaut.set(objet.slug, { fichier, md5 });
   }
 }
+
+// 5 bis. Rééditions Sega Ages sur Switch : tableau « Japanese release / Worldwide release » de l'article.
+const segaAges = new Map(
+  lireTableauJaponMonde(await wikiBrut("Sega Ages")).map((j) => [cleTitre(j.titre), j.sorties]),
+);
+for (const r of resultats.values()) {
+  const { objet } = r;
+  if (objet.console !== "Switch" || !/^sega ages\s*:?/i.test(objet.titre)) continue;
+  const sorties = segaAges.get(cleTitre(objet.titre.replace(/^sega ages\s*:?\s*/i, "")));
+  for (const [region, date] of Object.entries(sorties ?? {})) {
+    r.sorties[region] = { titre: null, date, reference: null, source: "wikipedia" };
+  }
+}
+
+// 5 ter. Wikidata pour les jeux des autres consoles toujours sans région (article absent, ou qui
+// renvoie vers un autre jeu) : élément au nom exact, dates P577 par plateforme et par lieu.
+const wikidata = (nom, parametres) =>
+  texteEnCache(
+    `wd-${nom}.json`,
+    `https://www.wikidata.org/w/api.php?format=json&${new URLSearchParams(parametres)}`,
+    800,
+  ).then((t) => (t ? JSON.parse(t) : {}));
+const sansRegion = [...resultats.values()].filter(
+  (r) => r.objet.categorie === "multi" && Object.keys(r.sorties).length === 0,
+);
+console.log(`Wikidata : ${sansRegion.length} jeux à chercher`);
+const elements = new Map(); // id → élément
+const elementDuJeu = new Map(); // slug → id
+for (const r of sansRegion) {
+  let id = null;
+  for (const recherche of new Set([r.objet.titre, r.objet.titre.replace(/[:\-–]+/g, " ").replace(/\s+/g, " ")])) {
+    const reponse = await wikidata(`recherche-${recherche}`, {
+      action: "wbsearchentities", language: "en", type: "item", limit: "7", search: recherche,
+    });
+    id = choisirElement(reponse.search ?? [], r.objet.titre);
+    if (id) break;
+  }
+  if (!id) continue;
+  elementDuJeu.set(r.objet.slug, id);
+  if (!elements.has(id)) {
+    const reponse = await wikidata(`element-${id}`, { action: "wbgetentities", ids: id, props: "claims" });
+    elements.set(id, reponse.entities?.[id] ?? { id });
+  }
+}
+const nomsPlateformes = new Map();
+for (const q of new Set([...elements.values()].flatMap(plateformesCitees))) {
+  // Libellé anglais, sinon libellé « mul » (commun à toutes les langues, cas de « Nintendo Switch »).
+  const reponse = await wikidata(`nom-${q}`, { action: "wbgetentities", ids: q, props: "labels", languages: "en|mul" });
+  const libelles = reponse.entities?.[q]?.labels ?? {};
+  nomsPlateformes.set(q, (libelles.en ?? libelles.mul)?.value ?? "");
+}
+let trouvesWikidata = 0;
+for (const r of sansRegion) {
+  const id = elementDuJeu.get(r.objet.slug);
+  if (!id) continue;
+  const sorties = sortiesWikidata(elements.get(id), nomsPlateformes, r.objet.console);
+  for (const [region, date] of Object.entries(sorties)) {
+    r.sorties[region] = { titre: null, date, reference: null, source: "wikidata" };
+  }
+  if (Object.keys(sorties).length > 0) trouvesWikidata++;
+}
+console.log(`Wikidata : ${elementDuJeu.size} éléments trouvés, ${trouvesWikidata} jeux avec régions`);
 
 // 6. Vérification des images.
 const verifications = [];
