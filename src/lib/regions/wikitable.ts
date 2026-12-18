@@ -358,7 +358,10 @@ const ALIAS_CONSOLES: Record<string, string[]> = {
     "ms-dos",
     "dos",
     "mac os",
+    "mac os x",
+    "os x",
     "macos",
+    "linux",
   ],
   PS2: ["ps2", "playstation 2"],
   PS3: ["ps3", "playstation 3"],
@@ -373,6 +376,7 @@ const ALIAS_CONSOLES: Record<string, string[]> = {
     "xbox series x/s",
     "xsx/s",
     "xbox series x|s",
+    "xbox series x and series s",
     "xsx",
     "series x/s",
   ],
@@ -412,6 +416,18 @@ function champInfobox(wikitexte: string, nom: string): string | null {
     }
   }
   return wikitexte.slice(depart, i).trim();
+}
+
+/**
+ * Le gras d'une infobox cite-t-il la console ? « Microsoft Windows, Mac OS X » ou « OS X & Windows »
+ * regroupent plusieurs plateformes ; « Xbox Series X/S » est un seul nom.
+ */
+export function citeConsole(gras: string, alias: string[]): boolean {
+  const nom = gras.trim();
+  return (
+    alias.includes(nom) ||
+    nom.split(/\s*(?:,|&|\band\b|\/)\s*/).some((p) => alias.includes(p.trim()))
+  );
 }
 
 /**
@@ -463,7 +479,7 @@ function sortieEnTexte(
     }
     if (date === undefined) continue;
     const concerne =
-      plateformes === null || plateformes.some((p) => alias.includes(p));
+      plateformes === null || plateformes.some((p) => citeConsole(p, alias));
     if (!concerne) continue;
     if (
       resultat === undefined ||
@@ -511,8 +527,10 @@ export function lireInfobox(
       .replace(/[|\]].*$/s, "")
       .trim() || null;
   const sorties: InfoboxJeu["sorties"] = {};
-  const sortie =
+  // Un retour à la ligne entre la plateforme et ses dates ne compte pas.
+  const brute =
     champInfobox(texte, "released") ?? champInfobox(texte, "release");
+  const sortie = brute?.replace(/<br\s*\/?>/gi, " ");
   if (sortie) {
     // Segments « '''PS4''', '''Switch'''{{Video game release|…}} » : on garde ceux de la console.
     const morceaux = sortie.split(
@@ -527,7 +545,7 @@ export function lireInfobox(
         attente = "";
       } else attente += m;
     }
-    const alias = ALIAS_CONSOLES[console] ?? [console.toLowerCase()];
+    const alias = aliasConsole(console);
     const entete = (s: string) =>
       s.split(/\{\{\s*(?:video game release|vgrelease)/i)[0] ?? "";
     const avecPlateforme = segments.filter((s) => entete(s).includes("'''"));
@@ -538,7 +556,7 @@ export function lireInfobox(
             const plateformes = [...entete(s).matchAll(/'''([^']+)'''/g)].map(
               (m) => texteBrut(m[1] ?? "").toLowerCase(),
             );
-            return plateformes.some((p) => alias.includes(p));
+            return plateformes.some((p) => citeConsole(p, alias));
           });
     // Date par région : un code précis (JP, NA, EU) l'emporte sur « WW ».
     const precises: InfoboxJeu["sorties"] = {};
@@ -577,7 +595,7 @@ export function lireInfobox(
       if (date !== undefined) sorties[region] = date;
     }
     if (segments.length === 0 && options.dateSansRegion !== false) {
-      const date = sortieEnTexte(sortie, alias);
+      const date = sortieEnTexte(brute ?? "", alias);
       if (date !== undefined) {
         for (const region of ["JAP", "US", "EU"] as const)
           sorties[region] = date;
@@ -585,4 +603,43 @@ export function lireInfobox(
     }
   }
   return { image, sorties };
+}
+
+/** Noms d'une console pour les infobox et Wikidata (`PC` → windows, linux…). */
+export function aliasConsole(console: string): string[] {
+  return ALIAS_CONSOLES[console] ?? [console.toLowerCase()];
+}
+
+/**
+ * Tableau « Titre | … | Japanese release | Worldwide release » (rééditions Sega Ages sur Switch) :
+ * la sortie mondiale vaut pour les États-Unis et l'Europe, et pour le Japon s'il n'a pas sa date.
+ */
+export function lireTableauJaponMonde(
+  wikitexte: string,
+): { titre: string; sorties: Partial<Record<RegionSortie, string | null>> }[] {
+  const jeux: {
+    titre: string;
+    sorties: Partial<Record<RegionSortie, string | null>>;
+  }[] = [];
+  for (const grille of lireTableaux(wikitexte)) {
+    const entete = (grille[0] ?? []).map((c) => texteBrut(c).toLowerCase());
+    const colJapon = entete.findIndex((l) => /japan/.test(l));
+    const colMonde = entete.findIndex((l) => /worldwide/.test(l));
+    if (colJapon < 0 || colMonde < 0) continue;
+    for (const rangee of grille.slice(1)) {
+      const titre = texteBrut(rangee[0] ?? "").trim();
+      if (!titre) continue;
+      const japon = lireDate(rangee[colJapon] ?? "");
+      const monde = lireDate(rangee[colMonde] ?? "");
+      const sorties: Partial<Record<RegionSortie, string | null>> = {};
+      if (monde !== undefined) {
+        sorties.JAP = monde;
+        sorties.US = monde;
+        sorties.EU = monde;
+      }
+      if (japon !== undefined) sorties.JAP = japon;
+      jeux.push({ titre, sorties });
+    }
+  }
+  return jeux;
 }
