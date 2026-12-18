@@ -201,6 +201,8 @@ function titreRegional(ligne, region) {
   );
 }
 
+const visuelsExistants = JSON.parse(readFileSync(join(RACINE, "scripts/data/visuels-catalogue.json"), "utf8"));
+
 // 4. Rapprochement.
 const resultats = new Map(); // slug → { sorties: {region: {titre, date, reference, source}}, boites: {region: [urls]}, wiki: bool }
 const aChercherWikipedia = [];
@@ -221,6 +223,8 @@ for (const objet of catalogue) {
       boites: {},
       affiches: affichesArcade(versions).map((nom) => urlBoite(DEPOT_MAME, nom)),
     });
+    // Article Wikipédia : affiche de l'infobox et régions du modèle {{Video game release}}.
+    if (!visuelsExistants[objet.slug] || Object.keys(sorties).length === 0) aChercherWikipedia.push(objet);
     continue;
   }
   const sorties = {};
@@ -290,11 +294,15 @@ const imagesParDefaut = new Map(); // slug → url
 for (const objet of aChercherWikipedia) {
   const texte = articles.get(objet.titre);
   if (!texte) continue;
-  const infobox = lireInfobox(texte, objet.console);
+  const arcade = objet.console === "Arcade";
+  const infobox = lireInfobox(texte, objet.console, { dateSansRegion: !arcade });
   if (!infobox) continue;
   const r = resultats.get(objet.slug);
   for (const [region, date] of Object.entries(infobox.sorties)) {
     r.sorties[region] = { titre: null, date, reference: null, source: "wikipedia" };
+  }
+  if (arcade && Object.keys(r.sorties).length > 0) {
+    r.sorties[objet.marche] ??= { titre: null, date: null, reference: null, source: "catalogue" };
   }
   if (infobox.image && /\.(jpe?g|png|webp)$/i.test(infobox.image)) {
     const fichier = nomFichierWiki(infobox.image);
@@ -327,7 +335,6 @@ await enParallele(verifications, async (v) => {
   }
 });
 // Affiches d'arcade : seulement pour les jeux encore sans visuel.
-const visuelsExistants = JSON.parse(readFileSync(join(RACINE, "scripts/data/visuels-catalogue.json"), "utf8"));
 const affiches = new Map();
 const aVerifier = [...resultats.values()].filter((r) => r.affiches?.length && !visuelsExistants[r.objet.slug]);
 console.log(`Affiches d'arcade à vérifier : ${aVerifier.length}`);

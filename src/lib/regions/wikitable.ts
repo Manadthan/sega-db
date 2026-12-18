@@ -384,6 +384,7 @@ const ALIAS_CONSOLES: Record<string, string[]> = {
   "3DS": ["3ds", "nintendo 3ds"],
   GameCube: ["gamecube", "gcn", "gc"],
   GBA: ["gba", "game boy advance"],
+  Arcade: ["arcade", "arcades"],
 };
 
 /** Champ `| nom = …` d'un modèle d'infobox (valeur multiligne, modèles imbriqués compris). */
@@ -497,6 +498,10 @@ export function nomFichierWiki(image: string): string {
 export function lireInfobox(
   wikitexte: string,
   console: string,
+  options: {
+    /** Une date sans région vaut pour le monde entier (faux pour l'arcade : souvent le Japon seul). */
+    dateSansRegion?: boolean;
+  } = {},
 ): InfoboxJeu | null {
   const texte = sansReferences(wikitexte);
   if (!/\{\{\s*Infobox video game/i.test(texte)) return null;
@@ -571,7 +576,7 @@ export function lireInfobox(
         precises[region] !== undefined ? precises[region] : mondiales[region];
       if (date !== undefined) sorties[region] = date;
     }
-    if (segments.length === 0) {
+    if (segments.length === 0 && options.dateSansRegion !== false) {
       const date = sortieEnTexte(sortie, alias);
       if (date !== undefined) {
         for (const region of ["JAP", "US", "EU"] as const)

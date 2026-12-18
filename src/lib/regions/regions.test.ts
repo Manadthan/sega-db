@@ -118,6 +118,23 @@ describe("listes de jeux Wikipédia", () => {
     expect(lireInfobox("Pas un jeu", "PC")).toBeNull();
   });
 
+  it("lit les régions d'un jeu d'arcade, sans supposer de sortie mondiale", () => {
+    const article = `{{Infobox video game
+| title = Borderline
+| image = Borderline arcade flyer.jpg
+| platforms = [[Arcade video game|Arcade]], [[SG-1000]]
+| released = '''Arcade'''{{Video game release|JP|1981|NA|1981}}'''SG-1000'''{{Video game release|JP|July 15, 1983}}
+}}`;
+    expect(lireInfobox(article, "Arcade", { dateSansRegion: false })).toEqual({
+      image: "Borderline arcade flyer.jpg",
+      sorties: { JAP: null, US: null },
+    });
+    const seule = `{{Infobox video game\n| released = 1995\n}}`;
+    expect(
+      lireInfobox(seule, "Arcade", { dateSansRegion: false })?.sorties,
+    ).toEqual({});
+  });
+
   it("lit les dates sans modèle de régions comme des sorties mondiales", () => {
     const infobox = (released: string) =>
       `{{Infobox video game\n| title = Jeu\n| released = ${released}\n| genre = Action\n}}`;
